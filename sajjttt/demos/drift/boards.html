@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drift Surf | Boards and board finder (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="drift.css">
+</head>
+<body data-theme="foam">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional surf shop</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Drift Surf home">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ffcf6b" stroke="#0b2a4a" stroke-width="2"/><path d="M4 19c4-4 7-4 10 0s6 4 10 0 5-3 6-2" fill="none" stroke="#c64b8a" stroke-width="3" stroke-linecap="round"/><path d="M5 25c4-3 7-3 10 0s6 3 10 0" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linecap="round"/></svg>
+      DRIFT
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html" aria-current="page">Boards</a>
+      <a href="forecast.html">Forecast</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+    <div class="head-actions">
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open cart, 0 items">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="page-hero" aria-labelledby="boards-title">
+  <div class="wrap">
+    <p class="huge-word rv" aria-hidden="true">Shape</p>
+    <p class="eyebrow rv" data-d="80">Boards · hand-shaped in Kelp Point</p>
+    <h1 id="boards-title" class="rv" data-d="140">Boards that<br>fit <span style="color:var(--magenta)">you.</span></h1>
+    <p class="rv" data-d="220">Five shapes, one bay, one shaper who still sands by hand. Use the finder to get a volume and length in about ten seconds.</p>
+    <div class="sticker sticker--magenta sticker-slot" aria-hidden="true" style="position:absolute;right:16px;top:auto;bottom:40px;width:116px;height:116px;font-size:.8rem"><span>Built<br>to order</span></div>
+  </div>
+</section>
+
+<!-- SIGNATURE: BOARD FINDER -->
+<section class="section" data-theme="ocean" id="finder" aria-labelledby="finder-h" style="padding-top:var(--s5)">
+  <div class="wrap">
+    <p class="eyebrow rv" style="color:var(--sun)">Board finder</p>
+    <h2 id="finder-h" class="rv">Tell us the waves.<br>We will pick the board.</h2>
+    <div class="finder" style="margin-top:var(--s4)">
+      <form class="finder-form rv" id="finder-form" aria-label="Your size and surf">
+        <div class="field">
+          <label for="f-height">Height <output id="o-height" for="f-height">178 cm</output></label>
+          <input type="range" id="f-height" name="height" min="150" max="200" step="1" value="178">
+        </div>
+        <div class="field">
+          <label for="f-weight">Weight <output id="o-weight" for="f-weight">75 kg</output></label>
+          <input type="range" id="f-weight" name="weight" min="50" max="110" step="1" value="75">
+        </div>
+        <div class="field" role="group" aria-labelledby="lbl-skill">
+          <span class="lbl" id="lbl-skill">Skill</span>
+          <div class="seg">
+            <button type="button" data-skill="beginner" aria-pressed="false">Learning</button>
+            <button type="button" data-skill="intermediate" aria-pressed="true">Linking turns</button>
+            <button type="button" data-skill="advanced" aria-pressed="false">Barrel hunter</button>
+          </div>
+        </div>
+        <div class="field" role="group" aria-labelledby="lbl-wave">
+          <span class="lbl" id="lbl-wave">Waves you surf</span>
+          <div class="seg">
+            <button type="button" data-wave="mush" aria-pressed="false">Small &amp; mushy</button>
+            <button type="button" data-wave="beach" aria-pressed="true">Beach break</button>
+            <button type="button" data-wave="point" aria-pressed="false">Point</button>
+            <button type="button" data-wave="reef" aria-pressed="false">Hollow reef</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="finder-out rv" data-d="150">
+        <div id="board-stage" aria-hidden="true"></div>
+        <div class="readout">
+          <div><b id="out-len">--</b><span>Length</span></div>
+          <div><b id="out-vol">--</b><span>Volume</span></div>
+        </div>
+        <p class="rec" id="out-type">Quad fish</p>
+        <p class="rec-why" id="out-why">Loose and fast in beach-break surf.</p>
+        <p id="finder-status" class="finder-note" role="status" aria-live="polite"></p>
+        <button class="btn" type="button" id="rec-add">Add this board to cart</button>
+        <p class="finder-note">Volume is a starting point. Our shapers adjust it on the day, free, when you come by.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LINEUP -->
+<section class="section" aria-labelledby="line-h">
+  <div class="wrap">
+    <div class="grid-2" style="margin-bottom:var(--s4)">
+      <div class="rv"><p class="eyebrow">The lineup</p><h2 id="line-h">Five shapes.</h2></div>
+      <p class="rv" data-d="120" style="justify-self:end">Every board is glassed in our bay shed with bio-resin and finished with a satin coat. Lead times run 3 to 5 weeks.</p>
+    </div>
+    <div class="lineup">
+      <article class="board rv" id="glider" style="--c:#c64b8a">
+        <svg viewBox="0 0 100 230" aria-hidden="true"><path d="M50 4C68 4 76 60 76 120S70 200 56 226Q50 232 44 226C30 200 24 150 24 120S32 4 50 4Z" fill="#fff6e6" stroke="#0b2a4a" stroke-width="2.5"/><path d="M50 40 V200" stroke="#c64b8a" stroke-width="7"/><path d="M50 190 l-8 14 8 -3 8 3 z" fill="#0b2a4a"/></svg>
+        <span class="tag">Longboard</span>
+        <h3>The Glider 9'0"</h3>
+        <p style="margin:0;max-width:none">Foam core, wide nose and a soft rail. Sixty liters of forgiveness for learning, cruising and small, slow point waves.</p>
+        <span style="font-family:var(--display);font-size:1.4rem">$690</span>
+      </article>
+      <article class="board rv" id="fish" data-d="120" style="--c:#ff8a5c">
+        <svg viewBox="0 0 100 230" aria-hidden="true"><path d="M50 10C64 10 70 50 70 96S78 156 74 196 62 224 50 224 30 196 26 196 26 156 30 96 36 10 50 10Z" fill="#fff6e6" stroke="#0b2a4a" stroke-width="2.5"/><path d="M50 30 V210" stroke="#ff8a5c" stroke-width="7"/><circle cx="50" cy="180" r="4" fill="#0b2a4a"/></svg>
+        <span class="tag tag--sun">Fish</span>
+        <h3>The Quad Fish 5'8"</h3>
+        <p style="margin:0;max-width:none">Wide swallow tail, four fins and a lot of float. It turns on a dime in mushy beach breaks and never feels slow.</p>
+        <span style="font-family:var(--display);font-size:1.4rem">$540</span>
+      </article>
+      <article class="board rv" id="short" data-d="240" style="--c:#0b2a4a">
+        <svg viewBox="0 0 100 230" aria-hidden="true"><path d="M50 4C62 4 66 62 66 110S60 186 54 226Q50 232 46 226C40 186 34 160 34 110S38 4 50 4Z" fill="#fff6e6" stroke="#0b2a4a" stroke-width="2.5"/><path d="M50 60 V190" stroke="#0b2a4a" stroke-width="6"/><path d="M42 205 L50 222 58 205" fill="#c64b8a"/></svg>
+        <span class="tag">Shortboard</span>
+        <h3>The Shortboard 6'2"</h3>
+        <p style="margin:0;max-width:none">Pulled-in nose, tight rails and a thruster setup for hollow reef days when the lip is throwing.</p>
+        <span style="font-family:var(--display);font-size:1.4rem">$575</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-theme="sun" aria-labelledby="tools-h">
+  <div class="wrap grid-2">
+    <div class="rv">
+      <p class="eyebrow">Still unsure?</p>
+      <h2 id="tools-h">Come try one<br>before you buy.</h2>
+      <p>Demo days run every Saturday from 8 am. Paddle out on any board in the rack for 30 minutes and walk away with a fair read on what suits you.</p>
+      <a class="link-arrow" href="forecast.html">Check Saturday's swell first →</a>
+    </div>
+    <ul class="feature-list rv" data-d="150">
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#0b2a4a"/><path d="M12 24l7 7 13-14" fill="none" stroke="#ffcf6b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Fins included</b><span>Every board ships with the fin setup that matches its shape.</span></div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c64b8a"/><path d="M22 10v24M10 22h24" stroke="#fff6e6" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Free volume check</b><span>Bring your board in once a year and we re-measure it for free.</span></div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ff8a5c"/><path d="M10 28c6-10 18-10 24 0" fill="none" stroke="#0b2a4a" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Repair in 48 hours</b><span>Dings, delams and snapped tails, fixed by the shaper who made it.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html" style="color:var(--foam)">DRIFT SURF</a>
+      <p style="color:#c9d7e4;margin-top:var(--s2)">Hand-shaped boards and honest forecasts from Kelp Point.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Explore</h2>
+      <ul><li><a href="boards.html">Boards &amp; finder</a></li><li><a href="forecast.html">Forecast</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <div>
+      <h2>Visit</h2>
+      <p style="color:var(--foam);margin:0">14 Gull Row, Kelp Point<br>Open 6 am to 8 pm daily</p>
+    </div>
+    <div>
+      <h2>Say hi</h2>
+      <p style="margin:0"><a href="mailto:hello@drift.example">hello@drift.example</a></p>
+    </div>
+    <p class="fine">Drift Surf is a fictional concept created as a design demo. Not a real shop, and no orders are taken.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="drift.js"></script>
+</body>
+</html>

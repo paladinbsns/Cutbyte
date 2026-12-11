@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Forge | Games (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Six games from the fictional studio Pixel Forge, with box art drawn in canvas.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pixel.css">
+</head>
+<body data-theme="night">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional game studio</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="cloud" viewBox="0 0 16 8">
+    <rect x="4" y="0" width="8" height="1" fill="currentColor"/><rect x="2" y="1" width="12" height="1" fill="currentColor"/>
+    <rect x="1" y="2" width="14" height="2" fill="currentColor"/><rect x="0" y="4" width="16" height="3" fill="currentColor"/>
+    <rect x="2" y="7" width="12" height="1" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="hdr">
+  <a class="logo" href="index.html" aria-label="Pixel Forge, home">
+    <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+      <rect x="1" y="0" width="6" height="1" fill="#7dff9b"/><rect x="1" y="1" width="2" height="6" fill="#7dff9b"/>
+      <rect x="3" y="3" width="3" height="1" fill="#ff3da5"/><rect x="5" y="6" width="2" height="2" fill="#ffb000"/>
+    </svg>
+    <span>PIXEL <em>FORGE</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="games.html" aria-current="page">Games</a>
+    <a href="play.html">Play</a>
+    <a href="devlog.html">Devlog</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+</header>
+
+<main id="main">
+  <section aria-labelledby="g-title" data-theme="magenta" style="padding-bottom:var(--s6)">
+    <div class="wrap" style="position:relative">
+      <svg class="cloud" data-speed=".25" style="position:absolute;right:2%;top:10px;width:180px;color:#1c1c52;opacity:.5;z-index:0" viewBox="0 0 16 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#cloud"/></svg>
+      <span class="eyebrow">Catalogue, 6 titles</span>
+      <h1 id="g-title" class="glitch" data-text="GAMES">GAMES</h1>
+      <p class="lead" style="margin-top:var(--s4)">Six games, one studio. Every box art below is drawn in canvas from a seed, so the covers are as old as the game they belong to.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="list-title" data-theme="ice" style="padding-top:var(--s5)">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <h2 id="list-title" class="sr">Game list</h2>
+          <div class="tabs" role="group" aria-label="Filter by status">
+            <button type="button" data-filter="all" aria-pressed="true">All 6</button>
+            <button type="button" data-filter="out" aria-pressed="false">Out now</button>
+            <button type="button" data-filter="ea" aria-pressed="false">Early Access</button>
+            <button type="button" data-filter="dev" aria-pressed="false">In development</button>
+          </div>
+        </div>
+        <p id="count" role="status" aria-live="polite">Showing 6 of 6 games.</p>
+      </div>
+
+      <div class="games" id="grid">
+        <article class="game rv" data-status="out">
+          <canvas class="art" width="48" height="48" data-art="moth" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="MOTH LANTERN">MOTH LANTERN</h3>
+          <p>Puzzle platformer. A moth carries light through a city that forgot the dark. 14 levels, one lantern, no death screen.</p>
+          <div class="row"><span class="chip">Out 14 Mar 2026</span><span class="price">9.99</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Moth Lantern">Wishlist</button></div>
+        </article>
+        <article class="game rv" data-status="out" data-d="60">
+          <canvas class="art" width="48" height="48" data-art="grid" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="GRIDRUNNER">GRIDRUNNER</h3>
+          <p>Arcade defence on a 240 pixel screen. Rising waves, three lives, a cabinet frame. Playable in your browser.</p>
+          <div class="row"><span class="chip">Out 2 Jun 2025</span><span class="price">4.99</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Gridrunner">Wishlist</button></div>
+        </article>
+        <article class="game rv" data-status="ea" data-d="120">
+          <canvas class="art" width="48" height="48" data-art="bazaar" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="BITROT BAZAAR">BITROT BAZAAR</h3>
+          <p>Roguelike shop sim. Every item decays a little each day, so you sell fast or sell rotten. Updated every second Friday.</p>
+          <div class="row"><span class="chip c2">Early Access</span><span class="price">7.49</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Bitrot Bazaar">Wishlist</button></div>
+        </article>
+        <article class="game rv" data-status="out" data-d="180">
+          <canvas class="art" width="48" height="48" data-art="tide" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="TIDEWALKER">TIDEWALKER</h3>
+          <p>Exploration game about a coastline that is redrawn every tide. Quiet, slow, and better with headphones.</p>
+          <div class="row"><span class="chip">Out 9 Nov 2024</span><span class="price">4.99</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Tidewalker">Wishlist</button></div>
+        </article>
+        <article class="game rv" data-status="out" data-d="240">
+          <canvas class="art" width="48" height="48" data-art="salt" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="SALT CHOIR">SALT CHOIR</h3>
+          <p>Rhythm game for one button. Sixteen singers, sixteen notes, and a score that rewards the one you almost missed.</p>
+          <div class="row"><span class="chip">Out 3 Aug 2023</span><span class="price">3.99</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Salt Choir">Wishlist</button></div>
+        </article>
+        <article class="game rv" data-status="dev" data-d="300">
+          <canvas class="art" width="48" height="48" data-art="cart" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="CARTRIDGE ZERO">CARTRIDGE ZERO</h3>
+          <p>Adventure in a world that runs on old cartridges. Our biggest project yet. Target window: spring 2027.</p>
+          <div class="row"><span class="chip c3">In development</span><span class="price">TBA</span>
+            <button class="wish" type="button" aria-pressed="false" data-title="Cartridge Zero">Wishlist</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ct-title" data-theme="amber">
+    <div class="wrap dispatch">
+      <div class="rv">
+        <span class="eyebrow">Press and publishers</span>
+        <h2 id="ct-title">Want a key for review?</h2>
+        <p class="lead" style="margin-top:var(--s3)">We send Steam-style keys to reviewers two weeks before launch, with a one-page fact sheet and a box art pack.</p>
+      </div>
+      <form class="rv" data-demo data-sent="Demo only. Nothing was sent." aria-labelledby="ct-title">
+        <div class="field">
+          <label for="pn">Outlet name</label>
+          <input id="pn" name="outlet" type="text" required autocomplete="organization" placeholder="Your publication">
+        </div>
+        <div class="field" style="margin-top:var(--s3)">
+          <label for="pg">Game you want to review</label>
+          <select id="pg" name="game">
+            <option>Moth Lantern</option><option>Gridrunner</option><option>Bitrot Bazaar</option><option>Tidewalker</option><option>Salt Choir</option><option>Cartridge Zero</option>
+          </select>
+        </div>
+        <div style="margin-top:var(--s3)">
+          <button class="btn" type="submit"><span class="idle-state">Request a key</span><span class="sent-state">Request sent</span></button>
+        </div>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <h2 style="font-size:14px;margin-bottom:var(--s3)">PIXEL FORGE</h2>
+      <p>Pixel Forge Studio, 7 Kiln Yard, Bristol. Hello at pixelforge.example.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Site</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="play.html">Play</a></li><li><a href="devlog.html">Devlog</a></li></ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@pixelforge.example">hello@pixelforge.example</a></li><li><a href="mailto:press@pixelforge.example">press@pixelforge.example</a></li></ul>
+    </div>
+    <p class="fine">Pixel Forge is a fictional concept created as a design demo. The studio, games, people, prices and addresses are all invented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pixel.js"></script>
+</body>
+</html>

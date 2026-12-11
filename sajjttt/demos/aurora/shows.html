@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Observatory | Shows and seat map (concept)</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="aurora.css">
+</head>
+<body data-theme="deep">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional planetarium</span> ← Portfolio</a>
+<canvas class="sky" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html"><i aria-hidden="true"></i>Aurora</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <nav class="menu" id="menu" aria-label="Main" hidden>
+    <a href="index.html">Home</a>
+    <a href="planets.html">Planets</a>
+    <a href="shows.html" aria-current="page">Shows</a>
+    <a href="visit.html">Visit</a>
+    <a class="menu-cta" href="#seats">Book a seat · €14</a>
+  </nav>
+</header>
+
+<main>
+  <section class="phero" data-theme="deep" aria-labelledby="sh-title">
+    <div class="wrap">
+      <p class="eyebrow">Shows · Dome A and the telescope deck</p>
+      <h1 id="sh-title">Choose your seat <em>under the dome.</em></h1>
+      <p class="lede" style="margin-top:6px">Every seat faces the centre of the dome. Pick a show, tap seats on the arc, and the total updates as you go. Up to eight seats online.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" id="seats" data-theme="aurora" aria-labelledby="seats-title">
+    <div class="wrap picker">
+      <div>
+        <div class="actions" role="group" aria-label="Choose a show" style="margin-bottom:22px">
+          <button class="chip" type="button" data-show="0" aria-pressed="false">Deep Sky Tuesday · 19:00</button>
+          <button class="chip" type="button" data-show="1" aria-pressed="true">Starfield Live · 20:30</button>
+          <button class="chip" type="button" data-show="2" aria-pressed="false">Telescope Friday · 22:00</button>
+        </div>
+        <h2 id="seats-title" class="sr">Seat map</h2>
+        <div class="dome-wrap" tabindex="0" aria-label="Seat map, scroll sideways on small screens">
+          <div class="dome">
+            <div class="dome-ring" aria-hidden="true"></div>
+            <div class="bowl" role="group" aria-label="Seats"></div>
+            <div class="stagebar" aria-hidden="true"></div>
+            <span class="stagelab" aria-hidden="true">Stage</span>
+          </div>
+        </div>
+        <p class="dome-hint">Swipe the map sideways on small screens. Rows A and B sit closest to the stage.</p>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:rgba(154,170,255,.3)"></i>Available</span>
+          <span><i style="background:var(--accent)"></i>Your seats</span>
+          <span><i style="background:rgba(255,255,255,.06)"></i>Taken</span>
+        </div>
+      </div>
+
+      <div class="ticket rv">
+        <p class="mono" style="color:var(--accent)">Your selection</p>
+        <div class="ticket-total"><span>Total</span><b id="seat-total">€0</b></div>
+        <p class="mono" id="seat-count">No seats yet</p>
+        <div class="seat-list" id="seat-list"></div>
+        <p class="live" id="seat-live" aria-live="polite"></p>
+        <button class="chip" type="button" id="seat-clear" style="margin-top:12px">Clear seats</button>
+        <form data-demo data-sent="Demo only. Nothing was sent." style="margin-top:22px">
+          <input type="hidden" id="seat-field" name="seats" value="">
+          <div class="field"><label for="f-name">Name on booking</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+          <div class="actions" style="margin-top:20px"><button class="btn" type="submit">Reserve seats</button></div>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="deep" aria-labelledby="what-title" style="padding-top:40px">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="eyebrow">Before you come</p>
+          <h2 id="what-title" class="rv" style="margin-top:20px">What each seat gets.</h2>
+        </div>
+        <p class="lede rv" data-d="120">Seats are fixed for the whole show. Lights go amber at the start and the dome goes dark at the end, never in between.</p>
+      </div>
+      <div class="show-grid">
+        <article class="card rv"><p class="mono">Duration</p><h3 style="margin:16px 0 10px">45 minutes, seated</h3><p class="lede" style="font-size:16px">Reclining seats with a fixed head rest. Ninety seconds of lights-up at the end so eyes can adjust.</p></article>
+        <article class="card rv" data-d="120"><p class="mono">Access</p><h3 style="margin:16px 0 10px">Step-free and hearing loop</h3><p class="lede" style="font-size:16px">Four wheelchair bays in row A, with a companion seat beside each. The dome has a hearing loop on every show.</p></article>
+        <article class="card rv" data-d="240"><p class="mono">Ages</p><h3 style="margin:16px 0 10px">Six and up, lap seats under six</h3><p class="lede" style="font-size:16px">Shows are made for ages six and up. Under-sixes sit on a lap, and the narration is kept under 40 minutes for them.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h3>Aurora Observatory</h3>
+      <p>A fictional planetarium and telescope deck on Halverston Ridge. Built as a design demo.</p>
+      <small>This is a fictional concept created as a design demo. No real venue, people or bookings exist.</small>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="planets.html">Planets</a></li><li><a href="visit.html">Visit</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@aurora.example">hello@aurora.example</a></li><li>14 Kestrel Hill Road</li><li>Halverston Ridge</li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="aurora.js"></script>
+</body>
+</html>

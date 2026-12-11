@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing | Brightbook (concept)</title>
+  <meta name="robots" content="noindex">
+  <script>document.documentElement.className += " js"</script>
+  <link rel="stylesheet" href="../../fonts/fonts.css">
+  <link rel="stylesheet" href="bright.css">
+  <link rel="stylesheet" href="../concept.css">
+</head>
+<body>
+  <div class="curtain"></div><div class="pbar"></div>
+  <a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional app</span> ← Portfolio</a>
+  <header class="nav">
+    <a class="logo" href="index.html"><i></i>Brightbook</a>
+    <ul><li><a href="index.html#features">Features</a></li><li><a class="on" href="pricing.html">Pricing</a></li></ul>
+    <a class="btn dark" href="pricing.html">Start free</a>
+  </header>
+
+  <main>
+    <div class="p-head">
+      <h1>Simple pricing.</h1>
+      <p>Start free. Upgrade when your business grows.</p>
+      <div class="switch" role="group" aria-label="Billing period"><span class="thumb"></span>
+        <button data-p="m" aria-pressed="true">Monthly</button><button data-p="y" aria-pressed="false">Yearly<em>-20%</em></button></div>
+    </div>
+
+    <div class="plans">
+      <article class="plan rv"><h3>Free</h3><p class="d">For trying it out.</p>
+        <div class="price">€<span data-m="0" data-y="0">0</span><small>/month</small></div>
+        <ul><li>5 invoices per month</li><li>One currency</li><li>Email support</li></ul>
+        <a class="btn dark" href="index.html">Start free</a></article>
+      <article class="plan pro rv" data-d="100"><span class="badge">Most popular</span><h3>Pro</h3><p class="d">For solo freelancers.</p>
+        <div class="price">€<span data-m="12" data-y="10">12</span><small class="per">/month</small></div>
+        <ul><li>Unlimited invoices</li><li>Automatic reminders</li><li>Multi-currency</li><li>Receipt scanning</li></ul>
+        <a class="btn" href="index.html">Choose Pro</a></article>
+      <article class="plan rv" data-d="200"><h3>Studio</h3><p class="d">For small teams.</p>
+        <div class="price">€<span data-m="29" data-y="23">29</span><small class="per">/month</small></div>
+        <ul><li>Everything in Pro</li><li>Up to 5 team members</li><li>Roles and approvals</li><li>Priority support</li></ul>
+        <a class="btn dark" href="index.html">Choose Studio</a></article>
+    </div>
+
+    <section>
+      <div class="wrap"><div class="head rv"><h2>Compare plans</h2></div>
+        <div class="cmp rv"><table>
+          <thead><tr><th></th><th>Free</th><th>Pro</th><th>Studio</th></tr></thead>
+          <tbody>
+            <tr><td>Invoices per month</td><td>5</td><td>Unlimited</td><td>Unlimited</td></tr>
+            <tr><td>Payment reminders</td><td>—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Multi-currency</td><td>—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Receipt scanning</td><td>—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Team members</td><td>1</td><td>1</td><td>5</td></tr>
+            <tr><td>Support</td><td>Email</td><td>Email</td><td>Priority</td></tr>
+          </tbody></table></div></div>
+    </section>
+
+    <section>
+      <div class="wrap"><div class="head rv"><h2>Questions</h2></div>
+        <div class="faq rv">
+          <details><summary>Can I change plans later?</summary><p>Yes. Upgrade or downgrade at any time. Changes apply from your next billing date.</p></details>
+          <details><summary>Do my clients need an account to pay?</summary><p>No. They open a link, review the invoice and pay online.</p></details>
+          <details><summary>What happens when I go over five invoices on Free?</summary><p>You can keep your existing invoices. To create more that month, upgrade to Pro.</p></details>
+          <details><summary>Can I export my data?</summary><p>Yes. Export invoices and reports as CSV or PDF whenever you like.</p></details>
+        </div></div>
+    </section>
+
+    <div class="band rv"><span class="bl a"></span><span class="bl b"></span><span class="bl c"></span>
+      <h2>Ready when you are.</h2><p>Your first five invoices are on us.</p><a class="btn light" href="index.html">Start free</a></div>
+  </main>
+
+  <footer><span><b>Brightbook</b> · Fictional product created as a design concept.</span><span>hello@brightbook.example</span></footer>
+  <script src="../shared.js"></script>
+  <script src="bright.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brightbook | Invoicing for freelancers (concept)</title>
+  <meta name="robots" content="noindex">
+  <script>document.documentElement.className += " js"</script>
+  <link rel="stylesheet" href="../../fonts/fonts.css">
+  <link rel="stylesheet" href="bright.css">
+  <link rel="stylesheet" href="../concept.css">
+</head>
+<body>
+  <div class="curtain"></div><div class="pbar"></div>
+  <a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional app</span> ← Portfolio</a>
+
+  <header class="nav">
+    <a class="logo" href="index.html"><i></i>Brightbook</a>
+    <ul><li><a href="index.html#features">Features</a></li><li><a href="pricing.html">Pricing</a></li></ul>
+    <a class="btn dark" href="pricing.html">Start free</a>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:50px">
+      <div>
+        <span class="chip"><b>New</b>Automatic payment reminders</span>
+        <h1>Invoices that get paid on time.</h1>
+        <p class="lead">Brightbook helps freelancers and small studios send clear invoices, chase late payments politely and see what is coming in.</p>
+        <form class="signup" data-demo data-sent="Thanks! (demo)"><input type="email" placeholder="you@example.com" aria-label="Email" required><button class="btn" type="submit">Start free</button></form>
+        <p class="fine">Free for your first five invoices. No card needed.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="inv" id="inv">
+          <header><div><b>Invoice #1042</b><small>Fable &amp; Co</small></div><span class="state" data-s="draft">Draft</span></header>
+          <div class="lines"><div><span>Brand identity</span><span>€1,800</span></div><div><span>Website design</span><span>€2,400</span></div><div><span>Revisions</span><span>€300</span></div></div>
+          <div class="total"><span>Total</span><span>€4,500</span></div>
+        </div>
+        <div class="chart">
+          <small>This month</small><b>€<span data-count="12480">12,480</span></b>
+          <svg viewBox="0 0 280 90"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99bff"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></linearGradient></defs>
+            <path class="a" d="M0 80 C40 70 50 40 90 50 S150 80 180 40 S240 20 280 8 V90 H0Z"/><path class="l" d="M0 80 C40 70 50 40 90 50 S150 80 180 40 S240 20 280 8"/></svg>
+        </div>
+        <div class="toasts">
+          <div class="toast"><i>€</i><div><b>Payment received</b><span>Fable &amp; Co paid €1,200</span></div></div>
+          <div class="toast"><i>!</i><div><b>Reminder sent</b><span>Invoice #1039 is 3 days late</span></div></div>
+          <div class="toast"><i>✓</i><div><b>Invoice viewed</b><span>Opened by Lumo Energy</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="head rv"><h2>Everything in one calm place</h2><p>Less admin, more of the work you actually enjoy.</p></div>
+        <div class="bento">
+          <article class="tile t-rem rv">
+            <div class="art"><svg class="bell" viewBox="0 0 24 24" fill="none" stroke="#6a4bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10.300 21a1.940 1.940 0 0 0 3.400 0"/></svg>
+              <div class="tl"><i style="left:0"></i><i style="left:45%"></i><i style="left:calc(100% - 16px)"></i></div>
+              <div class="tl-l"><span>Sent</span><span>Reminder</span><span>Final notice</span></div></div>
+            <h3>Reminders that run themselves</h3><p>Polite follow-ups go out on a schedule you set once.</p></article>
+          <article class="tile t-cur rv" data-d="80">
+            <div class="tick"><div>
+              <span><b>EUR</b><span>1.00</span></span><span><b>USD</b><span>1.08</span></span><span><b>GBP</b><span>0.85</span></span><span><b>CHF</b><span>0.97</span></span><span><b>SEK</b><span>11.40</span></span>
+              <span><b>EUR</b><span>1.00</span></span><span><b>USD</b><span>1.08</span></span><span><b>GBP</b><span>0.85</span></span><span><b>CHF</b><span>0.97</span></span><span><b>SEK</b><span>11.40</span></span>
+            </div></div><h3>Any currency</h3><p>Bill in theirs, report in yours.</p></article>
+          <article class="tile t-rep rv" data-d="160">
+            <div class="bars"><i style="--h:40%;--i:0"></i><i style="--h:62%;--i:1"></i><i style="--h:48%;--i:2"></i><i style="--h:78%;--i:3"></i><i style="--h:66%;--i:4"></i><i style="--h:92%;--i:5"></i></div>
+            <h3>Reports you read</h3><p>Income, late invoices and clients at a glance.</p></article>
+          <article class="tile t-exp rv">
+            <div class="chipx"><small>Scanned</small>€48.90</div><div class="rcpt"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <h3>Snap a receipt, done</h3><p>Expenses are read and filed for you.</p></article>
+          <article class="tile t-team rv" data-d="80">
+            <div class="av"><i>A</i><i>M</i><i>S</i><i>+4</i></div><h3>Work together</h3><p>Invite your bookkeeper in two clicks.</p></article>
+          <article class="tile t-int rv" data-d="160">
+            <div class="orb"><b></b><span><i></i></span><span><i></i></span></div><h3>Plays well with others</h3><p>Banks, calendars and your favorite tools.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="head rv"><h2>Paid in three steps</h2></div>
+        <div class="steps">
+          <div class="step rv"><h3>Create</h3><p>Pick a template, add the work, set the due date.</p></div>
+          <div class="step rv" data-d="120"><h3>Send</h3><p>One link. Your client views and pays online.</p></div>
+          <div class="step rv" data-d="240"><h3>Get paid</h3><p>We follow up, you get a notification.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="band rv"><span class="bl a"></span><span class="bl b"></span><span class="bl c"></span>
+      <h2>Send your first invoice today.</h2><p>Set up in under five minutes. Free to start.</p><a class="btn light" href="pricing.html">See pricing</a></div>
+  </main>
+
+  <footer><span><b>Brightbook</b> · Fictional product created as a design concept.</span><span>hello@brightbook.example</span></footer>
+  <script src="../shared.js"></script>
+  <script src="bright.js"></script>
+</body>
+</html>

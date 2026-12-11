@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassbank | Design your card (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Choose frosted glass, anodised or brushed metal, print your name on the card and flip it over. A fictional concept demo.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="glassbank.css">
+</head>
+<body data-page="cards" data-theme="aqua">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional fintech app</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Glassbank home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 9v10l-12 7L2 19V9z" fill="none" stroke="#4de1ff" stroke-width="1.6"/><path d="M14 2v25M2 9l12 7 12-7" fill="none" stroke="#7b6cff" stroke-width="1.6"/><path d="M14 2 26 9 14 16 2 9z" fill="#ffffff30"/></svg>
+      glassbank
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="cards.html" aria-current="page">Cards</a></li>
+      <li><a href="app.html">The app</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a class="cta" href="pricing.html">Open account</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="phead">
+    <div class="wrap">
+      <span class="mono eyebrow">Card studio</span>
+      <h1>Pick the metal. Put your name on it.</h1>
+      <p class="lede">Three materials, one card. Choose a tier, type a name and watch it print on the glass. Then flip it over.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-labelledby="studio-t">
+    <div class="wrap lab">
+      <div class="stage" data-stage data-tilt-stage>
+        <div class="deck">
+          <div class="gcard m-glass ghost" aria-hidden="true" style="--x:-120px;--y:-70px;--z:-260px;--cry:-22deg;--cz:-6deg;--glow:#4de1ff">
+            <div class="flip"><div class="face"><span class="mono">Travel</span><div class="num">•••• 0958</div></div></div>
+          </div>
+          <div class="gcard m-glass ghost" aria-hidden="true" style="--x:-70px;--y:-20px;--z:-120px;--cry:-16deg;--glow:#7b6cff">
+            <div class="flip"><div class="face"><span class="mono">Virtual</span><div class="num">•••• 7713</div></div></div>
+          </div>
+          <div class="gcard m-glass" id="hero-card" data-tier="basic" style="--x:0px;--y:0px;--z:110px;--cry:-14deg;--glow:#4de1ff" role="group" aria-labelledby="card-cap">
+            <div class="flip" id="flip">
+              <div class="face front">
+                <div class="top-line"><span class="logo">glassbank</span><span class="mono" data-tier-label>Basic</span></div>
+                <i class="chip" aria-hidden="true"></i>
+                <div class="num">4821 •••• •••• 0093</div>
+                <div class="nm" data-name>YOUR NAME</div>
+              </div>
+              <div class="face back" aria-hidden="true">
+                <i class="stripe"></i>
+                <div class="sign"><span data-sign-name>YOUR NAME</span><span>0093</span></div>
+                <div class="foot"><span>glassbank.example</span><span>Freeze: 1 tap</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ctl">
+        <div>
+          <span class="mono eyebrow" id="card-cap">Material</span>
+          <div class="tiers" role="radiogroup" aria-label="Card tier">
+            <button class="tier" type="button" role="radio" aria-checked="true" data-tier-btn="basic"><span class="swatch sw-glass" aria-hidden="true"></span><b>Basic</b><span>Frosted glass</span></button>
+            <button class="tier" type="button" role="radio" aria-checked="false" data-tier-btn="plus" tabindex="-1"><span class="swatch sw-anod" aria-hidden="true"></span><b>Plus</b><span>Anodised</span></button>
+            <button class="tier" type="button" role="radio" aria-checked="false" data-tier-btn="metal" tabindex="-1"><span class="swatch sw-brush" aria-hidden="true"></span><b>Metal</b><span>Brushed steel</span></button>
+          </div>
+          <p class="material-note" aria-live="polite" data-note style="margin-top:14px">Frosted glass with a 22 px blur. Light, bright, and the easiest to read through.</p>
+        </div>
+
+        <div class="spec" data-spec>
+          <div><b data-w>14 g</b><span>Weight</span></div>
+          <div><b data-t>0.8 mm</b><span>Thickness</span></div>
+          <div><b data-p>€0</b><span>Monthly</span></div>
+        </div>
+
+        <div class="field">
+          <label for="name">Name on the card</label>
+          <input id="name" type="text" maxlength="22" autocomplete="name" placeholder="Type your name" value="">
+          <p class="hint">Up to 22 characters. The name prints live on the front and the back.</p>
+        </div>
+
+        <div class="row">
+          <button class="btn" type="button" id="flipBtn" aria-pressed="false">Flip to back</button>
+          <button class="btn ghost" type="button" id="resetBtn">Reset name</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="violet" aria-labelledby="mat-t">
+    <div class="wrap">
+      <div class="rv">
+        <span class="mono eyebrow">How each material is made</span>
+        <h2 id="mat-t">Three finishes, all of them CSS.</h2>
+        <p style="margin-top:20px;max-width:36em">No images. Each face is a stack of gradients, a grain texture drawn by an SVG filter and a sheen that follows where you point.</p>
+      </div>
+      <div class="stack-row">
+        <article class="panel mat-card rv">
+          <span class="mono">Basic · 14 g</span>
+          <div><h3>Frosted glass</h3><p style="font-size:15px;margin-top:10px">A 26 px backdrop blur refracts the orbs behind. Two light gradients make the edge, grain makes the surface.</p></div>
+        </article>
+        <article class="panel mat-card rv" data-d="100" style="background:linear-gradient(150deg,#2a1d6b,#5a46e0 40%,#1d6f9e);">
+          <span class="mono" style="color:#c9f6ff">Plus · 22 g</span>
+          <div><h3>Anodised</h3><p style="font-size:15px;margin-top:10px;color:#dfe8ff">Violet to aqua with a fine repeating line that reads as satin. A moving sheen crosses it when you tilt.</p></div>
+        </article>
+        <article class="panel mat-card rv" data-d="200" style="background:linear-gradient(118deg,#7a8397,#eef3fb 22%,#8a93a6 44%,#dfe6f1 66%,#6d7587);color:#0d1222">
+          <span class="mono" style="color:#27304a">Metal · 31 g</span>
+          <div><h3 style="color:#0d1222">Brushed steel</h3><p style="font-size:15px;margin-top:10px;color:#27304a">Horizontal grooves on a seven-stop gradient. The lightest material shows the sheen most clearly.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="fl-t">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="mono eyebrow">Depth</span>
+        <h2 id="fl-t">Three layers, one tilt.</h2>
+        <p style="margin-top:20px;max-width:34em">The card in the studio sits 110 px in front of the plane, with two ghost cards behind at -120 px and -260 px. Move the pointer over the stage and all three rotate together, so the glass behind is always seen through the glass in front.</p>
+        <ul class="bullets">
+          <div><b>Perspective 1400 px</b><span>One wrapper sets the camera. Every element between it and the cards keeps the 3D context.</span></div>
+          <div><b>Flip on rotateY(180deg)</b><span>Both faces hide their back, so the reverse never shows through.</span></div>
+          <div><b>Touch safe</b><span>Vertical swipes still scroll the page on the stage.</span></div>
+        </ul>
+      </div>
+      <div class="panel rv" data-d="120" style="padding:0;overflow:visible;background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none">
+        <div class="freeze-stage" data-stage style="height:360px">
+          <div class="deck">
+            <div class="gcard m-anod" style="--x:-90px;--y:40px;--z:-100px;--cry:-20deg;--glow:#4de1ff"><div class="flip"><div class="face"><span class="mono">Layer 1 · -100 px</span><span style="font-size:18px">Anodised, far</span></div></div></div>
+            <div class="gcard m-glass" style="--x:0px;--y:-10px;--z:0px;--cry:-20deg;--glow:#7b6cff"><div class="flip"><div class="face"><span class="mono">Layer 2 · 0 px</span><span style="font-size:18px">Frosted, middle</span></div></div></div>
+            <div class="gcard m-brush" style="--x:90px;--y:-50px;--z:110px;--cry:-20deg;--glow:#ff7ad9"><div class="flip"><div class="face"><span class="mono">Layer 3 · +110 px</span><span style="font-size:18px">Brushed, near</span></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" style="margin:0">glassbank</a>
+      <small>Glassbank is a fictional concept created as a design demo. Not a real bank, product or offer. Figures are illustrative.</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="cards.html">Cards</a><a href="app.html">The app</a><a href="pricing.html">Pricing</a><a href="mailto:hello@glassbank.example">hello@glassbank.example</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="glassbank.js"></script>
+</body>
+</html>

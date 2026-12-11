@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Motors | Book a test drive (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="nova.css">
+</head>
+<body data-theme="dark">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional electric car brand</span> ← Portfolio</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="index.html" aria-label="Nova Motors home"><i></i>NOVA</a>
+  <nav aria-label="Main">
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="configure.html">Configure</a></li>
+      <li><a href="specs.html">Specs</a></li>
+      <li><a href="drive.html" aria-current="page">Test drive</a></li>
+    </ul>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+</header>
+<div class="drawer" id="menu" aria-label="Mobile menu">
+  <a href="index.html">Home</a>
+  <a href="configure.html">Configure</a>
+  <a href="specs.html">Specs</a>
+  <a href="drive.html" aria-current="page">Test drive</a>
+</div>
+
+<main>
+  <section class="hero-drive" data-theme="dark" aria-labelledby="drive-h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Test drive</p>
+        <h1 class="h1" id="drive-h" style="font-size:clamp(50px,8.6vw,140px)">Your road, <b>first.</b></h1>
+        <p class="lede">A 40 minute loop with a Nova specialist, on roads you choose: motorway, hills or the city at night. Free, no commitment, and you keep the car for an hour on the way back.</p>
+      </div>
+      <div class="orb-wrap" aria-hidden="true">
+        <div class="orb" data-orb>
+          <div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div>
+          <span class="core-dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="steel" aria-labelledby="book-h">
+    <div class="wrap">
+      <p class="eyebrow" id="book-h">Book a drive</p>
+      <h2 class="h2" style="margin-bottom:56px">Pick a model, <b>a slot, a city.</b></h2>
+      <div class="book">
+        <form class="form" data-demo data-sent="Demo only. Nothing was sent." novalidate>
+          <div class="fld">
+            <p class="lbl" id="lg-model">Model</p>
+            <div class="models" role="radiogroup" aria-labelledby="lg-model">
+              <label><span><input type="radio" name="model" value="arc" data-name="Nova Arc" checked> Nova Arc</span><small>Sedan, from $58,900</small></label>
+              <label><span><input type="radio" name="model" value="aura" data-name="Nova Aura"> Nova Aura</span><small>Crossover, from $64,500</small></label>
+              <label><span><input type="radio" name="model" value="vex" data-name="Nova Vex"> Nova Vex</span><small>Coupe, from $79,000</small></label>
+            </div>
+          </div>
+          <div class="fld">
+            <label for="drive-name">Full name</label>
+            <input type="text" id="drive-name" name="name" autocomplete="name" placeholder="Ada Lovelace" required>
+          </div>
+          <div class="fld">
+            <label for="drive-mail">Email</label>
+            <input type="email" id="drive-mail" name="email" autocomplete="email" placeholder="you@brand.example" required>
+          </div>
+          <div class="fld">
+            <label for="drive-date">Date</label>
+            <input type="date" id="drive-date" name="date" required>
+          </div>
+          <div class="fld">
+            <label for="drive-city">City</label>
+            <select id="drive-city" name="city" style="min-height:52px;padding:0 18px;border-radius:14px;border:0;background:#0b1422;box-shadow:inset 0 0 0 1px var(--line);font-size:16px;color-scheme:dark">
+              <option>Berlin</option><option>Lisbon</option><option>Oslo</option><option>Milan</option>
+            </select>
+          </div>
+          <div class="fld">
+            <p class="lbl" id="lg-slot">Time slot</p>
+            <div class="slots" role="group" aria-labelledby="lg-slot" data-slots>
+              <button class="slot" type="button" aria-pressed="false">09:00</button>
+              <button class="slot" type="button" aria-pressed="false" disabled>11:30</button>
+              <button class="slot" type="button" aria-pressed="false">14:00</button>
+              <button class="slot" type="button" aria-pressed="false">16:30</button>
+              <button class="slot" type="button" aria-pressed="false" disabled>18:30</button>
+            </div>
+            <p class="help" data-slot-help aria-live="polite">Choose a slot. Each drive lasts 40 minutes.</p>
+          </div>
+          <div>
+            <button class="btn blue" type="submit">Request this drive</button>
+          </div>
+        </form>
+
+        <aside class="sum card" aria-label="Booking summary">
+          <p class="k">Your booking</p>
+          <dl style="margin-top:20px">
+            <div><dt>Model</dt><dd data-sum="model">Nova Arc</dd></div>
+            <div><dt>Date</dt><dd data-sum="date">Pick a date</dd></div>
+            <div><dt>Time</dt><dd data-sum="time">Pick a time</dd></div>
+            <div><dt>City</dt><dd data-sum="city">Berlin</dd></div>
+          </dl>
+          <p class="help" style="margin-top:20px;font-size:13px;color:var(--mute)">Your specialist confirms by email within two working days. Bring a driving licence.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="notice">Nova Motors is a fictional concept created as a design demo. Nothing is booked and no data is stored.</p>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="configure.html">Configure</a><a href="specs.html">Specs</a><a href="mailto:hello@nova.example">hello@nova.example</a></nav>
+  </div>
+</footer>
+<script src="../shared.js"></script>
+<script src="nova.js"></script>
+</body>
+</html>

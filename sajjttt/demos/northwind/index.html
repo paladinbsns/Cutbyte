@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind | Travel booking (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="northwind.css">
+</head>
+<body data-theme="sand">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional travel booking</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Northwind home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#ffb48a" stroke-width="2"/><path d="M16 4 L19.5 16 L16 28 L12.5 16Z" fill="#f27d72"/><path d="M4 16 L16 12.5 L28 16 L16 19.5Z" fill="#fff3e6" opacity=".9"/></svg>
+      Northwind
+    </a>
+    <nav class="nav" id="menu" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="trip.html">Sample trip</a>
+      <a href="plan.html">Planner</a>
+      <a class="cta" href="plan.html">Price a trip</a>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. Hero -->
+  <section class="hero" data-theme="dusk" aria-labelledby="hero-title" style="padding-block:0">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="sun" aria-hidden="true"></div>
+    <div class="ridges" aria-hidden="true" data-speed=".08">
+      <svg class="far" viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#6b4a8a" opacity=".55" d="M0 190 L110 120 L200 170 L320 70 L440 160 L560 96 L700 180 L830 60 L960 150 L1090 90 L1210 170 L1320 110 L1440 160 L1440 300 L0 300Z"/></svg>
+    </div>
+    <div class="ridges" aria-hidden="true" data-speed=".16" style="height:50vh">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#4d3a72" d="M0 200 L150 130 L260 186 L400 110 L540 190 L680 120 L820 200 L960 128 L1100 196 L1240 118 L1360 180 L1440 150 L1440 300 L0 300Z"/></svg>
+    </div>
+    <div class="ridges" aria-hidden="true" data-speed=".26" style="height:36vh">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#2a2148" d="M0 230 L120 170 L240 224 L380 150 L520 220 L640 176 L780 236 L930 168 L1070 230 L1200 180 L1330 226 L1440 196 L1440 300 L0 300Z"/></svg>
+    </div>
+    <div class="ridges" aria-hidden="true" style="height:22vh">
+      <svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#1c1633" d="M0 120 L180 70 L300 110 L470 40 L620 104 L780 64 L930 118 L1100 56 L1260 108 L1440 72 L1440 200 L0 200Z"/></svg>
+    </div>
+    <div class="wrap hero-copy">
+      <p class="eyebrow" style="color:var(--peach)">Travel planned like a letter from a local</p>
+      <h1 id="hero-title"><span class="w" style="--i:0">Go</span> <span class="w" style="--i:1">where</span> <span class="w" style="--i:2">the</span> <span class="w" style="--i:3">light</span><br><span class="w" style="--i:4">is</span> <span class="w" style="--i:5"><em>different.</em></span></h1>
+      <p class="lede">Northwind designs nine-day coastal loops, mountain circuits and desert nights for people who want a local's detail with a studio's polish. Every price is shown before you book, and every stop is confirmed by someone who has slept there.</p>
+      <div class="hero-actions">
+        <a class="btn" href="plan.html">Price your trip <svg class="arr" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+        <a class="btn ghost" href="destinations.html">Browse 9 places</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Stats -->
+  <section class="stats" data-theme="dusk" aria-label="Northwind in numbers">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat rv"><strong data-count="4" data-suffix="">0</strong><span>choices to build a trip: travellers, nights, stay and add-ons</span></div>
+        <div class="stat rv" data-d="120"><strong data-count="1" data-suffix="">0</strong><span>local guide per region, based in that region</span></div>
+        <div class="stat rv" data-d="240"><strong data-count="0" data-suffix="">0</strong><span>mystery lines on the invoice: every add-on shows its price</span></div>
+        <div class="stat rv" data-d="360"><strong data-count="9" data-suffix="">0</strong><span>regions, from sea cliffs to salt flats</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Featured polaroids -->
+  <section aria-labelledby="feat-title">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s4);margin-bottom:var(--s6)">
+        <p class="eyebrow rv">Three places people keep coming back to</p>
+        <h2 class="xl rv" id="feat-title">Pictures you <em>could</em> take yourself.</h2>
+      </div>
+      <ul class="grid" style="list-style:none;padding:0;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(32px,4vw,56px) var(--s4)">
+        <li class="rv" style="display:flex">
+          <article class="polaroid" style="--tilt:-3deg">
+            <div class="pic" style="--sky-a:#ffe0c9;--sky-b:#ffb48a;--sky-c:#f27d72;--sun:#fff3e6;--far:#6b4a8a;--near:#1c1633"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Lanterna Bay</h3><small>from $180 / night</small></div>
+            <p style="padding:0 4px;color:#4d4266;font-size:.95rem">Salt-white houses above a bay that lights up after dusk. Best in late spring.</p>
+            <button class="save" type="button" data-save="lanterna" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="rv" data-d="150" style="display:flex">
+          <article class="polaroid" style="--tilt:2.4deg">
+            <div class="pic alt" style="--sky-a:#fff3e6;--sky-b:#e7c1d6;--sky-c:#6b4a8a;--sun:#ffb48a;--far:#4d3a72;--near:#2a2148;--sx:24%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Kiln Coast</h3><small>from $250 / night</small></div>
+            <p style="padding:0 4px;color:#4d4266;font-size:.95rem">Old glass kilns turned into guest rooms, and a ridge walk that ends at breakfast.</p>
+            <button class="save" type="button" data-save="kiln" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="rv" data-d="300" style="display:flex">
+          <article class="polaroid" style="--tilt:-1.5deg">
+            <div class="pic" style="--sky-a:#ffb48a;--sky-b:#f27d72;--sky-c:#3a2a5e;--sun:#fff3e6;--far:#2a2148;--near:#120e25;--sx:66%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Varda Highlands</h3><small>from $420 / night</small></div>
+            <p style="padding:0 4px;color:#4d4266;font-size:.95rem">Snow-line lodges, a guided night sky and a sled track you will talk about for years.</p>
+            <button class="save" type="button" data-save="varda" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+      </ul>
+      <div style="margin-top:var(--s6)" class="rv"><a class="link" href="destinations.html">See all nine places <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 4. Passport -->
+  <section data-theme="dawn" aria-labelledby="pass-title">
+    <div class="wrap grid" style="grid-template-columns:1fr;gap:var(--s6)">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s4)">
+        <p class="eyebrow rv">The passport</p>
+        <h2 class="xl rv" id="pass-title">Every trip ends with a <em>stamp.</em></h2>
+        <p class="lede rv">Each stop gives you a stamp for a paper passport we mail after you return. The ink is made to a local recipe, and each one carries the date you actually arrived, not the date you booked.</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:center;gap:var(--s5)">
+        <div class="stamp-wrap rv"><div class="stamp"><span>Arrived<b>14·08</b>Lanterna Bay</span></div></div>
+        <div class="stamp-wrap rv" data-d="120"><div class="stamp navy"><span>Checked in<b>17·08</b>Kiln Coast</span></div></div>
+        <div class="stamp-wrap rv" data-d="240"><div class="stamp"><span>Summit<b>02·10</b>Varda</span></div></div>
+        <div class="stamp-wrap rv" data-d="360"><div class="stamp navy"><span>Departed<b>09·10</b>Mistral</span></div></div>
+      </div>
+      <ul class="grid rv" style="list-style:none;padding:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">Real dates only.</strong><p style="margin-top:6px">Stamps read the day you checked in, verified against your hotel.</p></li>
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">Ten ink colours.</strong><p style="margin-top:6px">Each region has its own. Ask a guide and they will tell you why.</p></li>
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">Mailed in a week.</strong><p style="margin-top:6px">Your passport arrives in a card envelope within seven days of return.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. How it works -->
+  <section aria-labelledby="how-title" style="background:var(--navy);color:var(--sand)" data-theme="dusk">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s4);margin-bottom:var(--s6)">
+        <p class="eyebrow rv">How a trip gets made</p>
+        <h2 class="xl rv" id="how-title">Three steps. <em>No surprises.</em></h2>
+      </div>
+      <ol class="grid steps" style="list-style:none;padding:0;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <li class="step rv">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#6b4a8a" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M8 40 C 18 20, 30 46, 48 16"/><circle cx="8" cy="40" r="5" fill="#f27d72" stroke="none"/><circle cx="48" cy="16" r="5" fill="#ffb48a" stroke="none"/></svg>
+          <span class="num">01</span>
+          <h3>Pick a shape</h3>
+          <p>Choose a loop, a base-camp week or a point-to-point route. Each one shows its nightly rhythm: early starts, slow afternoons, late dinners.</p>
+        </li>
+        <li class="step rv" data-d="150">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#6b4a8a" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><rect x="8" y="10" width="40" height="36" rx="10"/><path d="M18 26h20M18 35h12"/></svg>
+          <span class="num">02</span>
+          <h3>Set the details</h3>
+          <p>Travellers, nights, hotel tier and add-ons. The total updates as you change each one, so you can trade a night for a ridge walk in real time.</p>
+        </li>
+        <li class="step rv" data-d="300">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#6b4a8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 29 L23 42 L46 14"/></svg>
+          <span class="num">03</span>
+          <h3>Confirm the total</h3>
+          <p>One price with taxes and insurance shown, held for 72 hours. No deposit until you say yes, and a guide writes to you the same day.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. Price teaser -->
+  <section data-theme="coral" aria-labelledby="teaser-title">
+    <div class="wrap teaser">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s4)">
+        <p class="eyebrow rv">The price comes first</p>
+        <h2 class="xl rv" id="teaser-title">Sixty seconds to a <em>real</em> total.</h2>
+        <p class="lede rv">Our planner adds flights, stays, add-ons and fees in one place. Change the party size and the bar, the figures and the total all move together, so nothing is hidden until checkout.</p>
+        <div class="rv"><a class="btn navy" href="plan.html">Open the planner <svg class="arr" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a></div>
+      </div>
+      <div class="ticket rv" data-d="150" role="group" aria-label="Example total">
+        <p class="eyebrow" style="color:var(--plum)">Example quote</p>
+        <p style="font-family:var(--display);font-size:1.5rem;font-weight:700;margin-top:6px">Atelier stays, 2 travellers, 6 nights</p>
+        <dl>
+          <dt>Flights and transfers</dt><dd>$760</dd>
+          <dt>Stays (2 × 6 × $250)</dt><dd>$3,000</dd>
+          <dt>Taxes and fees (12%)</dt><dd>$451</dd>
+        </dl>
+        <div class="mini-bar" aria-hidden="true"><i style="width:18%;background:#ffb48a"></i><i style="width:71%;background:#f27d72"></i><i style="width:11%;background:#e7d9c8"></i></div>
+        <p class="big" style="margin-top:var(--s4)">$4,211</p>
+        <p style="color:#4d4266;font-size:.9rem;margin-top:4px">Total in USD, every tax shown.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Testimonials -->
+  <section aria-labelledby="quotes-title">
+    <div class="wrap">
+      <p class="eyebrow rv">How trips are planned</p>
+      <h2 class="lg rv" id="quotes-title" style="margin:var(--s3) 0 var(--s6)">Quiet, specific, <em>and priced in full.</em></h2>
+      <div class="quotes">
+        <figure class="quote rv"><p>The local guide knows which bakery opens at 5:40 and which café has the good chairs, so you rarely need a map.</p><footer><b>Local guides</b>Based in the region they plan</footer></figure>
+        <figure class="quote rv" data-d="150"><p>Adding the ridge walk changes the total by $280 and shows exactly why. No mystery line on the invoice.</p><footer><b>Itemised pricing</b>Every add-on shows its price</footer></figure>
+        <figure class="quote rv" data-d="300"><p>Days are paced gently, with time to rest, so every traveller can keep up.</p><footer><b>Gentle pacing</b>Every itinerary</footer></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Newsletter -->
+  <section data-theme="dusk" aria-labelledby="news-title" style="background:var(--navy);color:var(--sand)">
+    <div class="wrap signup">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s4)">
+        <p class="eyebrow rv">First light list</p>
+        <h2 class="xl rv" id="news-title">One letter a month, <em>no noise.</em></h2>
+        <p class="lede rv" style="color:var(--muted)">Two new routes a season, the weather that actually matters and the stamp of the month. About 600 words, never more than once a month.</p>
+      </div>
+      <form data-demo data-sent="Demo only. Nothing was sent." class="rv" style="display:grid;gap:12px" aria-describedby="news-note">
+        <label for="news-email" class="field"><span>Email address</span></label>
+        <div class="form-row">
+          <input class="input" id="news-email" type="email" name="email" placeholder="you@brand.example" autocomplete="email" required>
+          <button class="btn" type="submit" data-label="Subscribe">Subscribe</button>
+        </div>
+        <p id="news-note" class="fine-print" style="color:var(--muted);font-size:.9rem">Demo only. Nothing was sent. We would send a single opt-in email and never share your address.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--sand)">Northwind</a>
+        <p style="margin-top:12px;color:#d4c9e6;max-width:34ch">Travel planned like a letter from a local. Nine regions, 46 guides, one clear price.</p>
+      </div>
+      <nav aria-label="Footer, travel"><h3>Travel</h3><ul><li><a href="destinations.html">Destinations</a></li><li><a href="trip.html">Sample trip</a></li><li><a href="plan.html">Planner</a></li></ul></nav>
+      <nav aria-label="Footer, company"><h3>Company</h3><ul><li><a href="index.html#how-title">How it works</a></li><li><a href="index.html#quotes-title">Stories</a></li><li><a href="index.html#news-title">Newsletter</a></li></ul></nav>
+      <nav aria-label="Footer, help"><h3>Help</h3><ul><li><a href="mailto:hello@northwind.example">hello@northwind.example</a></li><li><a href="plan.html#planner">Price a trip</a></li></ul></nav>
+    </div>
+    <p class="fine"><span>Northwind is a fictional concept created as a design demo. No real bookings, companies or trademarks are involved.</span><span>© Northwind Travel (concept)</span></p>
+  </div>
+</footer>
+<div class="horizon" aria-hidden="true"></div>
+<script src="../shared.js"></script>
+<script src="northwind.js"></script>
+</body>
+</html>

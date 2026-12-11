@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom &amp; Co. | Bouquet builder (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Build a bouquet of up to five stems with a live drawing, a price, a card message and a delivery date. Fictional florist concept.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="bloom.css">
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional florist</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <symbol id="f-rose" viewBox="0 0 100 100">
+    <g fill="currentColor"><circle cx="50" cy="24" r="22"/><circle cx="75" cy="42" r="22"/><circle cx="66" cy="72" r="22"/><circle cx="34" cy="72" r="22"/><circle cx="25" cy="42" r="22"/></g>
+    <circle cx="50" cy="50" r="24" fill="currentColor" fill-opacity=".85"/>
+    <circle cx="50" cy="50" r="14" fill="#000" fill-opacity=".12"/>
+    <circle cx="50" cy="50" r="8" fill="currentColor" fill-opacity=".7"/>
+    <circle cx="48" cy="48" r="3" fill="#fff" fill-opacity=".35"/>
+  </symbol>
+  <symbol id="f-peony" viewBox="0 0 100 100">
+    <g fill="currentColor"><circle cx="74" cy="50" r="20"/><circle cx="68.4" cy="65.4" r="20"/><circle cx="54.2" cy="73.6" r="20"/><circle cx="38" cy="70.8" r="20"/><circle cx="27.4" cy="58.2" r="20"/><circle cx="27.4" cy="41.8" r="20"/><circle cx="38" cy="29.2" r="20"/><circle cx="54.2" cy="26.4" r="20"/><circle cx="68.4" cy="34.6" r="20"/></g>
+    <g fill="currentColor" fill-opacity=".8"><circle cx="60" cy="50" r="12"/><circle cx="55" cy="58.7" r="12"/><circle cx="45" cy="58.7" r="12"/><circle cx="40" cy="50" r="12"/><circle cx="45" cy="41.3" r="12"/><circle cx="55" cy="41.3" r="12"/></g>
+    <circle cx="50" cy="50" r="8" fill="#000" fill-opacity=".15"/>
+  </symbol>
+  <symbol id="f-tulip" viewBox="0 0 100 100">
+    <path d="M22 30 Q28 10 40 22 Q50 6 60 22 Q72 10 78 30 Q80 62 62 82 Q50 92 38 82 Q20 62 22 30Z" fill="currentColor"/>
+    <path d="M50 16 Q56 50 50 84 Q44 50 50 16Z" fill="#000" fill-opacity=".12"/>
+  </symbol>
+  <symbol id="f-daisy" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <ellipse cx="50" cy="20" rx="8" ry="19"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(30 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(60 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(120 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(150 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(210 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(240 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(300 50 50)"/>
+      <ellipse cx="50" cy="20" rx="8" ry="19" transform="rotate(330 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="10" fill="#e9b44c"/>
+  </symbol>
+  <symbol id="f-ranunculus" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <ellipse cx="50" cy="24" rx="15" ry="21"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(45 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(135 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(225 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="24" rx="15" ry="21" transform="rotate(315 50 50)"/>
+    </g>
+    <g fill="currentColor" fill-opacity=".8">
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(30 50 50)"/>
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(150 50 50)"/>
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(210 50 50)"/>
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="36" rx="9" ry="11" transform="rotate(330 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="8" fill="#000" fill-opacity=".12"/>
+  </symbol>
+  <symbol id="f-leaf" viewBox="0 0 40 100">
+    <path d="M20 2 Q40 50 20 98 Q0 50 20 2Z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Bloom and Co. home">Bloom <em>&amp;</em> Co.</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-open="false">
+      <a href="index.html">Home</a>
+      <a href="bouquets.html">Bouquets</a>
+      <a href="builder.html" aria-current="page">Bouquet builder</a>
+      <a href="delivery.html">Delivery</a>
+    </nav>
+    <div class="nav-cluster">
+      <a class="btn btn-small header-cta" href="builder.html">Build a bouquet</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><span class="burger-lines" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero hero-plain" data-theme="blush" aria-labelledby="builder-title" style="padding-bottom:var(--s3)">
+  <canvas class="petals" id="petals" aria-hidden="true"></canvas>
+  <div class="wrap" style="position:relative;z-index:1">
+    <p class="eyebrow">Bouquet builder</p>
+    <h1 id="builder-title">Build it, <em>watch it bloom.</em></h1>
+    <p class="lede" style="margin-top:var(--s3)">Five stems at most. The drawing, price and delivery date update as you choose, and nothing is charged here.</p>
+  </div>
+</section>
+
+<section data-theme="cream" aria-label="Build your bouquet" style="padding-top:var(--s4)">
+  <div class="wrap builder">
+
+    <div class="preview rv">
+      <div class="arch" aria-hidden="false">
+        <svg id="bouquet" class="bq-svg" viewBox="0 0 400 500" role="img" aria-label="Your bouquet"></svg>
+      </div>
+      <p class="sr" id="announce" aria-live="polite"></p>
+      <div class="note-card" aria-live="off">
+        <p id="note-text">Your note appears here.</p>
+        <span>Hand-lettered by our studio</span>
+      </div>
+      <div class="summary">
+        <ul class="lines" id="lines"></ul>
+        <div class="total"><span>Total</span><strong id="total">£0.00</strong></div>
+        <button class="btn" id="add" type="button">Add to basket</button>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </div>
+
+    <div class="build-panel">
+      <fieldset>
+        <legend>1. Flowers and colours</legend>
+        <ol class="stem-list" id="stems"></ol>
+        <button class="ghost-sm" id="add-stem" type="button" style="justify-self:start;margin-top:4px">Add a stem</button>
+        <p class="status" id="stem-count">3 of 5 stems</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Greenery</legend>
+        <div class="opts">
+          <button class="opt" type="button" data-green="none" aria-pressed="false">None<small>Free</small></button>
+          <button class="opt" type="button" data-green="eucalyptus" aria-pressed="true">Eucalyptus<small>+£4.00</small></button>
+          <button class="opt" type="button" data-green="fern" aria-pressed="false">Fern<small>+£3.00</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Packaging</legend>
+        <div class="opts">
+          <button class="opt" type="button" data-pack="wrap" aria-pressed="true">Hand-tied wrap<small>Kraft or coloured paper, bow and tag</small></button>
+          <button class="opt" type="button" data-pack="glass" aria-pressed="false">Glass cylinder vase<small>Clear vase, stems visible for a week</small></button>
+          <button class="opt" type="button" data-pack="ceramic" aria-pressed="false">Ceramic bud vase<small>Hand-thrown, Little Mere studio</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset id="wrap-fs">
+        <legend>4. Wrap colour</legend>
+        <div class="swatches" id="wrap-sw"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Card message</legend>
+        <label>Your message
+          <textarea id="msg" maxlength="140" rows="3" placeholder="Happy birthday. You were missed."></textarea>
+        </label>
+        <p class="msg-count" id="count" aria-live="off">0 / 140</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Delivery</legend>
+        <label>Delivery date
+          <input type="date" id="date" name="date">
+        </label>
+        <p class="status" id="date-msg" role="status"></p>
+        <label>Delivery zone
+          <select id="zone">
+            <option value="a">Zone A, Little Mere (LM1 to LM4), £4.50</option>
+            <option value="b">Zone B, Harbour Row (HR1 to HR6), £6.00</option>
+            <option value="c">Zone C, Outer Fields (OF1 to OF9), £9.00</option>
+          </select>
+        </label>
+        <div class="opts three" role="group" aria-label="Delivery window">
+          <button class="opt" type="button" data-win="0" aria-pressed="true">Morning<small>08:00 to 11:00</small></button>
+          <button class="opt" type="button" data-win="1" aria-pressed="false">Midday<small>11:00 to 14:00</small></button>
+          <button class="opt" type="button" data-win="2" aria-pressed="false">Afternoon<small>14:00 to 17:00</small></button>
+        </div>
+      </fieldset>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-mark">Bloom <em>&amp;</em> Co.</span>
+        <p>A florist in Little Mere, cutting at dawn and arranging by eight. Hello at <a href="mailto:hello@bloomco.example">hello@bloomco.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Shop</h4>
+        <a href="bouquets.html">Bouquets</a>
+        <a href="builder.html">Bouquet builder</a>
+        <a href="delivery.html">Delivery zones</a>
+      </nav>
+      <div>
+        <h4>Studio</h4>
+        <p>14 Orchard Lane, Little Mere</p>
+        <p>Open Tuesday to Saturday, 08:00 to 18:00</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p>Field notes every Friday</p>
+      </div>
+    </div>
+    <p class="fine">Bloom &amp; Co. is a fictional concept created as a design demo. Nothing here is a real florist, and no orders are taken.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="bloom.js"></script>
+</body>
+</html>

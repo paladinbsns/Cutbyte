@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Forge | Play Gridrunner (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Gridrunner, a playable arcade cabinet from the fictional studio Pixel Forge.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pixel.css">
+</head>
+<body data-theme="night">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional game studio</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to game</a>
+
+<header class="hdr">
+  <a class="logo" href="index.html" aria-label="Pixel Forge, home">
+    <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+      <rect x="1" y="0" width="6" height="1" fill="#7dff9b"/><rect x="1" y="1" width="2" height="6" fill="#7dff9b"/>
+      <rect x="3" y="3" width="3" height="1" fill="#ff3da5"/><rect x="5" y="6" width="2" height="2" fill="#ffb000"/>
+    </svg>
+    <span>PIXEL <em>FORGE</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="play.html" aria-current="page">Play</a>
+    <a href="devlog.html">Devlog</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+</header>
+
+<main id="main">
+  <section aria-labelledby="play-title" data-theme="ice">
+    <div class="wrap">
+      <div class="play-wrap">
+        <div class="cab" id="cab">
+          <div class="marquee" aria-hidden="true">GRIDRUNNER <span style="color:var(--ac2)">★</span> PIXEL FORGE</div>
+          <div class="screen">
+            <canvas id="game" width="240" height="280" role="img" aria-label="Gridrunner game screen. Press Start or Insert coin to play."></canvas>
+          </div>
+          <div class="hud" aria-hidden="true">
+            <span>SCORE <b id="score">000000</b></span>
+            <span>HI <b id="hi">000000</b></span>
+            <span>LIVES <b id="lives">3</b></span>
+            <span>WAVE <b id="wave">1</b></span>
+          </div>
+          <p class="status" id="status" role="status" aria-live="polite">Press INSERT COIN to start</p>
+          <div class="controls">
+            <button type="button" id="btn-left" data-key="left" aria-label="Move left">◀</button>
+            <button type="button" id="btn-fire" class="fire" data-key="fire" aria-label="Fire">FIRE</button>
+            <button type="button" id="btn-right" data-key="right" aria-label="Move right">▶</button>
+            <button type="button" id="btn-start" class="wide" aria-label="Insert coin and start">INSERT COIN</button>
+            <button type="button" id="btn-pause" aria-pressed="false" aria-label="Pause game">PAUSE</button>
+          </div>
+          <div class="toggle-row">
+            <button class="btn ghost" type="button" id="btn-crt" aria-pressed="false" style="min-height:48px;font-size:10px">CRT SCANLINES: OFF</button>
+            <button class="btn ghost" type="button" id="btn-mute" aria-pressed="false" style="min-height:48px;font-size:10px">SOUND: ON</button>
+          </div>
+        </div>
+
+        <div class="side">
+          <span class="eyebrow">Arcade cabinet, 1 player</span>
+          <h1 id="play-title" style="font-size:clamp(20px,3.6vw,38px);margin-bottom:var(--s3)">PLAY <span style="color:var(--ac)">GRIDRUNNER</span></h1>
+          <p class="lead">Defend the bottom row from invaders that march faster as you clear them. Two buttons, one fire key, no second chances on wave 9.</p>
+          <p class="big-score">HIGH SCORE <span id="hi2">000000</span></p>
+          <div class="accord">
+            <h2 style="margin:0"><button type="button" aria-expanded="true" aria-controls="p-how" id="b-how">How to play</button></h2>
+            <div class="panel" id="p-how">
+              <ol>
+                <li>Left and right arrows, or A and D, move the ship.</li>
+                <li>Space, W or the FIRE button shoots. One shot on screen at a time.</li>
+                <li>The top row is worth 30. The bottom row is worth 10.</li>
+                <li>Three lives. Enemy fire hits you once, then you blink for a second.</li>
+                <li>Press Enter or INSERT COIN to start, and again after game over.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="accord">
+            <h2 style="margin:0"><button type="button" aria-expanded="false" aria-controls="p-tech" id="b-tech">About the cabinet</button></h2>
+            <div class="panel" id="p-tech" hidden>
+              <p>The screen is 240 by 280 logical pixels, drawn on a canvas and scaled with nearest-neighbour filtering so every pixel stays square. Sprites are drawn in code from a 16 color palette. The high score is kept in this tab only, so it resets when you close it.</p>
+            </div>
+          </div>
+          <div class="accord">
+            <h2 style="margin:0"><button type="button" aria-expanded="false" aria-controls="p-keys" id="b-keys">Keyboard and touch</button></h2>
+            <div class="panel" id="p-keys" hidden>
+              <p>Arrow keys or A and D move. Space, W or Up fires. Enter starts and restarts. P pauses. On a phone, hold the arrows and tap FIRE. Every control also works with a single tap.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="notes-title" data-theme="magenta">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">Behind the cabinet</span><h2 id="notes-title">Three things we tuned for a week each</h2></div>
+        <a class="btn ghost" href="devlog.html">Read the devlog</a>
+      </div>
+      <div class="spec">
+        <div class="rv"><b>01 / ENEMY SPEED</b><span>Each cleared invader adds 0.6 percent to march speed. Wave 9 is about 2.4 times faster than wave 1, and we stopped there because it felt fair.</span></div>
+        <div class="rv" data-d="120"><b>02 / SHAKE</b><span>A hit shakes the cabinet for 0.3 seconds in four steps. It is the only motion we used for damage, and it is off under reduced motion.</span></div>
+        <div class="rv" data-d="240"><b>03 / BEEPS</b><span>Four square-wave voices and a master gain under a quarter. Sound starts only after you press a button, because browsers ask us to.</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <h2 style="font-size:14px;margin-bottom:var(--s3)">PIXEL FORGE</h2>
+      <p>Pixel Forge Studio, 7 Kiln Yard, Bristol. Hello at pixelforge.example.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Site</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="play.html">Play</a></li><li><a href="devlog.html">Devlog</a></li></ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@pixelforge.example">hello@pixelforge.example</a></li><li><a href="mailto:press@pixelforge.example">press@pixelforge.example</a></li></ul>
+    </div>
+    <p class="fine">Pixel Forge is a fictional concept created as a design demo. The studio, games, people, prices and addresses are all invented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pixel.js"></script>
+</body>
+</html>

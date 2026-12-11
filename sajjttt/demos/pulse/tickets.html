@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse | Tickets (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pulse.css">
+</head>
+<body data-theme="dark">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional festival</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Pulse Festival home"><span class="logo__dot" id="dot" aria-hidden="true"></span>Pulse</a>
+  <a class="cta" href="tickets.html" aria-current="page">Tickets</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="lineup.html">Lineup</a>
+    <a href="tickets.html" aria-current="page">Tickets</a>
+    <a href="info.html">Info</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="page-hero" data-theme="pink" aria-labelledby="page-title">
+  <div class="sticker" style="right:var(--pad);top:150px" aria-hidden="true">Early bird · ends 30 June</div>
+  <p class="eyebrow rv">Festival 27 · 13–15 August</p>
+  <h1 class="page-title" id="page-title" data-split>Tickets</h1>
+  <p class="lead rv" style="margin-top:28px;color:#3a0820">Pick a pass, choose how many, add camping if you want it. The total updates as you go, and the service fee is part of it from the start.</p>
+  <p class="countdown-line rv" style="color:#3a0820;margin-top:24px"><span id="cdLabel">Early bird prices end at midnight, 30 June</span> · <span data-cd="d">00</span>d <span data-cd="h">00</span>h <span data-cd="m">00</span>m <span data-cd="s">00</span>s</p>
+</section>
+
+<section class="sec" data-theme="dark" aria-labelledby="tiers-title">
+  <div class="wrap" id="ticketForm">
+    <p class="eyebrow rv">01 · Pass</p>
+    <h2 class="h2 rv" id="tiers-title">Choose your pass</h2>
+
+    <div class="tiers" role="radiogroup" aria-labelledby="tiers-title">
+      <label class="tier rv">
+        <input type="radio" name="tier" value="day" data-price="89" data-name="Day Pass" aria-describedby="t1">
+        <span class="card">
+          <span class="dot">One day</span>
+          <span><h3>Day Pass</h3><p id="t1">Any one day, 3 stages, free water refills.</p></span>
+          <span class="price">$89 <small>/ ticket</small></span>
+        </span>
+      </label>
+      <label class="tier rv" data-d="100">
+        <input type="radio" name="tier" value="weekend" data-price="199" data-name="Weekend Pass" checked aria-describedby="t2">
+        <span class="card">
+          <span class="dot">Most played</span>
+          <span><h3>Weekend Pass</h3><p id="t2">All three days from Friday 13 to Sunday 15, every stage.</p></span>
+          <span class="price">$199 <small>/ ticket</small></span>
+        </span>
+      </label>
+      <label class="tier rv" data-d="200">
+        <input type="radio" name="tier" value="basin" data-price="449" data-name="Basin VIP" aria-describedby="t3">
+        <span class="card">
+          <span class="dot">Lounge</span>
+          <span><h3>Basin VIP</h3><p id="t3">Weekend access, Basin lounge, shaded deck and fast-lane entry.</p></span>
+          <span class="price">$449 <small>/ ticket</small></span>
+        </span>
+      </label>
+    </div>
+
+    <div class="config">
+      <div class="rv">
+        <h3 class="block-title">How many</h3>
+        <div class="stepper" role="group" aria-label="Number of tickets">
+          <button type="button" id="qMinus" aria-label="Remove one ticket">−</button>
+          <output id="qty" for="qPlus" aria-live="off">1</output>
+          <button type="button" id="qPlus" aria-label="Add one ticket">+</button>
+        </div>
+        <p class="countdown-line">Groups up to 8 on one order.</p>
+
+        <h3 class="block-title" style="margin-top:44px">Add camping</h3>
+        <label class="switch">
+          <span>Camp Marrow, per ticket<small>Tent pitch, showers, quiet hours from 02:00. +$55 each.</small></span>
+          <input type="checkbox" id="camp" role="switch">
+        </label>
+      </div>
+
+      <div class="receipt rv" data-d="100" aria-labelledby="receipt-title">
+        <h3 class="block-title" id="receipt-title">Your order</h3>
+        <div class="line"><span id="lnTier">Weekend Pass × 1</span><span id="lnTierAmt">$199.00</span></div>
+        <div class="line" id="lnCamp" hidden><span>Camp Marrow × 1</span><span id="lnCampAmt">$0.00</span></div>
+        <div class="line" id="lnFee"><span>Service fee, 8%</span><span id="lnFeeAmt">$15.92</span></div>
+        <p class="total-label">Total</p>
+        <span class="total" id="total" aria-hidden="true">$214.92</span>
+        <p class="sr" id="totalLive" aria-live="polite">$214.92</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-theme="acid" aria-labelledby="checkout-title">
+  <div class="wrap" style="max-width:880px">
+    <p class="eyebrow rv">02 · Details</p>
+    <h2 class="h2 rv" id="checkout-title">Who is coming</h2>
+    <p class="lead rv">Names go on the wristbands. Your email gets the e-ticket and the set-time app link.</p>
+    <form class="form rv" data-demo data-sent="Demo only. Nothing was sent.">
+      <div class="form-grid">
+        <div class="field"><label for="fname">Full name</label><input id="fname" name="name" autocomplete="name" required placeholder="Ada Marrow"></div>
+        <div class="field"><label for="femail">Email</label><input id="femail" name="email" type="email" autocomplete="email" required placeholder="ada@brand.example"></div>
+      </div>
+      <div><button class="btn btn--solid" type="submit">Reserve my pass</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" data-theme="dark" aria-labelledby="faq-title">
+  <div class="wrap" style="max-width:980px">
+    <p class="eyebrow rv">03 · Questions</p>
+    <h2 class="h2 rv" id="faq-title">Read this first</h2>
+    <div class="acc" style="margin-top:48px">
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq1">Can I swap days after I buy?<span class="sr"> (toggle)</span></button>
+        <div class="acc__panel" id="faq1" hidden><p>Yes, until 31 July. Day Pass holders can move to another day for free, once. Weekend and VIP passes are fixed to the ticket holder's name.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq2">What happens to the fee?<span class="sr"> (toggle)</span></button>
+        <div class="acc__panel" id="faq2" hidden><p>The 8 percent service fee covers card processing and the shuttle booking system. It is never added at checkout. The total on this page is the total you pay.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq3">Is there a refund policy?<span class="sr"> (toggle)</span></button>
+        <div class="acc__panel" id="faq3" hidden><p>Full refunds until 1 May 2027. After that, passes transfer to a friend for a $15 name change. We do not refund camping pitches once they have been allocated.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq4">Do children need a ticket?<span class="sr"> (toggle)</span></button>
+        <div class="acc__panel" id="faq4" hidden><p>Under 12s enter free with a paying adult. Ages 12 to 17 need a youth pass at $69 for one day, or $139 for the weekend, and must be accompanied to the Night Room.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="dark">
+  <p class="foot__big" aria-hidden="true">Pulse</p>
+  <nav class="foot__links" aria-label="Footer">
+    <a href="index.html">Home</a><a href="lineup.html">Lineup</a><a href="tickets.html">Tickets</a><a href="info.html">Info</a>
+    <a href="mailto:hello@pulse.example">hello@pulse.example</a>
+  </nav>
+  <p class="foot__legal">Pulse Festival is a fictional concept created as a design demo. The acts, venue, prices and people are invented. © 2027 Pulse Festival (concept).</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pulse.js"></script>
+</body></html>

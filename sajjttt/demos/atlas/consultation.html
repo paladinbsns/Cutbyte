@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas &amp; Reed | Consultation and Case compass (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Atlas &amp; Reed, a fictional law firm concept created as a design demo.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="atlas.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+<body data-theme="parch">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional law firm</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Atlas and Reed, home">
+      <svg viewBox="0 0 24 32" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+        <line x1="2" y1="2" x2="22" y2="2"/><line x1="2" y1="30" x2="22" y2="30"/>
+        <line x1="5" y1="2" x2="5" y2="30"/><line x1="9" y1="5" x2="9" y2="27"/><line x1="12" y1="5" x2="12" y2="27"/><line x1="15" y1="5" x2="15" y2="27"/><line x1="19" y1="2" x2="19" y2="30"/>
+        <line x1="5" y1="6" x2="19" y2="6"/>
+      </svg>
+      <span>Atlas &amp; Reed<small>Counsel, fixed fees</small></span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="practice.html">Practice</a>
+      <a href="team.html">Partners</a>
+      <a href="consultation.html" class="cta" aria-current="page">Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="phero" aria-labelledby="page-h">
+    <span class="pillar l" aria-hidden="true"></span>
+    <span class="pillar r" aria-hidden="true"></span>
+    <div class="wrap">
+      <p class="eyebrow" style="justify-content:center">Consultation</p>
+      <h1 id="page-h" class="rv">Begin with <em>three</em> questions.</h1>
+      <p class="lede rv" data-d="150">The Case compass sorts your matter in two minutes. It returns a practice, a partner and a next step, and it never asks for your name.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="intro-h">
+    <div class="wrap">
+      <span class="sec-no">01</span>
+      <h2 id="intro-h" class="visually-hidden live" style="position:absolute">How the compass reads your answers</h2>
+      <div class="intro-cols">
+        <div class="rv"><b>Situation</b><p>Six matter types, from a will and trust to a tax audit letter.</p></div>
+        <div class="rv" data-d="120"><b>Urgency</b><p>Three clocks: a deadline inside seven days, a month to plan, or no clock at all.</p></div>
+        <div class="rv" data-d="240"><b>Preference</b><p>Fixed fee, hourly with a written cap, or a monthly retainer. You choose how you pay.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec compass-band" id="compass" data-theme="navy" aria-labelledby="compass-title">
+    <div class="wrap">
+      <span class="sec-no">02</span>
+      <h2 id="compass-title" class="h2 rv" style="margin-bottom:clamp(40px,6vw,72px)">Answer three, <em>get a direction.</em></h2>
+      <div class="compass-wrap">
+        <div class="rv">
+          <svg class="dial" id="dial" viewBox="0 0 400 400" role="img" aria-labelledby="dial-t">
+            <title id="dial-t">Case compass needle, which turns to match your last answer</title>
+            <circle class="ring" cx="200" cy="200" r="190"/>
+            <circle class="ring" cx="200" cy="200" r="150"/>
+            <circle class="ring" cx="200" cy="200" r="96"/>
+            <g id="ticks"></g>
+            <text class="dial-label" x="200" y="32" text-anchor="middle">N</text>
+            <text class="dial-label" x="372" y="206" text-anchor="middle">E</text>
+            <text class="dial-label" x="200" y="380" text-anchor="middle">S</text>
+            <text class="dial-label" x="28" y="206" text-anchor="middle">W</text>
+            <g id="needle">
+              <polygon points="200,70 208,200 200,210 192,200" style="fill:var(--accent)"/>
+              <polygon points="200,330 204,200 196,200" style="fill:var(--fg);opacity:.3"/>
+            </g>
+            <circle cx="200" cy="200" r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="rv" data-d="150">
+          <div class="step-count" aria-hidden="true"><span id="bar0" class="on"></span><span id="bar1"></span><span id="bar2"></span></div>
+          <p id="live" class="live" aria-live="polite"></p>
+
+          <div class="step-panel" id="p0">
+            <p class="step-label">Step one of three &middot; Situation</p>
+            <h3 class="step-q" id="q0" tabindex="-1">What kind of matter brings you in?</h3>
+            <div class="opts" id="opts-0"></div>
+          </div>
+          <div class="step-panel" id="p1" hidden>
+            <p class="step-label">Step two of three &middot; Urgency</p>
+            <h3 class="step-q" id="q1" tabindex="-1">How soon must something move?</h3>
+            <div class="opts" id="opts-1"></div>
+          </div>
+          <div class="step-panel" id="p2" hidden>
+            <p class="step-label">Step three of three &middot; Preference</p>
+            <h3 class="step-q" id="q2" tabindex="-1">How would you like to pay?</h3>
+            <div class="opts" id="opts-2"></div>
+          </div>
+
+          <div class="result" id="result" tabindex="-1" hidden>
+            <p class="eyebrow">Your reading</p>
+            <h3 id="res-title" tabindex="-1">Estates &amp; trusts</h3>
+            <dl>
+              <div><dt>Practice</dt><dd id="r-p"></dd></div>
+              <div><dt>Partner</dt><dd id="r-a"></dd></div>
+              <div><dt>Next step</dt><dd id="r-n"></dd></div>
+            </dl>
+            <p class="fine" id="r-pay"></p>
+            <p style="margin:30px 0 0;display:flex;gap:14px;flex-wrap:wrap;align-items:center"><a class="btn solid" href="#book">Request this consultation</a><button class="restart" type="button" id="restart">Start again</button></p>
+          </div>
+
+          <div class="nav-row" id="navrow">
+            <button class="btn" type="button" id="back" disabled>Back</button>
+            <button class="btn solid" type="button" id="next" disabled>Continue</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="book" data-theme="parch" aria-labelledby="book-h">
+    <div class="wrap">
+      <span class="sec-no">03</span>
+      <div class="split">
+        <div class="rv">
+          <p class="eyebrow">Request a time</p>
+          <h2 class="h2" id="book-h">A partner <em>replies</em> within two hours.</h2>
+        </div>
+        <div class="rv" data-d="150">
+          <p>Choose the practice the compass gave you, or leave it blank and we will route the request. Submitting this form does not create an attorney-client relationship.</p>
+        </div>
+      </div>
+      <form class="form" data-demo data-sent="Demo only. Nothing was sent." style="margin-top:clamp(40px,6vw,72px)" aria-label="Consultation request">
+        <div class="two">
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Jane Doe"></div>
+          <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" required placeholder="name@brand.example"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="f-prac">Practice</label>
+            <select id="f-prac" name="practice">
+              <option>Not sure, route it for me</option>
+              <option>Estates &amp; trusts</option>
+              <option>Commercial leases</option>
+              <option>Employment disputes</option>
+              <option>Intellectual property</option>
+              <option>Family mediation</option>
+              <option>Tax controversy</option>
+            </select></div>
+          <div class="field"><label for="f-time">Preferred time</label>
+            <select id="f-time" name="time">
+              <option>Next business morning, 9:00 to 12:00</option>
+              <option>Next business afternoon, 13:00 to 17:00</option>
+              <option>Any time, by email first</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="f-msg">Briefly, what has happened?</label><textarea id="f-msg" name="message" placeholder="Two sentences is plenty."></textarea></div>
+        <div class="checkline"><input type="checkbox" id="f-ok" required><label for="f-ok">I understand this form is a request, not legal advice, and creates no attorney-client relationship.</label></div>
+        <div><button class="btn solid" type="submit">Request a consultation</button></div>
+        <p class="form-note">Replies go out within two business hours during office hours, Monday to Friday, 8:30 to 18:00.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>Atlas &amp; Reed</h2>
+        <p>Counsel for families, founders and landlords. Office hours Monday to Friday, 8:30 to 18:00.</p>
+      </div>
+      <div>
+        <h3>Office</h3>
+        <ul><li>Cartwright Quay, Floor 9</li><li>Harbor District, Unit 904</li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li><a href="mailto:intake@atlas.example">intake@atlas.example</a></li></ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul><li><a href="practice.html">Practice</a></li><li><a href="team.html">Partners</a></li><li><a href="consultation.html">Consultation</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Atlas &amp; Reed. Fictional concept created as a design demo.</span>
+      <span>Not legal advice. Attorney advertising, fictional.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="atlas.js"></script>
+</body>
+</html>

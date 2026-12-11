@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Observatory | Planets, 3D model (concept)</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="aurora.css">
+</head>
+<body data-theme="deep">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional planetarium</span> ← Portfolio</a>
+<canvas class="sky" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html"><i aria-hidden="true"></i>Aurora</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <nav class="menu" id="menu" aria-label="Main" hidden>
+    <a href="index.html">Home</a>
+    <a href="planets.html" aria-current="page">Planets</a>
+    <a href="shows.html">Shows</a>
+    <a href="visit.html">Visit</a>
+    <a class="menu-cta" href="shows.html#seats">Book a seat · €14</a>
+  </nav>
+</header>
+
+<main>
+  <section class="phero" data-theme="deep" aria-labelledby="pl-title">
+    <div class="wrap">
+      <p class="eyebrow">The model · six planets to scale in spirit</p>
+      <h1 id="pl-title">Six worlds, <em>one</em> tilt.</h1>
+      <p class="lede" style="margin-top:6px">Every planet is a sphere built from light and shadow, held upright while its orbit turns beneath it. Tap one and the camera flies in.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" data-theme="deep" aria-label="Interactive planet model">
+    <div class="wrap planet-layout">
+      <div>
+        <div class="scene-frame rv">
+          <div class="stage" data-scene data-focus="planets">
+            <div class="cam">
+              <div class="sys">
+                <i class="sun"></i>
+                <div class="orbit" style="--R:110" data-a0="40" data-s="52"><button class="pl" type="button" data-planet="0" aria-pressed="false" aria-label="Mercury" style="--s:12;--c1:#e6e0d6;--c2:#6d6a66;--rim:rgba(220,210,190,.3)" data-name="Mercury" data-diam="4,879 km" data-day="176 Earth days" data-moons="0" data-fact="A solar day on Mercury lasts about two of its own years. It is the fastest planet on its orbit, under 88 Earth days."><span class="tag" aria-hidden="true">Mercury</span></button></div>
+                <div class="orbit" style="--R:150" data-a0="200" data-s="36"><button class="pl" type="button" data-planet="1" aria-pressed="false" aria-label="Venus" style="--s:20;--c1:#ffe6b0;--c2:#c58d3c;--rim:rgba(255,210,140,.4)" data-name="Venus" data-diam="12,104 km" data-day="243 Earth days, backwards" data-moons="0" data-fact="Venus spins the other way, so the Sun rises in the west. Its thick cloud deck makes it the brightest planet in our sky."><span class="tag" aria-hidden="true">Venus</span></button></div>
+                <div class="orbit" style="--R:190" data-a0="120" data-s="30"><button class="pl" type="button" data-planet="2" aria-pressed="false" aria-label="Earth" style="--s:22;--c1:#b5ecff;--c2:#1f6fb2;--rim:rgba(120,200,255,.45)" data-name="Earth" data-diam="12,742 km" data-day="24 hours" data-moons="1" data-fact="Earth is the only planet whose name does not come from Greek or Roman mythology. Its name is Old English."><span class="tag" aria-hidden="true">Earth</span></button></div>
+                <div class="orbit dashed" style="--R:230" data-a0="300" data-s="24"><button class="pl" type="button" data-planet="3" aria-pressed="false" aria-label="Mars" style="--s:16;--c1:#ffc0a0;--c2:#a4432a;--rim:rgba(255,120,80,.4)" data-name="Mars" data-diam="6,779 km" data-day="24 h 37 min" data-moons="2" data-fact="Mars has Olympus Mons, the tallest known volcano in the Solar System, at roughly 22 km above its surface."><span class="tag" aria-hidden="true">Mars</span></button></div>
+                <div class="orbit" style="--R:280" data-a0="60" data-s="14"><button class="pl" type="button" data-planet="4" aria-pressed="false" aria-label="Jupiter" style="--s:42;--c1:#ffe9c8;--c2:#b8794a;--rim:rgba(255,200,150,.35)" data-name="Jupiter" data-diam="139,820 km" data-day="9 h 56 min" data-moons="97" data-fact="Jupiter's Great Red Spot is a storm wider than Earth that has raged for at least 150 years."><span class="tag" aria-hidden="true">Jupiter</span></button></div>
+                <div class="orbit" style="--R:312" data-a0="250" data-s="10"><button class="pl ringed" type="button" data-planet="5" aria-pressed="false" aria-label="Saturn" style="--s:34;--c1:#fff3cf;--c2:#b99545;--rim:rgba(255,226,172,.32)" data-name="Saturn" data-diam="116,460 km" data-day="10 h 33 min" data-moons="274" data-fact="Saturn is less dense than water. In a bath big enough, it would float."><span class="tag" aria-hidden="true">Saturn</span></button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar">
+          <span class="mono">Drag, tilt or scroll the model</span>
+          <button class="chip" type="button" data-reset>Back to full model</button>
+        </div>
+        <p class="live" id="p-live" aria-live="polite"></p>
+      </div>
+
+      <aside class="panel rv" aria-label="Planet data">
+        <p class="mono" style="color:var(--accent)">Selected body</p>
+        <p class="panel-name" id="p-name">Choose a planet</p>
+        <dl class="data" style="margin-top:0">
+          <div><dt>Diameter</dt><dd id="p-diam">—</dd></div>
+          <div><dt>Day length</dt><dd id="p-day" style="font-size:22px">—</dd></div>
+          <div><dt>Known moons</dt><dd id="p-moons">—</dd></div>
+          <div><dt>Orbit</dt><dd style="font-size:22px">Tilted</dd></div>
+        </dl>
+        <p class="fact" id="p-fact">Pick a planet in the model or from the list. The camera flies in and the orbit holds still while you look.</p>
+        <p class="mono" style="margin:26px 0 12px">Or choose from the list</p>
+        <div class="pick-list">
+          <button class="chip pick" type="button" data-planet="0" aria-pressed="false" data-name="Mercury" data-diam="4,879 km" data-day="176 Earth days" data-moons="0" data-fact="A solar day on Mercury lasts about two of its own years. It is the fastest planet on its orbit, under 88 Earth days.">Mercury</button>
+          <button class="chip pick" type="button" data-planet="1" aria-pressed="false" data-name="Venus" data-diam="12,104 km" data-day="243 Earth days, backwards" data-moons="0" data-fact="Venus spins the other way, so the Sun rises in the west. Its thick cloud deck makes it the brightest planet in our sky.">Venus</button>
+          <button class="chip pick" type="button" data-planet="2" aria-pressed="false" data-name="Earth" data-diam="12,742 km" data-day="24 hours" data-moons="1" data-fact="Earth is the only planet whose name does not come from Greek or Roman mythology. Its name is Old English.">Earth</button>
+          <button class="chip pick" type="button" data-planet="3" aria-pressed="false" data-name="Mars" data-diam="6,779 km" data-day="24 h 37 min" data-moons="2" data-fact="Mars has Olympus Mons, the tallest known volcano in the Solar System, at roughly 22 km above its surface.">Mars</button>
+          <button class="chip pick" type="button" data-planet="4" aria-pressed="false" data-name="Jupiter" data-diam="139,820 km" data-day="9 h 56 min" data-moons="97" data-fact="Jupiter's Great Red Spot is a storm wider than Earth that has raged for at least 150 years.">Jupiter</button>
+          <button class="chip pick" type="button" data-planet="5" aria-pressed="false" data-name="Saturn" data-diam="116,460 km" data-day="10 h 33 min" data-moons="274" data-fact="Saturn is less dense than water. In a bath big enough, it would float.">Saturn</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="aurora" aria-labelledby="how-title" style="padding-top:40px">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="eyebrow">How the trick works</p>
+          <h2 id="how-title" class="rv" style="margin-top:20px">Upright planets, turning orbits.</h2>
+        </div>
+        <p class="lede rv" data-d="120">The orbit is rotated in its own plane. Each planet is turned by the exact opposite of every rotation above it, so its disc always faces you. Only the light changes.</p>
+      </div>
+      <div class="show-grid">
+        <article class="card rv"><p class="mono">Step 01</p><h3 style="margin:16px 0 10px">Tilt the system</h3><p class="lede" style="font-size:16px">The whole model turns on two axes, driven by your pointer, your touch and how far you have scrolled.</p></article>
+        <article class="card rv" data-d="120"><p class="mono">Step 02</p><h3 style="margin:16px 0 10px">Spin each orbit</h3><p class="lede" style="font-size:16px">Each orbit spins at its own speed. Mercury laps the Sun in about 88 days. Saturn takes nearly thirty years.</p></article>
+        <article class="card rv" data-d="240"><p class="mono">Step 03</p><h3 style="margin:16px 0 10px">Counter-rotate the planet</h3><p class="lede" style="font-size:16px">Each planet turns by the inverse of its parents, so the shading stays put and the sphere stays round.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h3>Aurora Observatory</h3>
+      <p>A fictional planetarium and telescope deck on Halverston Ridge. Built as a design demo.</p>
+      <small>This is a fictional concept created as a design demo. No real venue, people or bookings exist.</small>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="shows.html">Shows</a></li><li><a href="visit.html">Visit</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@aurora.example">hello@aurora.example</a></li><li>14 Kestrel Hill Road</li><li>Halverston Ridge</li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="aurora.js"></script>
+</body>
+</html>

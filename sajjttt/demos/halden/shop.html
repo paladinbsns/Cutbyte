@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden | The shelf, this week (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Six coffees roasted this week at Halden. Filter by roast level, add to your bag, and see the live total.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="halden.css">
+</head>
+<body data-page="shop">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional coffee roastery</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="index.html" aria-label="Halden Coffee, home">
+    <svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1C21 1 25 9 25 17s-4 16-12 16S1 25 1 17 5 1 13 1z" fill="currentColor"/><path d="M13 4c-3 7 3 12 0 26" fill="none" stroke="#f2e8d5" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Halden</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="shop.html" aria-current="page">Shop</a>
+    <a href="brew.html">Brew guide</a>
+    <a href="index.html#origins">Origins</a>
+    <a href="index.html#subscribe">Subscribe</a>
+    <a href="index.html#faq">Help</a>
+  </nav>
+  <button class="cart-btn" type="button" data-open-cart aria-controls="cart" aria-expanded="false">
+    <span class="cart-label">Bag</span><span class="cart-count" data-cart-count>0</span>
+  </button>
+  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu" data-burger>
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="scrim" data-scrim></div>
+<aside class="cart" id="cart" aria-labelledby="cart-title" inert>
+  <div class="cart-head">
+    <h2 id="cart-title">Your bag</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close bag"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="ship">
+    <p data-ship-msg>Free shipping at €30.00.</p>
+    <div class="ship-track" role="presentation"><i data-ship-bar></i></div>
+  </div>
+  <ul class="cart-lines" data-cart-lines></ul>
+  <div class="cart-empty" data-cart-empty>
+    <h3 class="h3">Your bag is empty.</h3>
+    <p>Start with Fjord Morning. It tastes like bergamot and peach, and it is roasted on Tuesday.</p>
+  </div>
+  <form class="cart-foot" data-demo data-sent="Demo only. Nothing was sent.">
+    <div class="sub"><span>Subtotal</span><b data-cart-sub>€0.00</b></div>
+    <p class="fine">Shipping is calculated at checkout. Roasted within 48 hours of dispatch.</p>
+    <button class="btn btn-primary" type="submit" data-checkout disabled>Checkout</button>
+  </form>
+</aside>
+
+<main id="main">
+  <section class="wrap page-hero" aria-labelledby="shop-title">
+    <p class="eyebrow">Roasted Tuesday · Thursday</p>
+    <h1 class="display" id="shop-title">The shelf, <em>this week.</em></h1>
+    <p class="lede">Six coffees, each with a roast date and a farm. Every bag is 250 g unless you choose otherwise on the product page.</p>
+  </section>
+
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter by roast level" data-filters>
+      <span class="lbl">Roast</span>
+      <button class="filter" type="button" aria-pressed="true" data-filter="all">All six</button>
+      <button class="filter" type="button" aria-pressed="false" data-filter="light">Light</button>
+      <button class="filter" type="button" aria-pressed="false" data-filter="medium">Medium</button>
+      <button class="filter" type="button" aria-pressed="false" data-filter="dark">Dark</button>
+      <button class="filter" type="button" aria-pressed="false" data-filter="decaf">Decaf</button>
+    </div>
+    <p class="small" aria-live="polite" style="margin-top:16px" data-shop-count></p>
+    <div class="shop-grid" data-grid></div>
+    <p class="empty-note" data-empty>Nothing roasted in that style this week. Try Medium.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2>Fresh coffee on Tuesdays, <em style="color:#e9896f">by email on Monday.</em></h2>
+      <form class="foot-form" data-demo data-sent="Demo only. Nothing was sent.">
+        <div class="field"><label for="news-email">Roast notes, once a week</label><input id="news-email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </div>
+    <div class="foot-cols">
+      <nav aria-label="Footer">
+        <h3>Shop</h3>
+        <ul><li><a href="shop.html">All coffees</a></li><li><a href="product.html?id=kiln-night">Kiln Night</a></li><li><a href="product.html?id=low-sun">Low Sun</a></li></ul>
+      </nav>
+      <nav aria-label="Learn">
+        <h3>Learn</h3>
+        <ul><li><a href="brew.html">Pour-over timer</a></li><li><a href="index.html#origins">How we roast</a></li><li><a href="index.html#faq">Help</a></li></ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <p style="color:#d6c3a5">Unit 4, Kiln Yard, Halden<br>hello@halden.example</p>
+      </div>
+    </div>
+    <p class="foot-fine"><span>Halden Coffee is a fictional concept created as a design demo.</span><span>© 2026 Halden Coffee Ltd (fictional)</span></p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="halden.js"></script>
+</body>
+</html>

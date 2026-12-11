@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit | Live markets (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="orbit.css">
+</head>
+<body data-page="markets">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional crypto dashboard</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html" aria-label="Orbit home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+      Orbit
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="markets.html" aria-current="page">Markets</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="security.html">Security</a>
+    </nav>
+    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="term-head" aria-labelledby="mk-title">
+      <div>
+        <p class="eyebrow"><span class="live-dot"></span>Live · 20 assets · 3 venues</p>
+        <h1 class="h-term" id="mk-title" style="margin-top:var(--s4)">Markets</h1>
+        <p class="lead" style="margin-top:var(--s4)">Every price below moves on its own clock. Tap an asset to chart it, star the ones you watch, and sort by whatever matters now.</p>
+      </div>
+      <div class="strip" aria-label="Market totals">
+        <div><span>Total cap</span><b id="st-cap">$0</b></div>
+        <div><span>24h volume</span><b id="st-vol">$0</b></div>
+        <div><span>Up / down</span><b id="st-ud">0 / 0</b></div>
+      </div>
+    </section>
+
+    <div class="board">
+      <section class="card chart-card" aria-labelledby="q-name-h">
+        <div class="q-top">
+          <div>
+            <p class="q-name" id="q-name-h"><span class="coin" id="q-coin" style="--h:198">N</span><span><span id="q-name">Nimbus</span> <small id="q-sym">NMB</small></span></p>
+            <p class="q-price" id="q-price" aria-live="off">$4,120.50</p>
+            <p class="q-chg" id="q-chg">+0.00%</p>
+          </div>
+          <div class="tf" role="group" aria-label="Chart timeframe">
+            <button type="button" data-tf="1H" aria-pressed="false">1H</button>
+            <button type="button" data-tf="1D" aria-pressed="true">1D</button>
+            <button type="button" data-tf="1W" aria-pressed="false">1W</button>
+            <button type="button" data-tf="1M" aria-pressed="false">1M</button>
+          </div>
+        </div>
+        <p class="q-hover" id="q-hover" aria-live="off">Move across the chart to scrub the price.</p>
+        <div class="chart-wrap" id="chart-wrap">
+          <canvas id="chart" aria-label="Price chart for the selected asset" role="img"></canvas>
+        </div>
+      </section>
+
+      <aside class="card movers" aria-labelledby="mv-title">
+        <h3 id="mv-title">Top gainers</h3>
+        <ul class="mv-list" id="gainers"></ul>
+        <h3>Top losers</h3>
+        <ul class="mv-list" id="losers"></ul>
+        <p class="muted" style="font:500 12px/1.5 var(--f-mono)">Prices are simulated for this concept. Ranks re-sort every 5 seconds.</p>
+      </aside>
+    </div>
+
+    <section class="card table-card" aria-labelledby="tbl-title">
+      <h2 id="tbl-title" class="sr">All assets</h2>
+      <div class="mkt-tools">
+        <label class="search">
+          <span class="sr">Search assets</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+          <input type="search" id="q" placeholder="Search name or symbol" autocomplete="off">
+        </label>
+        <div style="display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap">
+          <button class="chip" type="button" id="fav-only" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Favorites only</button>
+          <span class="count" id="count" aria-live="polite">20 assets</span>
+          <span class="live-state"><span class="live-dot" aria-hidden="true"></span><span id="live-txt">Live</span></span>
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <caption class="sr">Live assets with price, 24 hour change, 7 day trend, volume and market cap</caption>
+          <thead>
+            <tr>
+              <th class="l" scope="col"><span class="sr">Favorite</span></th>
+              <th class="l" scope="col" aria-sort="none"><button type="button" data-sort="name">Asset</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="price">Price</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="ch">24h</button></th>
+              <th scope="col">7d</th>
+              <th scope="col" class="hide-sm" aria-sort="none"><button type="button" data-sort="vol">Volume</button></th>
+              <th scope="col" class="hide-sm" aria-sort="descending"><button type="button" data-sort="cap">Mkt cap</button></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="empty">No assets match that search. Try a symbol like VLT.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--text);padding:0;min-height:0">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+          Orbit
+        </a>
+        <p style="margin-top:var(--s4);max-width:36ch">Orbit Labs, 14 Lattice Row, Nowhere Harbor. hello@orbit.example</p>
+      </div>
+      <nav aria-label="Product">
+        <h4>Product</h4>
+        <a href="markets.html">Markets</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="security.html">Security</a>
+      </nav>
+      <nav aria-label="Company">
+        <h4>Company</h4>
+        <a href="index.html#pricing-title">Pricing</a>
+        <a href="index.html#faq-title">Questions</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="security.html">Risk notice</a>
+        <a href="security.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="ftr-legal">Orbit is a fictional concept created as a design demo. It is not a real product, company or exchange, holds no funds, and shows no real market data. Prices are simulated.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="orbit.js"></script>
+</body>
+</html>

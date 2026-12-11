@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Dental | Book a visit (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Book a visit at Lumen Dental, a fictional dental studio concept. Four steps, 14 days of times.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="lumen.css">
+</head>
+<body data-theme="ice">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional dental clinic</span> ← Portfolio</a>
+
+<a class="sr-only" href="#main" style="position:fixed;left:16px;top:12px;width:auto;height:auto;clip:auto;background:#fff;padding:10px 14px;border-radius:12px;z-index:300">Skip to content</a>
+
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="index.html" aria-label="Lumen Dental home">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0d2b33"/><path d="M8 14c3 7 15 7 18 0" fill="none" stroke="#3fd0c9" stroke-width="3.2" stroke-linecap="round"/><circle cx="12" cy="10" r="2" fill="#ffb38a"/></svg>
+      Lumen
+    </a>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="treatments.html">Treatments</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="book.html" aria-current="page">Book a visit</a></li>
+    </ul>
+    <a class="btn btn-warm nav-cta" href="book.html">Book</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- 1 HERO -->
+<section class="page-hero" data-theme="ice" aria-labelledby="book-title">
+  <div class="blob aq" data-speed=".1" style="width:380px;height:380px;left:-120px;top:-100px"><div></div></div>
+  <div class="blob wm" data-speed="-.08" style="width:240px;height:240px;right:4%;bottom:-70px"><div></div></div>
+  <div class="blob ink" data-speed=".05" style="width:160px;height:160px;right:30%;top:14%"><div></div></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Booking · the next 14 days</span>
+    <h1 id="book-title">Book a visit in <em>four</em> calm steps.</h1>
+    <p class="lede">Choose a treatment, pick a free time, add your details and check the written summary before anything is confirmed.</p>
+    <div class="book-intro-row">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free to cancel up to 24 hours before</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Written quote with every booking</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nothing charged today</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 BOOKING STEPPER -->
+<section class="section book-section rv" data-theme="light" aria-label="Booking steps">
+  <div class="wrap book-grid">
+    <form id="book-form" data-demo data-sent="Demo only. Nothing was sent." novalidate>
+      <div class="stepper" id="stepper">
+
+        <div class="step-tabs" role="tablist" aria-label="Booking steps">
+          <button class="step-btn" type="button" role="tab" id="tab-0" data-step="0" aria-selected="true" aria-controls="panel-0"><span class="dot">1</span>Treatment</button>
+          <button class="step-btn" type="button" role="tab" id="tab-1" data-step="1" aria-selected="false" aria-controls="panel-1" disabled><span class="dot">2</span>Day and time</button>
+          <button class="step-btn" type="button" role="tab" id="tab-2" data-step="2" aria-selected="false" aria-controls="panel-2" disabled><span class="dot">3</span>Details</button>
+          <button class="step-btn" type="button" role="tab" id="tab-3" data-step="3" aria-selected="false" aria-controls="panel-3" disabled><span class="dot">4</span>Confirm</button>
+        </div>
+        <div class="progress" id="progress" aria-hidden="true"><i></i></div>
+
+        <!-- step 1: treatment -->
+        <section class="panel" data-panel id="panel-0" role="tabpanel" aria-labelledby="tab-0">
+          <h2>Which visit is it?</h2>
+          <p class="muted">Prices are quoted up front. Numbing is included in every treatment price.</p>
+          <div class="choice-grid" role="radiogroup" aria-label="Treatment">
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="check" data-name="Check-up and clean" data-price="120"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Check-up and clean</b><small>45 min · $120</small></span></label>
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="kids" data-name="Children's first visit" data-price="95"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Children's first visit</b><small>30 min · $95</small></span></label>
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="whiten" data-name="In-chair whitening" data-price="420"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>In-chair whitening</b><small>75 min · $420</small></span></label>
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="veneers" data-name="Veneer consultation" data-price="85"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Veneer consultation</b><small>40 min · $85, credited to your plan</small></span></label>
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="implant" data-name="Implant consultation" data-price="110"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Implant consultation</b><small>60 min · $110, 3D scan included</small></span></label>
+            <label class="choice"><input class="sr-only" type="radio" name="service" value="emergency" data-name="Emergency visit" data-price="180"><span class="choice-body"><span class="tick" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Emergency visit</b><small>45 min · $180, same day</small></span></label>
+          </div>
+        </section>
+
+        <!-- step 2: day and time -->
+        <section class="panel" data-panel id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+          <h2>Pick a day and time</h2>
+          <p class="muted">The next 14 days. Sundays are closed and Saturday appointments end by 14:00.</p>
+          <div class="days" id="day-grid" role="group" aria-label="Days"></div>
+          <div class="slot-head"><b id="slot-title" aria-live="polite">Pick a day first</b><span id="slot-count"></span></div>
+          <div class="slots" id="slot-list" role="group" aria-label="Start times"></div>
+        </section>
+
+        <!-- step 3: details -->
+        <section class="panel" data-panel id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+          <h2>Your details</h2>
+          <p class="muted">Used only for this booking and your written summary.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="As it appears on your ID" aria-invalid="false" aria-describedby="err-name">
+              <span class="err" id="err-name" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@brand.example" aria-invalid="false" aria-describedby="err-email">
+              <span class="err" id="err-email" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="f-phone">Mobile, optional</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="For reminders only">
+            </div>
+            <div class="field full">
+              <label for="f-notes">Anything we should know, optional</label>
+              <textarea id="f-notes" name="notes" rows="3" placeholder="Medicines, sensitivities, a preferred dentist"></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- step 4: review and confirm -->
+        <section class="panel" data-panel id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+          <div id="review">
+            <h2>Review and confirm</h2>
+            <p class="muted">Check the summary on the right. Nothing is charged today. The total is paid at the chair, with your written quote.</p>
+            <div class="nav-row" id="submit-row">
+              <button class="btn btn-ghost" type="button" data-go="2">Edit details</button>
+              <button class="btn btn-warm" type="submit"><span class="submit-txt">Confirm booking</span><span class="submit-sent">Booked</span></button>
+            </div>
+          </div>
+          <div class="confirm" id="confirm" role="status" tabindex="-1">
+            <div class="seal" aria-hidden="true"><svg viewBox="0 0 72 72"><circle class="circ-draw" cx="36" cy="36" r="32"/><path class="tick-draw" d="M20 37.5l11 11 21-23"/></svg></div>
+            <h2 class="confirm-title">You are booked.</h2>
+            <p>Demo only: this summary is shown here and nothing is sent. Keep the reference for the desk.</p>
+            <span class="ref" id="ref"></span>
+            <dl class="sum-list sum-card" id="confirm-list"></dl>
+            <div class="confirm-actions">
+              <button class="btn btn-warm" type="button" id="book-again">Book another visit</button>
+              <a class="btn btn-ghost" href="treatments.html">Read the treatments</a>
+            </div>
+          </div>
+        </section>
+
+        <div class="nav-row" id="nav-row">
+          <button class="btn btn-ghost" type="button" id="back">Back</button>
+          <p class="hint" id="hint" aria-live="polite"></p>
+          <button class="btn btn-warm" type="button" id="next" aria-disabled="true">Choose a treatment</button>
+        </div>
+      </div>
+    </form>
+
+    <aside class="summary" aria-labelledby="sum-title">
+      <span class="kicker">Your booking so far</span>
+      <h3 id="sum-title">Summary</h3>
+      <dl class="sum-list">
+        <div><dt>Treatment</dt><dd id="sum-service">Not chosen yet</dd></div>
+        <div><dt>Day</dt><dd id="sum-date">Not chosen yet</dd></div>
+        <div><dt>Time</dt><dd id="sum-time">Not chosen yet</dd></div>
+        <div><dt>Price</dt><dd id="sum-price">$0</dd></div>
+      </dl>
+      <div class="sum-total"><span>Total, paid at the chair</span><b id="sum-total">$0</b></div>
+      <p class="ready" id="sum-status" aria-live="polite">Choose a treatment to start.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 3 WHAT HAPPENS NEXT -->
+<section class="section rv" data-theme="light" aria-labelledby="next-title" style="padding-top:clamp(40px,6vw,72px)">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">After you book</span>
+        <h2 id="next-title">Three things happen, none of them surprises.</h2>
+      </div>
+      <p>Reminders are sent by text or email, whichever you chose. Nothing is taken from your card without a written quote first.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="price" style="font-size:2.4rem">48 h</span>
+        <h3 style="margin-top:18px">A reminder, and a way out</h3>
+        <p>One message two days before, with a one-tap link to move or cancel for free.</p>
+      </article>
+      <article class="card">
+        <span class="price" style="font-size:2.4rem">08:30</span>
+        <h3 style="margin-top:18px">We start on time</h3>
+        <p>Your slot is held for the whole visit. We run late on 8 of every 100 days, and we tell you first.</p>
+      </article>
+      <article class="card">
+        <span class="price" style="font-size:2.4rem">$0</span>
+        <h3 style="margin-top:18px">Nothing charged today</h3>
+        <p>The total is paid at the chair, and the written quote is in your hand before any work starts.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 CTA -->
+<section class="section rv" data-theme="ice" aria-labelledby="cta-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <span class="eyebrow" style="color:var(--aqua)">Questions first?</span>
+        <h2 id="cta-title" style="color:#eaf7f8">Ask before you choose.</h2>
+        <p>Every treatment has a plain answer on the treatments page, from insurance to instalments. Still unsure? Write to hello@lumen.example.</p>
+        <div class="btn-row" style="margin-top:30px">
+          <a class="btn btn-warm" href="treatments.html">Read the treatments</a>
+        </div>
+      </div>
+      <div class="next">
+        <small>Next opening</small>
+        <b>Tue 17 Nov, 08:30</b>
+        <p style="color:#a9cacd;margin-top:10px">Also free: Wed 18 Nov, 14:00 and Thu 19 Nov, 09:15.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:#eaf7f8">
+          <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#3fd0c9"/><path d="M8 14c3 7 15 7 18 0" fill="none" stroke="#0d2b33" stroke-width="3.2" stroke-linecap="round"/></svg>
+          Lumen
+        </a>
+        <p style="margin-top:16px">Lumen Dental is a fictional concept created as a design demo. It is not a real clinic.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul><li>14 Harbour Row, Unit 3</li><li>Mon–Sat, 08:00–18:00</li></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="treatments.html">Treatments</a></li><li><a href="team.html">Team</a></li><li><a href="book.html">Book a visit</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="mailto:hello@lumen.example">hello@lumen.example</a></li><li>Patient forms on arrival</li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© Lumen Dental, fictional concept.</span><span>Design demo, nothing here is a real offer.</span></div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="lumen.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind | Destinations (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="northwind.css">
+</head>
+<body data-theme="dusk">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional travel booking</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Northwind home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#ffb48a" stroke-width="2"/><path d="M16 4 L19.5 16 L16 28 L12.5 16Z" fill="#f27d72"/><path d="M4 16 L16 12.5 L28 16 L16 19.5Z" fill="#fff3e6" opacity=".9"/></svg>
+      Northwind
+    </a>
+    <nav class="nav" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="destinations.html" aria-current="page">Destinations</a>
+      <a href="trip.html">Sample trip</a>
+      <a href="plan.html">Planner</a>
+      <a class="cta" href="plan.html">Price a trip</a>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="dest-title" data-theme="dusk">
+    <div class="hero-sky" aria-hidden="true"></div>
+    <div class="hero-art" aria-hidden="true" data-speed=".12">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#4d3a72" opacity=".7" d="M0 200 L150 130 L260 186 L400 110 L540 190 L680 120 L820 200 L960 128 L1100 196 L1240 118 L1360 180 L1440 150 L1440 300 L0 300Z"/><path fill="#1c1633" d="M0 240 L160 190 L300 230 L470 170 L620 226 L780 186 L930 236 L1100 180 L1260 228 L1440 200 L1440 300 L0 300Z"/></svg>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow rv">Nine regions · open all year</p>
+      <h1 id="dest-title" class="rv" style="margin-top:var(--s3)">Nine places, sorted by <em>when</em> and <em>how much.</em></h1>
+      <p class="lede rv" style="margin-top:var(--s4)">Filter by season and nightly budget. Every card shows a per-room price for a standard double, before flights and add-ons.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:var(--s5)" aria-label="Browse destinations">
+    <div class="wrap">
+      <div class="filters" role="region" aria-label="Filter destinations">
+        <div class="row">
+          <span class="lbl" id="season-lbl">Season</span>
+          <div class="row" role="group" aria-labelledby="season-lbl">
+            <button class="chip" type="button" data-filter="season" data-value="all" aria-pressed="true">All year</button>
+            <button class="chip" type="button" data-filter="season" data-value="spring" aria-pressed="false">Spring</button>
+            <button class="chip" type="button" data-filter="season" data-value="summer" aria-pressed="false">Summer</button>
+            <button class="chip" type="button" data-filter="season" data-value="autumn" aria-pressed="false">Autumn</button>
+            <button class="chip" type="button" data-filter="season" data-value="winter" aria-pressed="false">Winter</button>
+          </div>
+        </div>
+        <div class="row">
+          <span class="lbl" id="budget-lbl">Budget</span>
+          <div class="row" role="group" aria-labelledby="budget-lbl">
+            <button class="chip" type="button" data-filter="budget" data-value="0" aria-pressed="true">Any</button>
+            <button class="chip" type="button" data-filter="budget" data-value="1" aria-pressed="false">Under $150</button>
+            <button class="chip" type="button" data-filter="budget" data-value="2" aria-pressed="false">$150 to $299</button>
+            <button class="chip" type="button" data-filter="budget" data-value="3" aria-pressed="false">$300 and up</button>
+          </div>
+        </div>
+        <div class="filter-meta">
+          <span id="dest-count" aria-live="polite">9 of 9 places</span>
+          <span>Saved: <output id="saved-count">0</output></span>
+        </div>
+      </div>
+
+      <ul class="dest-grid" id="dest-grid">
+        <li class="dest" data-seasons="spring summer" data-budget="2">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#ffe0c9;--sky-b:#ffb48a;--sky-c:#f27d72;--sun:#fff3e6;--far:#6b4a8a;--near:#1c1633"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Lanterna Bay</h3><small class="price">$180</small></div>
+            <div class="tags"><span>Coast</span><span>Spring, summer</span></div>
+            <p>Salt-white houses above a bay that lights up after dusk. Lantern markets run until 2 a.m.</p>
+            <button class="save" type="button" data-save="lanterna" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="spring autumn" data-budget="2">
+          <article class="polaroid">
+            <div class="pic alt" style="--sky-a:#fff3e6;--sky-b:#e7c1d6;--sky-c:#6b4a8a;--sun:#ffb48a;--far:#4d3a72;--near:#2a2148;--sx:24%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Kiln Coast</h3><small class="price">$250</small></div>
+            <div class="tags"><span>Craft</span><span>Spring, autumn</span></div>
+            <p>Old glass kilns turned into guest rooms, and a ridge walk that ends at breakfast.</p>
+            <button class="save" type="button" data-save="kiln" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="summer autumn" data-budget="1">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#ffd9a8;--sky-b:#f7a46f;--sky-c:#b4574f;--sun:#fff3e6;--far:#7a4a4a;--near:#2b1d2e;--sx:50%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Ember Steppe</h3><small class="price">$120</small></div>
+            <div class="tags"><span>Grassland</span><span>Summer, autumn</span></div>
+            <p>Open grassland, a dark-sky camp and a well where the lunch is always cooked to order.</p>
+            <button class="save" type="button" data-save="ember" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="winter" data-budget="3">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#dfe3f3;--sky-b:#a9a2cf;--sky-c:#3a2a5e;--sun:#fff3e6;--far:#2a2148;--near:#120e25;--sx:66%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Varda Highlands</h3><small class="price">$420</small></div>
+            <div class="tags"><span>Snow</span><span>Winter</span></div>
+            <p>Snow-line lodges, a guided night sky and a sled track you will talk about for years.</p>
+            <button class="save" type="button" data-save="varda" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="spring summer" data-budget="1">
+          <article class="polaroid">
+            <div class="pic alt" style="--sky-a:#bfe3e0;--sky-b:#ffe7c7;--sky-c:#f5b27f;--sun:#fff3e6;--far:#2f6a78;--near:#183c48"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Mistral Quays</h3><small class="price">$140</small></div>
+            <div class="tags"><span>Harbour</span><span>Spring, summer</span></div>
+            <p>Fishing quays with a wind that makes the sailing school. Cheap, bright and loud in the best way.</p>
+            <button class="save" type="button" data-save="mistral" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="autumn winter" data-budget="2">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#f8d2a0;--sky-b:#d98a6a;--sky-c:#5b3a5e;--sun:#ffe9c2;--far:#6b4a6a;--near:#2a1d3a;--sx:40%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Tamsin Dunes</h3><small class="price">$210</small></div>
+            <div class="tags"><span>Desert</span><span>Autumn, winter</span></div>
+            <p>Dunes that hum when the wind drops, and a night sky lesson under forty-one thousand stars.</p>
+            <button class="save" type="button" data-save="tamsin" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="winter" data-budget="1">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#e6eef0;--sky-b:#9fb8c4;--sky-c:#2e4a5c;--sun:#ffffff;--far:#2b4453;--near:#14242e;--sx:30%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Obsidian Lakes</h3><small class="price">$130</small></div>
+            <div class="tags"><span>Lakes</span><span>Winter</span></div>
+            <p>Black-glass lakes that freeze into mirrors. Ice-fishing huts with stoves and very good coffee.</p>
+            <button class="save" type="button" data-save="obsidian" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="spring" data-budget="3">
+          <article class="polaroid">
+            <div class="pic alt" style="--sky-a:#f9e3c4;--sky-b:#e8a88a;--sky-c:#8d5a6f;--sun:#fff3e6;--far:#5a3b64;--near:#2c1c3c"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Halcyon Terraces</h3><small class="price">$480</small></div>
+            <div class="tags"><span>Terraces</span><span>Spring</span></div>
+            <p>Stepped vineyards and a cliff-top suite with a bath that faces the valley at 6 a.m.</p>
+            <button class="save" type="button" data-save="halcyon" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+        <li class="dest" data-seasons="summer" data-budget="3">
+          <article class="polaroid">
+            <div class="pic" style="--sky-a:#ffb48a;--sky-b:#f27d72;--sky-c:#6b4a8a;--sun:#fff3e6;--far:#1f5f70;--near:#0e3140;--sx:72%"><span class="far"></span><span class="near"></span></div>
+            <div class="pol-cap"><h3>Cinder Atoll</h3><small class="price">$560</small></div>
+            <div class="tags"><span>Islands</span><span>Summer</span></div>
+            <p>A ring of volcanic islands with a private boat, warm lagoons and a reef guide who knows every name.</p>
+            <button class="save" type="button" data-save="cinder" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="fill" d="M3 2h10v12l-5-3.5L3 14z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="lbl">Save</span></button>
+          </article>
+        </li>
+      </ul>
+
+      <div class="empty" id="dest-empty" hidden>
+        <p style="font-family:var(--display);font-size:1.6rem;font-weight:700">Nothing matches both filters yet.</p>
+        <p class="lede" style="margin:var(--s2) auto 0">Try “Any” budget or “All year”. Our guides add new places each season.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-theme="sand" aria-labelledby="cta-title" style="padding-top:var(--s6)">
+    <div class="wrap grid" style="grid-template-columns:1fr;gap:var(--s4);justify-items:start">
+      <p class="eyebrow rv">Not sure yet?</p>
+      <h2 class="lg rv" id="cta-title">Start with a shape, <em>then pick a place.</em></h2>
+      <div class="rv" style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="trip.html">See a sample loop <svg class="arr" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+        <a class="btn ghost" href="plan.html">Open the planner</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--sand)">Northwind</a>
+        <p style="margin-top:12px;color:#d4c9e6;max-width:34ch">Travel planned like a letter from a local. Nine regions, 46 guides, one clear price.</p>
+      </div>
+      <nav aria-label="Footer, travel"><h3>Travel</h3><ul><li><a href="destinations.html">Destinations</a></li><li><a href="trip.html">Sample trip</a></li><li><a href="plan.html">Planner</a></li></ul></nav>
+      <nav aria-label="Footer, company"><h3>Company</h3><ul><li><a href="index.html#how-title">How it works</a></li><li><a href="index.html#quotes-title">Stories</a></li><li><a href="index.html#news-title">Newsletter</a></li></ul></nav>
+      <nav aria-label="Footer, help"><h3>Help</h3><ul><li><a href="mailto:hello@northwind.example">hello@northwind.example</a></li><li><a href="plan.html#planner">Price a trip</a></li></ul></nav>
+    </div>
+    <p class="fine"><span>Northwind is a fictional concept created as a design demo. No real bookings, companies or trademarks are involved.</span><span>© Northwind Travel (concept)</span></p>
+  </div>
+</footer>
+<div class="horizon" aria-hidden="true"></div>
+<script src="../shared.js"></script>
+<script src="northwind.js"></script>
+</body>
+</html>

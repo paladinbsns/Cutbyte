@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse | Info and site map (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pulse.css">
+</head>
+<body data-theme="dark">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional festival</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Pulse Festival home"><span class="logo__dot" id="dot" aria-hidden="true"></span>Pulse</a>
+  <a class="cta" href="tickets.html">Tickets</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="lineup.html">Lineup</a>
+    <a href="tickets.html">Tickets</a>
+    <a href="info.html" aria-current="page">Info</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="page-hero" data-theme="violet" aria-labelledby="page-title">
+  <p class="eyebrow rv">Marrow Bay, Northern Coast</p>
+  <h1 class="page-title" id="page-title" data-split>Info</h1>
+  <p class="lead rv" style="margin-top:28px;color:#e2dbff">Getting in, getting around the 46 hectare quarry, and the rules that keep the Basin safe for everyone. Tap a zone on the map to see what it holds.</p>
+</section>
+
+<section class="sec" data-theme="dark" aria-labelledby="route-title">
+  <div class="wrap">
+    <p class="eyebrow rv">01 · Getting there</p>
+    <h2 class="h2 rv" id="route-title">Four ways in</h2>
+    <div class="route">
+      <article class="rv"><b>01</b><h3>Train</h3><p>Marrow Bay Central, then the 9 minute shuttle. Runs every 20 minutes from 08:00 to 03:00.</p></article>
+      <article class="rv" data-d="100"><b>02</b><h3>Shuttle</h3><p>Four pickup cities. Book a seat with your ticket. Return trips leave from the Gate at 04:30.</p></article>
+      <article class="rv" data-d="200"><b>03</b><h3>Drive</h3><p>Parking Lot C, $18 a day, pre-book on the tickets page. Lot C opens at 10:00 on arrival day.</p></article>
+      <article class="rv" data-d="300"><b>04</b><h3>Ferry</h3><p>The Harbor Line runs on Friday only, from 11:00 with a 25 minute crossing to the Basin pier.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-theme="acid" aria-labelledby="map-title">
+  <div class="wrap">
+    <p class="eyebrow rv">02 · Site map</p>
+    <h2 class="h2 rv" id="map-title">Where things are</h2>
+    <div class="map-wrap">
+      <svg class="map rv" viewBox="0 0 800 520" role="group" aria-labelledby="map-svg-title" style="background:#e8ff3a">
+        <title id="map-svg-title">Festival site map with six zones</title>
+        <g class="zone" data-zone="gate" role="button" tabindex="0" aria-label="Gate">
+          <rect class="shape" x="20" y="200" width="110" height="70" rx="14"/>
+          <text x="75" y="242" text-anchor="middle">Gate</text>
+        </g>
+        <g class="zone" data-zone="main" role="button" tabindex="0" aria-label="Main Stage">
+          <circle class="shape" cx="300" cy="200" r="118"/>
+          <text x="300" y="210" text-anchor="middle">Main</text>
+        </g>
+        <g class="zone" data-zone="basin" role="button" tabindex="0" aria-label="Basin">
+          <ellipse class="shape" cx="580" cy="130" rx="170" ry="92"/>
+          <text x="580" y="140" text-anchor="middle">Basin</text>
+        </g>
+        <g class="zone" data-zone="night" role="button" tabindex="0" aria-label="Night Room">
+          <rect class="shape" x="560" y="300" width="210" height="130" rx="18"/>
+          <text x="665" y="372" text-anchor="middle">Night Room</text>
+        </g>
+        <g class="zone" data-zone="food" role="button" tabindex="0" aria-label="Food Row">
+          <rect class="shape" x="300" y="380" width="200" height="90" rx="14"/>
+          <text x="400" y="434" text-anchor="middle">Food Row</text>
+        </g>
+        <g class="zone" data-zone="camp" role="button" tabindex="0" aria-label="Camp Marrow">
+          <rect class="shape" x="40" y="330" width="220" height="150" rx="18"/>
+          <path d="M70 360h40v40h-40zM130 360h40v40h-40zM190 360h40v40h-40zM70 420h40v40h-40zM130 420h40v40h-40zM190 420h40v40h-40z" fill="none" stroke="#0b0714" stroke-width="2"/>
+          <text x="150" y="312" text-anchor="middle">Camp Marrow</text>
+        </g>
+      </svg>
+
+      <div class="zone-wrap rv" data-d="100">
+        <div class="zone-list" role="group" aria-label="Zones">
+          <button class="zone-btn" type="button" data-zone="main" aria-pressed="true" data-title="Main Stage" data-desc="14,000 capacity under a steel roof. Opens 16:00 daily, closes at 04:00 Saturday. Sound limit 105 dB at the barrier.">Main Stage <small>14k</small></button>
+          <button class="zone-btn" type="button" data-zone="basin" aria-pressed="false" data-title="Basin" data-desc="A quarry bowl with a pier. 9,000 guests, the Basin stage and the VIP lounge on the north rim. Bring layers after 22:00.">Basin <small>9k</small></button>
+          <button class="zone-btn" type="button" data-zone="night" aria-pressed="false" data-title="Night Room" data-desc="The former cold store. 1,200 guests, indoors, no re-entry after 02:00. Ear plugs are free at the desk by the door.">Night Room <small>1.2k</small></button>
+          <button class="zone-btn" type="button" data-zone="camp" aria-pressed="false" data-title="Camp Marrow" data-desc="6,000 pitches on the west terrace. Showers 24 hours, quiet hours from 02:00, and a charging tent with 40 sockets.">Camp Marrow <small>6k</small></button>
+          <button class="zone-btn" type="button" data-zone="food" aria-pressed="false" data-title="Food Row" data-desc="62 stalls, 11 of them vegan-only. Free water refill points every 50 metres. Cash is not accepted anywhere on site.">Food Row <small>62</small></button>
+          <button class="zone-btn" type="button" data-zone="gate" aria-pressed="false" data-title="Gate" data-desc="Opens 10:00 each day. Bag check at the lanes, clear bags only over 1 litre. Lost property is at the info tent beside the gate.">Gate <small>10:00</small></button>
+        </div>
+        <div class="zone-info" id="zoneInfo" aria-live="polite">
+          <h3>Main Stage</h3>
+          <p>14,000 capacity under a steel roof.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-theme="pink" aria-labelledby="rules-title">
+  <div class="wrap" style="max-width:980px">
+    <p class="eyebrow rv">03 · House rules</p>
+    <h2 class="h2 rv" id="rules-title">Keep the beat</h2>
+    <div class="acc" style="margin-top:48px">
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="r1">Bags and entry</button>
+        <div class="acc__panel" id="r1" hidden><p>Clear bags up to 30 × 30 cm, or a single small clutch. Bag check takes about 40 seconds at the lanes. Re-entry is allowed until 02:00 with the wristband.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="r2">Water and heat</button>
+        <div class="acc__panel" id="r2" hidden><p>Bring a reusable bottle, we fill it free at 60 points. The quarry floor reaches 38 °C in August, so the Basin has shade sails from 12:00 and a cooling mist line by the pier.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="r3">Under 18s and guardians</button>
+        <div class="acc__panel" id="r3" hidden><p>Under 12s must stay within sight of a guardian. Ages 12 to 17 may enter the Night Room only before 00:30 and only with a wristband signed by a guardian at the youth desk.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__btn" type="button" aria-expanded="false" aria-controls="r4">Phones and charging</button>
+        <div class="acc__panel" id="r4" hidden><p>Charge at the Charging Tent in Camp Marrow (40 sockets, 20 minute slots) or at the Basin Lounge for VIP holders. Lost phones go to the info tent, not the stage crew.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="dark">
+  <p class="foot__big" aria-hidden="true">Pulse</p>
+  <nav class="foot__links" aria-label="Footer">
+    <a href="index.html">Home</a><a href="lineup.html">Lineup</a><a href="tickets.html">Tickets</a><a href="info.html">Info</a>
+    <a href="mailto:hello@pulse.example">hello@pulse.example</a>
+  </nav>
+  <p class="foot__legal">Pulse Festival is a fictional concept created as a design demo. The acts, venue, prices and people are invented. © 2027 Pulse Festival (concept).</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pulse.js"></script>
+</body></html>

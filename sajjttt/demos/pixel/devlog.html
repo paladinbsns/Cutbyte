@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Forge | Devlog (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Devlog from the fictional studio Pixel Forge: build notes, sprite budgets and things that broke.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pixel.css">
+</head>
+<body data-theme="night">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional game studio</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <a class="logo" href="index.html" aria-label="Pixel Forge, home">
+    <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+      <rect x="1" y="0" width="6" height="1" fill="#7dff9b"/><rect x="1" y="1" width="2" height="6" fill="#7dff9b"/>
+      <rect x="3" y="3" width="3" height="1" fill="#ff3da5"/><rect x="5" y="6" width="2" height="2" fill="#ffb000"/>
+    </svg>
+    <span>PIXEL <em>FORGE</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="play.html">Play</a>
+    <a href="devlog.html" aria-current="page">Devlog</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+</header>
+
+<main id="main">
+  <section aria-labelledby="dl-title" data-theme="magenta" style="padding-bottom:var(--s5)">
+    <div class="wrap">
+      <span class="eyebrow">Devlog, 41 posts</span>
+      <h1 id="dl-title" class="glitch" data-text="DEVLOG">DEVLOG<span style="display:block;font-size:.5em;color:var(--ink);margin-top:var(--s3);min-height:1.5em" data-type>Notes from the kiln, written after each build.</span></h1>
+    </div>
+  </section>
+
+  <section aria-labelledby="latest-title" data-theme="ice" style="padding-top:var(--s4)">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <h2 id="latest-title" class="sr">Filter posts</h2>
+          <div class="tabs" role="tablist" aria-label="Filter by topic">
+            <button type="button" role="tab" id="t-all" aria-selected="true" aria-controls="posts" data-tag="all" tabindex="0">All</button>
+            <button type="button" role="tab" id="t-art" aria-selected="false" aria-controls="posts" data-tag="art" tabindex="-1">Art</button>
+            <button type="button" role="tab" id="t-code" aria-selected="false" aria-controls="posts" data-tag="code" tabindex="-1">Code</button>
+            <button type="button" role="tab" id="t-sound" aria-selected="false" aria-controls="posts" data-tag="sound" tabindex="-1">Sound</button>
+            <button type="button" role="tab" id="t-design" aria-selected="false" aria-controls="posts" data-tag="design" tabindex="-1">Design</button>
+          </div>
+        </div>
+        <p id="dl-count" role="status" aria-live="polite">Showing 6 posts.</p>
+      </div>
+
+      <div class="posts" id="posts" role="tabpanel" aria-labelledby="t-all">
+        <article class="post rv" data-tags="art">
+          <time datetime="2026-10-28">28 OCT 2026<br>#41</time>
+          <div><div class="meta"><span class="chip c4">Art</span></div>
+            <h2>Scanlines cost us three weeks</h2>
+            <p>The CRT filter looked right on our desks and wrong on every phone. A 360 pixel screen needs fewer, thicker lines, and we learned it the slow way. Before and after frames are in the build folder.</p></div>
+        </article>
+        <article class="post rv" data-tags="code" data-d="60">
+          <time datetime="2026-10-09">09 OCT 2026<br>#40</time>
+          <div><div class="meta"><span class="chip c2">Code</span></div>
+            <h2>Sprite budget: 16 colors, 8 frames</h2>
+            <p>Every character on screen is drawn in code from one palette of sixteen colors. Eight frames per walk cycle, no tweening. The canvas sprite code is about 90 lines, and Tomas still wants to delete half of them.</p></div>
+        </article>
+        <article class="post rv" data-tags="sound" data-d="120">
+          <time datetime="2026-09-21">21 SEP 2026<br>#39</time>
+          <div><div class="meta"><span class="chip c3">Sound</span></div>
+            <h2>Why our sound is four square waves</h2>
+            <p>Four oscillators, one envelope, and a master gain under a quarter. Sound starts only after a button press. Mira's rule: if a beep is not pleasant on a fifth listen, it does not ship.</p></div>
+        </article>
+        <article class="post rv" data-tags="design" data-d="180">
+          <time datetime="2026-08-30">30 AUG 2026<br>#38</time>
+          <div><div class="meta"><span class="chip c4">Design</span></div>
+            <h2>The day Moth Lantern learned to jump</h2>
+            <p>Jump height went from 3 tiles to 4 in one afternoon, and level 6 became solvable. Oskar wrote the new tutorial the same night and deleted it the next morning.</p></div>
+        </article>
+        <article class="post rv" data-tags="code" data-d="240">
+          <time datetime="2026-08-02">02 AUG 2026<br>#37</time>
+          <div><div class="meta"><span class="chip c2">Code</span></div>
+            <h2>Fixed timestep, fixed bugs</h2>
+            <p>Gridrunner used to run faster on a 120 hertz laptop. We moved the loop to a fixed step with an accumulator, and the invaders now march at the same speed on every screen.</p></div>
+        </article>
+        <article class="post rv" data-tags="art" data-d="300">
+          <time datetime="2026-07-15">15 JUL 2026<br>#36</time>
+          <div><div class="meta"><span class="chip c4">Art</span></div>
+            <h2>Box art, generated from seeds</h2>
+            <p>Each cover is a 16 by 16 grid drawn from a seeded random number. We keep the seed, so a cover can be redrawn in exactly the same colors on any machine.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rule-title" data-theme="amber">
+    <div class="wrap dispatch">
+      <div class="rv">
+        <span class="eyebrow">Rules we keep</span>
+        <h2 id="rule-title">Four rules for every devlog post</h2>
+        <p class="lead" style="margin-top:var(--s3)">Write it the week it happens. Include one thing that broke. Keep the screenshot small enough for a phone. Never promise a date we have not already missed once.</p>
+      </div>
+      <div class="rv" data-d="150">
+        <div class="spec" style="grid-template-columns:1fr">
+          <div><b>01 / SAME WEEK</b><span>A post older than seven days gets rewritten or dropped.</span></div>
+          <div><b>02 / ONE BREAK</b><span>Every post names one bug, with a short tag we can search.</span></div>
+          <div><b>03 / 360 PX</b><span>Every image is checked on a phone before it goes live.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <h2 style="font-size:14px;margin-bottom:var(--s3)">PIXEL FORGE</h2>
+      <p>Pixel Forge Studio, 7 Kiln Yard, Bristol. Hello at pixelforge.example.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Site</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="play.html">Play</a></li><li><a href="devlog.html">Devlog</a></li></ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@pixelforge.example">hello@pixelforge.example</a></li><li><a href="mailto:press@pixelforge.example">press@pixelforge.example</a></li></ul>
+    </div>
+    <p class="fine">Pixel Forge is a fictional concept created as a design demo. The studio, games, people, prices and addresses are all invented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pixel.js"></script>
+</body>
+</html>

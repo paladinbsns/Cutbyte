@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foundry Homes | Real estate with a 3D house viewer (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Foundry Homes is a fictional real-estate agency concept. Turn the houses in 3D before you visit.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="foundry.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional real-estate agency</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Foundry Homes home"><i></i>Foundry</a>
+  <nav class="nav" id="menu" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="listings.html">Buy</a>
+    <a href="property.html">3D viewer</a>
+    <a href="mortgage.html">Mortgage</a>
+    <a href="#contact">Sell</a>
+    <a class="btn" href="property.html#viewing">Book a viewing</a>
+  </nav>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</header>
+
+<main id="main">
+  <!-- 1. HERO -->
+  <section data-theme="light" class="wrap hero" aria-labelledby="h-hero">
+    <div>
+      <p class="eyebrow">Ashgrove valley</p>
+      <h1 id="h-hero" class="rv-h">
+        <span class="ln"><span>Homes drawn</span></span>
+        <span class="ln"><span>to be <em>lived in</em></span></span>
+        <span class="ln"><span>before they exist.</span></span>
+      </h1>
+      <p class="lead rv" style="margin-top:28px">Foundry sells 40 to 50 houses a year in the Ashgrove valley, each one built as a 3D model first. Turn the house in your hands, switch on the evening, and see the rooms before you visit.</p>
+      <div class="hero-cta rv">
+        <a class="btn" href="listings.html">Browse 10 homes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="property.html">Open the 3D viewer</a>
+      </div>
+      <div class="hero-meta rv">
+        <div><b data-count="10">0</b>homes to explore</div>
+        <div><b data-count="360" data-suffix="°">0</b>rotate every home</div>
+        <div><b data-count="2">0</b>light settings: day and night</div>
+      </div>
+    </div>
+
+    <div class="viewer rv" data-house="mini" data-auto="1" data-label="Maple Lane 14, slowly turning 3D model">
+      <span class="lab" style="left:8%;top:22%">Copper gable roof</span>
+      <span class="lab" style="right:6%;top:52%">South windows lit at dusk</span>
+      <span class="lab" style="left:4%;bottom:19%">Oak floors, 92 m²</span>
+      <p class="hint">Drag to turn</p>
+    </div>
+  </section>
+
+  <!-- 2. FEATURED -->
+  <section data-theme="light" class="sec" aria-labelledby="h-feat">
+    <div class="wrap">
+      <div class="prop-head rv" style="margin-top:0">
+        <div>
+          <p class="eyebrow">This month</p>
+          <h2 id="h-feat">Three houses, three ways to live.</h2>
+        </div>
+        <a class="btn btn--ghost" href="listings.html">All 42 listings</a>
+      </div>
+      <div class="lgrid">
+        <a class="lcard rv" href="property.html" data-d="0">
+          <span class="badge">3D tour</span>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#dce9f2"/><rect y="220" width="400" height="80" fill="#c9d6c4"/><path d="M90 220V130L160 70 230 130V220Z" fill="#f7f3ec"/><path d="M76 134L160 62 244 134" fill="none" stroke="#c87f4a" stroke-width="12" stroke-linejoin="round"/><rect x="190" y="90" width="18" height="40" fill="#c87f4a"/><rect x="108" y="150" width="34" height="34" fill="#b9d0e0"/><rect x="178" y="170" width="28" height="50" fill="#c87f4a"/></svg>
+            <span class="sun"></span>
+          </div>
+          <div class="body">
+            <p class="price num">€480,000</p>
+            <h3>Maple Lane 14</h3>
+            <p class="loc">Ashgrove North · 168 m² · plot 410 m²</p>
+            <ul class="tags"><li>4 beds</li><li>2 baths</li><li>Gable roof</li></ul>
+          </div>
+        </a>
+        <a class="lcard rv" href="property.html" data-d="120">
+          <div class="art" aria-hidden="true" style="background:linear-gradient(#e7dccd,#f6f1e9 70%,#e4dcd0)">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#e9e1d4"/><rect y="230" width="400" height="70" fill="#d6cdbb"/><path d="M60 230V120h280v110Z" fill="#fbf8f3"/><path d="M40 124L200 40 360 124Z" fill="#4b5b68"/><rect x="92" y="150" width="40" height="46" fill="#9fc0d6"/><rect x="170" y="150" width="60" height="80" fill="#c87f4a"/><rect x="250" y="150" width="40" height="46" fill="#9fc0d6"/></svg>
+          </div>
+          <div class="body">
+            <p class="price num">€365,000</p>
+            <h3>Quarry Row 3</h3>
+            <p class="loc">Old Quarry · 131 m² · single storey</p>
+            <ul class="tags"><li>3 beds</li><li>Courtyard</li><li>Solar</li></ul>
+          </div>
+        </a>
+        <a class="lcard rv" href="property.html" data-d="240">
+          <span class="badge">New</span>
+          <div class="art" aria-hidden="true" style="background:linear-gradient(#1f3142,#3b5164 70%,#5a7184)">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect y="232" width="400" height="68" fill="#2a3b4b"/><path d="M110 232V96L200 40 290 96V232Z" fill="#dfe9f2"/><rect x="128" y="132" width="34" height="34" fill="#ffd38a"/><rect x="236" y="132" width="34" height="34" fill="#ffd38a"/><rect x="176" y="170" width="48" height="62" fill="#c87f4a"/><rect x="250" y="56" width="16" height="30" fill="#c87f4a"/></svg>
+          </div>
+          <div class="body">
+            <p class="price num">€612,000</p>
+            <h3>Linden Court 2</h3>
+            <p class="loc">Linden Hill · 214 m² · lit windows</p>
+            <ul class="tags"><li>4 beds</li><li>Studio</li><li>Garden</li></ul>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. STATS -->
+  <section data-theme="light" class="sec--tight" aria-label="Figures">
+    <div class="wrap stats rv">
+      <div><b data-count="10">0</b><span>homes on the market now</span></div>
+      <div><b data-count="1">0</b><span>live mortgage calculator</span></div>
+      <div><b data-count="360" data-suffix="°">0</b><span>rotation in every viewer</span></div>
+      <div><b data-count="2">0</b><span>light settings: day and night</span></div>
+    </div>
+  </section>
+
+  <!-- 4. PROCESS (night theme) -->
+  <section class="sec" data-theme="night" aria-labelledby="h-proc">
+    <div class="wrap">
+      <p class="eyebrow rv">How a Foundry house is made</p>
+      <h2 id="h-proc" class="rv">Three steps, one model.</h2>
+      <div class="grid3" style="margin-top:56px">
+        <article class="card rv" data-d="0">
+          <p class="step-n">01</p>
+          <h3 style="margin:18px 0 12px">We measure the plot</h3>
+          <p class="muted">A laser survey of every wall, slope and window reference, done in one morning. The survey becomes the base of the 3D model, to the centimetre.</p>
+        </article>
+        <article class="card rv" data-d="120">
+          <p class="step-n">02</p>
+          <h3 style="margin:18px 0 12px">We build the model</h3>
+          <p class="muted">Walls, roof pitch, copper trim and window glow are modelled as real faces you can turn. Lighting is set for six times of day, so you can see the house at dusk.</p>
+        </article>
+        <article class="card rv" data-d="240">
+          <p class="step-n">03</p>
+          <h3 style="margin:18px 0 12px">You walk it first</h3>
+          <p class="muted">Open the viewer on your phone, check the room list, and read the floor plan. Book a viewing only when the house already feels like yours. Median time: 6 days.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SPLIT -->
+  <section data-theme="light" class="sec" aria-labelledby="h-split">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="eyebrow">Why a viewer</p>
+        <h2 id="h-split">Light was the thing we could not see on paper.</h2>
+        <p class="lead" style="margin-top:22px">Photographs never show how a kitchen feels at seven in the evening. So the viewer shows it. Switch to night and the windows warm up, the shadow shifts to the east side, and the room list tells you what is behind each wall.</p>
+      </div>
+      <figure class="rv" data-d="150" style="margin:0">
+        <div class="card" style="padding:clamp(28px,4vw,48px)">
+          <p class="quote">Turn the house around and you know which bedroom gets the morning sun.</p>
+          <p class="quote-by">The day and night viewer</p>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIALS -->
+  <section data-theme="light" class="sec--tight" aria-labelledby="h-test">
+    <div class="wrap">
+      <h2 id="h-test" class="rv" style="font-size:clamp(28px,3.4vw,44px);margin-bottom:34px">What the viewer shows before the first viewing</h2>
+      <div class="tline">
+        <figure class="card rv" style="margin:0"><p>The mortgage page works out the monthly figure before you call a bank.</p><figcaption class="muted" style="font-size:15px">Mortgage page</figcaption></figure>
+        <figure class="card rv" data-d="120" style="margin:0"><p>Rotate the house first. See which way the garden faces before you plan a visit.</p><figcaption class="muted" style="font-size:15px">3D viewer</figcaption></figure>
+        <figure class="card rv" data-d="240" style="margin:0"><p>Every home shows its price, and the viewer lists what is behind each wall.</p><figcaption class="muted" style="font-size:15px">Listings</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT -->
+  <section data-theme="light" class="sec" id="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <div class="strip rv">
+        <div>
+          <p class="eyebrow">Sell with Foundry</p>
+          <h2 id="h-contact">Valuation in 48 hours, model included.</h2>
+          <p class="muted" style="margin-top:18px">We will survey your house, build its 3D model and send a price range with three comparable sales. Office: 12 Mill Street, Ashgrove. Email: hello@foundry.example</p>
+        </div>
+        <form data-demo data-sent="Demo only. Nothing was sent." aria-label="Valuation request">
+          <div class="field"><label for="c-name">Full name</label><input id="c-name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-mail">Email</label><input id="c-mail" type="email" autocomplete="email" placeholder="name@brand.example" required></div>
+          <div class="field"><label for="c-type">Property type</label>
+            <select id="c-type"><option>Detached house</option><option>Terraced house</option><option>Apartment</option><option>Plot with planning</option></select></div>
+          <button class="btn" type="submit">Request valuation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="index.html" style="margin:0"><i></i>Foundry</a><p class="muted" style="margin-top:14px;max-width:34ch">Homes drawn before they are built. Ashgrove valley.</p></div>
+      <div><h4>Buy</h4><a href="listings.html">Listings</a><a href="property.html">3D viewer</a><a href="mortgage.html">Mortgage calculator</a></div>
+      <div><h4>Sell</h4><a href="#contact">Free valuation</a><a href="#contact">Plot survey</a></div>
+      <div><h4>Office</h4><a href="#contact">12 Mill Street, Ashgrove</a><a href="#contact">hello@foundry.example</a></div>
+    </div>
+    <small>Foundry Homes is a fictional concept created as a design demo. Names, addresses, prices and people are invented. Nothing here is a real offer.</small>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="foundry.js"></script>
+</body>
+</html>

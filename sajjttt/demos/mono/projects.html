@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Mono | Projects (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="mono.css">
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional architecture studio</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Studio Mono, home">Mono <small>Studio</small></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="studio.html">Studio</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="btn-ghost" type="button" data-grid aria-pressed="false">Grid</button>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile">
+  <a href="index.html">Home</a>
+  <a href="projects.html" aria-current="page">Projects</a>
+  <a href="studio.html">Studio</a>
+  <a href="index.html#contact">Contact</a>
+  <p class="mono">41 Cask Lane, Port Ansel</p>
+</nav>
+
+<main id="main">
+
+<section class="wrap" style="padding-top:128px" aria-labelledby="pj-title">
+  <p class="mono muted rv">Selected from 47 completed buildings</p>
+  <h1 class="h-display rv" id="pj-title" style="margin-top:var(--s3)">
+    <span class="ln"><span>Projects</span></span>
+  </h1>
+  <p class="lead rv" style="margin-top:var(--s3)">Hover a name to see its elevation. Filter by use. Each drawing is generated from the storey heights of the building.</p>
+
+  <div class="filters rv" role="group" aria-label="Filter by typology">
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-filter="residential" aria-pressed="false">Residential</button>
+    <button class="chip" type="button" data-filter="civic" aria-pressed="false">Civic</button>
+    <button class="chip" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+    <button class="chip" type="button" data-filter="workplace" aria-pressed="false">Workplace</button>
+    <button class="chip" type="button" data-filter="learning" aria-pressed="false">Learning</button>
+  </div>
+  <p class="mono count muted" aria-live="polite" data-count-out>Showing 8 of 8</p>
+
+  <figure class="preview" data-preview aria-hidden="true">
+    <div data-pv style="position:absolute;inset:0"></div>
+    <figcaption><span data-pv-name></span><span data-pv-meta></span></figcaption>
+  </figure>
+
+  <ol class="plist" data-plist>
+    <li><a class="prow" href="project.html" data-type="residential" data-name="Hollow House" data-meta="Residential · Dunmore · 2024 · 320 m²" data-elev="3,3,2"><span class="idx">01</span><span class="name">Hollow House</span><span class="meta">Residential · 2024</span></a></li>
+    <li><a class="prow" href="project.html" data-type="residential" data-name="Stack 9" data-meta="Housing · Port Ansel · 2025 · 4,800 m²" data-elev="3,3,3,3,3,3,3"><span class="idx">02</span><span class="name">Stack 9</span><span class="meta">Residential · 2025</span></a></li>
+    <li><a class="prow" href="project.html" data-type="civic" data-name="Quay Library" data-meta="Civic · Port Ansel · 2023 · 2,150 m²" data-elev="5,4"><span class="idx">03</span><span class="name">Quay Library</span><span class="meta">Civic · 2023</span></a></li>
+    <li><a class="prow" href="project.html" data-type="culture" data-name="Pale Pavilion" data-meta="Culture · Lake Harrow · 2025 · 180 m²" data-elev="4"><span class="idx">04</span><span class="name">Pale Pavilion</span><span class="meta">Culture · 2025</span></a></li>
+    <li><a class="prow" href="project.html" data-type="workplace" data-name="Ridge Office" data-meta="Workplace · Lake Harrow · 2022 · 6,300 m²" data-elev="4,4,4,4,5"><span class="idx">05</span><span class="name">Ridge Office</span><span class="meta">Workplace · 2022</span></a></li>
+    <li><a class="prow" href="project.html" data-type="learning" data-name="Salt School" data-meta="Learning · Dunmore · 2026 · 3,900 m²" data-elev="4,4,3"><span class="idx">06</span><span class="name">Salt School</span><span class="meta">Learning · 2026</span></a></li>
+    <li><a class="prow" href="project.html" data-type="residential" data-name="Field Barn" data-meta="Residential · Dunmore · 2021 · 240 m²" data-elev="6,3"><span class="idx">07</span><span class="name">Field Barn</span><span class="meta">Residential · 2021</span></a></li>
+    <li><a class="prow" href="project.html" data-type="civic" data-name="Terrace Market" data-meta="Civic · Port Ansel · 2024 · 1,700 m²" data-elev="5,3"><span class="idx">08</span><span class="name">Terrace Market</span><span class="meta">Civic · 2024</span></a></li>
+  </ol>
+</section>
+
+<section class="sec wrap" aria-labelledby="next-title">
+  <div class="grid12">
+    <div class="w6 rv">
+      <h2 class="h-lg" id="next-title">The full list runs to eight projects, with drawings for every one.</h2>
+    </div>
+    <div class="w4 x9 rv" style="align-self:end">
+      <a class="btn" href="studio.html">Meet the studio
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 3.5 15.5 9 10 14.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot wrap">
+  <div class="foot-row">
+    <p class="mono muted">Studio Mono is a fictional architecture studio. This website is a concept created as a design demo.</p>
+    <nav aria-label="Footer"><p class="mono"><a href="index.html">Home</a> · <a href="studio.html">Studio</a></p></nav>
+    <p class="mono muted">41 Cask Lane, Port Ansel</p>
+  </div>
+  <p class="foot-big" aria-hidden="true">MONO</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="mono.js"></script>
+</body>
+</html>

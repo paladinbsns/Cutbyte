@@ -1,0 +1,20 @@
+# Security headers for Netlify (this file must stay in the root of the published folder).
+# Netlify reads it on deploy and does not serve it publicly.
+#
+# Content-Security-Policy in short:
+#   - scripts only from this site; the three 'sha256-...' entries are the tiny inline snippets in the <head> of the pages
+#     (they only add the "js" class to <html>). If one of those snippets is ever edited, its hash has to be recomputed.
+#   - styles: this site and inline styles; fonts: this site only (fonts/ folder; nothing is loaded from Google)
+#   - images: this site and data: (small inline SVG textures). No YouTube thumbnails: nothing is requested from YouTube until a visitor presses Play
+#   - frames: only the privacy-friendly YouTube player (youtube-nocookie.com)
+#   - nobody can put this site inside a frame (clickjacking); forms can only post back to this site
+# If you later add reCAPTCHA, an analytics script or a chat widget, its domain has to be added here, otherwise the browser blocks it.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-xd5o1gV5uPySgEjF579vuyNyigBXhGp41rM4D1idLQY=' 'sha256-hZwiZ+UKhRaIQxgOnogXU6mhJtOkOMmubJgJ29oP60A='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), midi=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000

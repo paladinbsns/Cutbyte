@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve | Cinder Table (concept)</title>
+  <meta name="robots" content="noindex">
+  <script>document.documentElement.className += " js"</script>
+  <link rel="stylesheet" href="../../fonts/fonts.css">
+  <link rel="stylesheet" href="cinder.css">
+  <link rel="stylesheet" href="../concept.css">
+</head>
+<body>
+  <div class="curtain"></div><div class="pbar"></div>
+  <a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional restaurant</span> ← Portfolio</a>
+  <header class="nav">
+    <ul><li><a href="menu.html">Menu</a></li><li><a href="index.html#visit">Visit</a></li></ul>
+    <a class="logo" href="index.html">Cinder Table</a>
+    <a class="btn" href="reserve.html">Reserve</a>
+  </header>
+
+  <main>
+    <div class="page-t"><h1>Reserve a <em>table</em></h1><p>Tables are held for 15 minutes. For parties over 10, email us.</p></div>
+    <form id="res" class="res" data-demo data-sent="Request received (demo)" style="margin-top:50px">
+      <div>
+        <fieldset class="rv"><legend>How many?</legend>
+          <div class="stepper"><button type="button" id="minus" aria-label="Fewer guests">−</button><output id="guests" aria-live="polite">2 guests</output><button type="button" id="plus" aria-label="More guests">+</button></div>
+        </fieldset>
+        <fieldset class="rv"><legend>Which day?</legend><input type="date" id="date" aria-label="Date"></fieldset>
+        <fieldset class="rv"><legend>What time?</legend>
+          <div class="slots">
+            <label><input type="radio" name="time" value="17:30"><span>17:30</span></label>
+            <label><input type="radio" name="time" value="18:00" disabled><span>18:00</span></label>
+            <label><input type="radio" name="time" value="18:30"><span>18:30</span></label>
+            <label><input type="radio" name="time" value="19:00" disabled><span>19:00</span></label>
+            <label><input type="radio" name="time" value="19:30"><span>19:30</span></label>
+            <label><input type="radio" name="time" value="20:00"><span>20:00</span></label>
+            <label><input type="radio" name="time" value="20:30"><span>20:30</span></label>
+            <label><input type="radio" name="time" value="21:00"><span>21:00</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="rv"><legend>Your details</legend>
+          <div class="row2"><input type="text" placeholder="Name" aria-label="Name" required><input type="tel" placeholder="Phone" aria-label="Phone"></div>
+          <input type="email" placeholder="Email" aria-label="Email" required style="margin-bottom:12px">
+          <textarea rows="3" placeholder="Allergies or occasions?" aria-label="Notes"></textarea>
+        </fieldset>
+      </div>
+      <aside class="sum rv" data-d="150">
+        <h3>Your table</h3>
+        <dl>
+          <div><dt>Guests</dt><dd id="s-guests">2 guests</dd></div>
+          <div><dt>Date</dt><dd id="s-date">Choose a date</dd></div>
+          <div><dt>Time</dt><dd id="s-time">Choose a time</dd></div>
+        </dl>
+        <button class="btn" type="submit">Request table</button>
+        <div class="done"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="25"/><path d="M19 31l8 8 15-17"/></svg><p style="margin-top:10px;color:var(--mut)">This is a demo. Nothing was sent.</p></div>
+      </aside>
+    </form>
+  </main>
+
+  <footer><a class="logo" href="index.html">Cinder Table</a><span>Fictional restaurant created as a design concept. No reservations are taken.</span></footer>
+  <script src="../shared.js"></script>
+  <script src="cinder.js"></script>
+</body>
+</html>

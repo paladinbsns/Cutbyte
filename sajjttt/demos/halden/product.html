@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden | Low Sun, tasting notes and grind (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Low Sun from Nyeri, Kenya. Choose grind and size, watch the price update, and read the tasting radar.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="halden.css">
+</head>
+<body data-page="product">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional coffee roastery</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="index.html" aria-label="Halden Coffee, home">
+    <svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1C21 1 25 9 25 17s-4 16-12 16S1 25 1 17 5 1 13 1z" fill="currentColor"/><path d="M13 4c-3 7 3 12 0 26" fill="none" stroke="#f2e8d5" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Halden</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="shop.html" aria-current="page">Shop</a>
+    <a href="brew.html">Brew guide</a>
+    <a href="index.html#origins">Origins</a>
+    <a href="index.html#subscribe">Subscribe</a>
+    <a href="index.html#faq">Help</a>
+  </nav>
+  <button class="cart-btn" type="button" data-open-cart aria-controls="cart" aria-expanded="false">
+    <span class="cart-label">Bag</span><span class="cart-count" data-cart-count>0</span>
+  </button>
+  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu" data-burger>
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="scrim" data-scrim></div>
+<aside class="cart" id="cart" aria-labelledby="cart-title" inert>
+  <div class="cart-head">
+    <h2 id="cart-title">Your bag</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close bag"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="ship">
+    <p data-ship-msg>Free shipping at €30.00.</p>
+    <div class="ship-track" role="presentation"><i data-ship-bar></i></div>
+  </div>
+  <ul class="cart-lines" data-cart-lines></ul>
+  <div class="cart-empty" data-cart-empty>
+    <h3 class="h3">Your bag is empty.</h3>
+    <p>Start with Fjord Morning. It tastes like bergamot and peach, and it is roasted on Tuesday.</p>
+  </div>
+  <form class="cart-foot" data-demo data-sent="Demo only. Nothing was sent.">
+    <div class="sub"><span>Subtotal</span><b data-cart-sub>€0.00</b></div>
+    <p class="fine">Shipping is calculated at checkout. Roasted within 48 hours of dispatch.</p>
+    <button class="btn btn-primary" type="submit" data-checkout disabled>Checkout</button>
+  </form>
+</aside>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="shop.html">Shop</a><span aria-hidden="true">/</span><span aria-current="page" data-bind="name">Low Sun</span>
+    </nav>
+
+    <section class="pdp" aria-labelledby="pdp-title">
+      <div class="pdp-stage">
+        <svg class="steam" viewBox="0 0 150 130" aria-hidden="true" focusable="false">
+          <path d="M30 120C18 96 42 84 30 60S44 30 36 6"/>
+          <path d="M70 124C56 98 84 84 70 58S86 28 78 4"/>
+          <path d="M110 120C98 98 122 84 110 60S124 32 116 10"/>
+        </svg>
+        <div class="bag-wrap" data-tilt>
+          <div class="bag" data-bag style="--bag:#c8553d">
+            <span class="valve"></span>
+            <div class="label">
+              <span class="kicker" data-bind="roastName">Medium light</span>
+              <h3 data-bind="name">Low Sun</h3>
+              <p class="origin" data-bind="origin">Nyeri, Kenya · Washed</p>
+              <div class="meta">
+                <span class="roast" data-roast aria-hidden="true"></span>
+                <span class="wt" data-bind="weight">250 g</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pdp-info">
+        <p class="eyebrow" data-bind="roastName">Medium light roast</p>
+        <h1 class="pdp-title" id="pdp-title" data-bind="name">Low Sun</h1>
+        <p class="origin" data-bind="origin">Nyeri, Kenya · Washed · 1,800 m</p>
+        <p class="desc" data-bind="desc">Blackcurrant and grapefruit up front, then brown sugar. Roasted to 205 °C, rested two days.</p>
+
+        <form class="buy" data-buy aria-labelledby="buy-title">
+          <h2 class="h3" id="buy-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Choose your bag</h2>
+          <fieldset class="chips" data-grind-group>
+            <legend>Grind</legend>
+            <label class="chip"><input type="radio" name="grind" value="whole" checked><span>Whole bean</span></label>
+            <label class="chip"><input type="radio" name="grind" value="filter"><span>Filter</span></label>
+            <label class="chip"><input type="radio" name="grind" value="espresso"><span>Espresso (+€0.80)</span></label>
+            <label class="chip"><input type="radio" name="grind" value="press"><span>French press (+€0.40)</span></label>
+          </fieldset>
+          <fieldset class="chips" data-size-group>
+            <legend>Size</legend>
+            <label class="chip"><input type="radio" name="size" value="250" checked><span>250 g</span></label>
+            <label class="chip"><input type="radio" name="size" value="500"><span>500 g · save 5%</span></label>
+            <label class="chip"><input type="radio" name="size" value="1000"><span>1 kg · save 10%</span></label>
+          </fieldset>
+          <div class="buy-top">
+            <output class="price-live" data-price aria-live="polite">€16.50</output>
+            <span class="small" data-unit>€16.50 per 100 g: €6.60</span>
+          </div>
+          <button class="btn btn-primary" type="submit" data-add>Add to bag</button>
+          <p class="delivery" data-delivery>Roasts Tuesday. Ships Tuesday afternoon. Free shipping on this bag.</p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <section class="section" aria-labelledby="notes-title" data-theme="espresso">
+    <div class="wrap radar-wrap">
+      <div>
+        <p class="eyebrow rv">Tasting radar</p>
+        <h2 class="h2 rv" id="notes-title" style="margin:12px 0 var(--s3)">Taste it <em>before</em> it arrives.</h2>
+        <p class="lede rv" data-d="100" style="margin-bottom:var(--s4)">The radar moves when you change the grind: espresso pulls body up and acidity down, and filter lifts the florals. Each score is cupped on a 10 point scale.</p>
+        <div class="taste-list" data-taste-list></div>
+        <ul class="notes-list" style="margin-top:var(--s4)" data-notes></ul>
+      </div>
+      <div class="rv" data-d="150">
+        <svg class="radar" id="radar" viewBox="0 0 480 420" role="img" aria-labelledby="radar-title radar-desc">
+          <title id="radar-title">Tasting radar</title>
+          <desc id="radar-desc">Six-axis radar of acidity, sweetness, body, florals, fruit and cocoa, from 0 to 10.</desc>
+          <g data-radar-grid></g>
+          <polygon id="radar-shape" points="200,200 200,200 200,200 200,200 200,200 200,200"></polygon>
+          <g data-radar-dots></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="also-title">
+    <div class="wrap">
+      <div class="hr-title rv">
+        <h2 class="h2" id="also-title">Also on the shelf</h2>
+        <a class="btn btn-ghost btn-arrow" href="shop.html">All six coffees</a>
+      </div>
+      <div class="also" data-also></div>
+      <p class="small" style="margin-top:var(--s5)">Not sure how to brew it? The <a href="brew.html" style="text-underline-offset:4px">pour-over timer</a> walks you through 3:30 for one cup.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2>Fresh coffee on Tuesdays, <em style="color:#e9896f">by email on Monday.</em></h2>
+      <form class="foot-form" data-demo data-sent="Demo only. Nothing was sent.">
+        <div class="field"><label for="news-email">Roast notes, once a week</label><input id="news-email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </div>
+    <div class="foot-cols">
+      <nav aria-label="Footer">
+        <h3>Shop</h3>
+        <ul><li><a href="shop.html">All coffees</a></li><li><a href="product.html?id=kiln-night">Kiln Night</a></li><li><a href="product.html?id=low-sun">Low Sun</a></li></ul>
+      </nav>
+      <nav aria-label="Learn">
+        <h3>Learn</h3>
+        <ul><li><a href="brew.html">Pour-over timer</a></li><li><a href="index.html#origins">How we roast</a></li><li><a href="index.html#faq">Help</a></li></ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <p style="color:#d6c3a5">Unit 4, Kiln Yard, Halden<br>hello@halden.example</p>
+      </div>
+    </div>
+    <p class="foot-fine"><span>Halden Coffee is a fictional concept created as a design demo.</span><span>© 2026 Halden Coffee Ltd (fictional)</span></p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="halden.js"></script>
+</body>
+</html>

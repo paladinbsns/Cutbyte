@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Dental | Treatments (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Lumen Dental treatments, priced up front. Fictional concept.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="lumen.css">
+</head>
+<body data-theme="ice">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional dental clinic</span> ← Portfolio</a>
+
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="index.html" aria-label="Lumen Dental home">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0d2b33"/><path d="M8 14c3 7 15 7 18 0" fill="none" stroke="#3fd0c9" stroke-width="3.2" stroke-linecap="round"/><circle cx="12" cy="10" r="2" fill="#ffb38a"/></svg>
+      Lumen
+    </a>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="treatments.html" aria-current="page">Treatments</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="book.html">Book a visit</a></li>
+    </ul>
+    <a class="btn btn-warm nav-cta" href="book.html">Book</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- 1 HERO -->
+<section class="hero" data-theme="ice" aria-labelledby="hero-title" style="min-height:auto;padding-top:clamp(56px,8vw,112px)">
+  <div class="blob aq" data-speed=".1" style="width:380px;height:380px;right:-120px;top:-100px"><div></div></div>
+  <div class="blob wm" data-speed="-.08" style="width:200px;height:200px;left:-60px;bottom:-40px"><div></div></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy hero-in">
+      <span class="eyebrow">Treatments and prices</span>
+      <h1 id="hero-title">Treatments, <em>priced</em> before you sit down.</h1>
+      <p class="lede">Six of our most-booked treatments, with the full cost and time on the card. Nothing is added at the chair that you have not already seen in writing.</p>
+      <div class="btn-row">
+        <a class="btn btn-warm" href="book.html">Book a visit</a>
+        <a class="btn btn-ghost" href="#shade">Try the shade slider</a>
+      </div>
+    </div>
+    <div class="quote-card card" style="background:var(--teal);color:var(--ice);margin-left:auto;width:100%;max-width:480px;padding:36px" aria-label="Example written quote">
+      <span class="eyebrow" style="color:var(--aqua)">Sample quote</span>
+      <dl style="margin:22px 0 0;display:grid;gap:0">
+        <div style="display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(234,247,248,.14)"><dt>Check-up and clean</dt><dd style="margin:0;font-weight:700">$120</dd></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(234,247,248,.14)"><dt>Numbing, included</dt><dd style="margin:0;font-weight:700">$0</dd></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid rgba(234,247,248,.14)"><dt>X-rays, digital</dt><dd style="margin:0;font-weight:700">$0</dd></div>
+      </dl>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:14px"><span style="color:#a9cacd">Total you pay</span><b style="font-size:2.2rem;letter-spacing:-.04em">$120</b></div>
+      <p style="margin-top:18px;color:#a9cacd;font-size:.92rem">Valid for 30 days. Insurance claim form available at checkout.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 TREATMENT LIST -->
+<section class="section rv" data-theme="light" aria-labelledby="list-title" style="padding-top:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">The menu</span>
+        <h2 id="list-title">Filter by what you need.</h2>
+      </div>
+      <p id="tx-count" aria-live="polite">Showing 6 of 6 treatments</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Treatment categories">
+      <button class="tab" type="button" role="tab" id="t-all" data-filter="all" aria-selected="true" aria-controls="tx-panel">All<span>6</span></button>
+      <button class="tab" type="button" role="tab" id="t-pre" data-filter="preventive" aria-selected="false" aria-controls="tx-panel">Preventive<span>2</span></button>
+      <button class="tab" type="button" role="tab" id="t-cos" data-filter="cosmetic" aria-selected="false" aria-controls="tx-panel">Cosmetic<span>2</span></button>
+      <button class="tab" type="button" role="tab" id="t-res" data-filter="restorative" aria-selected="false" aria-controls="tx-panel">Restorative<span>2</span></button>
+    </div>
+
+    <div class="grid-3 tx-grid" id="tx-panel" role="tabpanel" aria-label="Treatments">
+      <article class="card tx-card" data-cat="preventive">
+        <span class="cat">Preventive</span>
+        <h3>Check-up and clean</h3>
+        <p>Full examination, digital X-rays, scale and polish, and a gum score you can track over the years.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>45 min</span>
+        </div>
+        <div class="card-foot"><span class="price">$120</span><a class="btn btn-ghost bookbtn" href="book.html?service=check">Book</a></div>
+      </article>
+      <article class="card tx-card" data-cat="preventive">
+        <span class="cat">Preventive</span>
+        <h3>Children's first visit</h3>
+        <p>A gentle look, fluoride varnish and a sticker, with a parent in the room the whole time.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 min</span>
+        </div>
+        <div class="card-foot"><span class="price">$95</span><a class="btn btn-ghost bookbtn" href="book.html?service=kids">Book</a></div>
+      </article>
+      <article class="card tx-card" data-cat="cosmetic">
+        <span class="cat">Cosmetic</span>
+        <h3>In-chair whitening</h3>
+        <p>Two shades brighter in one visit, then a custom tray kit so the result holds at home.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>75 min</span>
+        </div>
+        <div class="card-foot"><span class="price">$420</span><a class="btn btn-ghost bookbtn" href="book.html?service=whiten">Book</a></div>
+      </article>
+      <article class="card tx-card" data-cat="cosmetic">
+        <span class="cat">Cosmetic</span>
+        <h3>Porcelain veneers</h3>
+        <p>Thin custom porcelain shells over two visits. The $85 consultation is credited to your plan.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 visits</span>
+        </div>
+        <div class="card-foot"><span class="price">from $1,150<small>per tooth</small></span><a class="btn btn-ghost bookbtn" href="book.html?service=veneers">Book</a></div>
+      </article>
+      <article class="card tx-card" data-cat="restorative">
+        <span class="cat">Restorative</span>
+        <h3>Implant consultation</h3>
+        <p>3D scan, bone check and a written plan with a timeline and a price for every stage.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>45 min</span>
+        </div>
+        <div class="card-foot"><span class="price">$110</span><a class="btn btn-ghost bookbtn" href="book.html?service=implant">Book</a></div>
+      </article>
+      <article class="card tx-card" data-cat="restorative">
+        <span class="cat">Restorative</span>
+        <h3>Emergency visit</h3>
+        <p>Pain, a cracked tooth or a loose crown. We hold same-day slots every day, and the first look is seen at the desk.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>30 min</span>
+        </div>
+        <div class="card-foot"><span class="price">$180</span><a class="btn btn-ghost bookbtn" href="book.html?service=emergency">Book</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 SHADE SLIDER (signature) -->
+<section class="section rv draw-wait" data-theme="deep" id="shade" aria-labelledby="shade-title">
+  <div class="wrap shade-wrap">
+    <div>
+      <span class="eyebrow">Whitening, shown not promised</span>
+      <h2 id="shade-title">Drag to see the shade change.</h2>
+      <p class="lede">This is the in-chair result on a typical case, not a filter. Shade is read with a calibrated guide before and after, and we show you both on the same tooth.</p>
+      <div class="shade-readout" aria-hidden="true">
+        <div><small>Before</small><b>Shade A3.5</b></div>
+        <div><small>After</small><b>Shade B1</b></div>
+        <div><small>Average gain</small><b>2 shades</b></div>
+      </div>
+      <p class="shade-hint">Drag the handle, or focus it and use the arrow keys. Shift adds bigger steps.</p>
+      <p id="shade-read" class="sr-only" aria-live="polite"></p>
+    </div>
+
+    <div class="shade" role="slider" tabindex="0" aria-label="Tooth shade, before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% revealed">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <radialGradient id="stain" cx="45%" cy="35%" r="70%">
+            <stop offset="0" stop-color="#eadba6"/><stop offset=".7" stop-color="#d4b76f"/><stop offset="1" stop-color="#b8954f"/>
+          </radialGradient>
+          <linearGradient id="enamel" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f7fdfd"/><stop offset="1" stop-color="#e3f4f5"/>
+          </linearGradient>
+          <linearGradient id="gumfade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0d2b33" stop-opacity="0"/><stop offset="1" stop-color="#0d2b33" stop-opacity=".0"/>
+          </linearGradient>
+        </defs>
+        <path d="M200 60C140 60 112 92 110 150C108 210 128 250 128 320C128 390 150 440 180 440C194 440 196 400 200 380C204 400 206 440 220 440C250 440 272 390 272 320C272 250 292 210 290 150C288 92 260 60 200 60Z" fill="url(#stain)"/>
+        <path d="M150 128C160 110 178 100 196 98" stroke="#fff6d8" stroke-opacity=".55" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <path d="M168 300C172 340 176 380 180 410" stroke="#a88744" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/>
+      </svg>
+      <svg class="after" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <path d="M200 60C140 60 112 92 110 150C108 210 128 250 128 320C128 390 150 440 180 440C194 440 196 400 200 380C204 400 206 440 220 440C250 440 272 390 272 320C272 250 292 210 290 150C288 92 260 60 200 60Z" fill="url(#enamel)"/>
+          <path d="M150 128C160 110 178 100 196 98" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
+          <path d="M168 300C172 340 176 380 180 410" stroke="#cfe9ec" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M70 448C140 468 260 468 330 448" stroke="#ffb38a" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
+      </svg>
+      <span class="lbl b" aria-hidden="true">Before</span>
+      <span class="lbl a" aria-hidden="true">After</span>
+      <span class="handle" aria-hidden="true"><span class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></span>
+    </div>
+  </div>
+</section>
+
+<!-- 4 FAQ (signature accordion) -->
+<section class="section rv" data-theme="light" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">Asked before the first visit.</h2>
+      </div>
+      <p>Still unsure? Write to hello@lumen.example and a dentist will reply within one working day.</p>
+    </div>
+
+    <div class="faq">
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-1" data-open="Open" data-close="Close">Do you take my insurance?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-1"><div><p>We are not contracted with insurers. You pay at the chair and we give you an itemised invoice with codes, which most plans reimburse in full or in part.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-2">Will it hurt?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-2"><div><p>Most visits are comfortable. Numbing is included in every treatment price, and your dentist checks it with you before any work begins.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-3">How long does whitening last?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-3"><div><p>Most results hold for 18 to 36 months. Use the home tray twice a week for the first month, then once a week, and avoid staining drinks for 48 hours after the visit.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-4">Can I pay in instalments?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-4"><div><p>Yes. Treatments over $500 can be split across up to 12 monthly payments with no interest. Your written quote shows the monthly amount before you agree.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-5">What if I need to cancel?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-5"><div><p>Cancelling up to 24 hours before is free. Later cancellations carry a $40 fee, which we waive for emergency visits.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" data-toggle aria-expanded="false" aria-controls="faq-6">Do you see children?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-6"><div><p>From age one. A first visit is short, the parent or guardian stays in the room, and nothing is done without being explained first.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:#eaf7f8">
+          <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#3fd0c9"/><path d="M8 14c3 7 15 7 18 0" fill="none" stroke="#0d2b33" stroke-width="3.2" stroke-linecap="round"/></svg>
+          Lumen
+        </a>
+        <p style="margin-top:16px">Lumen Dental is a fictional concept created as a design demo. It is not a real clinic.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul><li>14 Harbour Row, Unit 3</li><li>Mon–Sat, 08:00–18:00</li></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="treatments.html">Treatments</a></li><li><a href="team.html">Team</a></li><li><a href="book.html">Book a visit</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="mailto:hello@lumen.example">hello@lumen.example</a></li><li>Patient forms on arrival</li></ul>
+      </div>
+    </div>
+    <div class="fine"><span>© Lumen Dental, fictional concept.</span><span>Design demo, nothing here is a real offer.</span></div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="lumen.js"></script>
+</body>
+</html>

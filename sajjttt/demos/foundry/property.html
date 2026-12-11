@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maple Lane 14 | Foundry 3D house viewer (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="foundry.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional real-estate agency</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Foundry Homes home"><i></i>Foundry</a>
+  <nav class="nav" id="menu" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Buy</a>
+    <a href="property.html" aria-current="page">3D viewer</a>
+    <a href="mortgage.html">Mortgage</a>
+    <a href="index.html#contact">Sell</a>
+    <a class="btn" href="#viewing">Book a viewing</a>
+  </nav>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</header>
+
+<main id="main">
+  <section data-theme="light" class="wrap" aria-labelledby="h-prop">
+    <div class="prop-head">
+      <div>
+        <p class="eyebrow">Ashgrove North · For sale</p>
+        <h1 id="h-prop">Maple Lane 14</h1>
+      </div>
+      <div style="text-align:right">
+        <p class="price num" style="margin:0">€480,000</p>
+        <p class="muted" style="margin:4px 0 0">€2,857 per m² · freehold</p>
+      </div>
+    </div>
+
+    <div class="prop-grid" data-scope>
+      <div>
+        <div class="viewer" data-house="full" data-auto data-label="3D model of Maple Lane 14. Drag, swipe or use the arrow keys to turn the house.">
+          <span class="lab" style="left:7%;top:13%">Copper ridge and gables</span>
+          <span class="lab" style="left:56%;top:9%">Brick chimney</span>
+          <span class="lab" style="right:5%;top:44%">Lit windows at dusk</span>
+          <span class="lab" style="left:5%;bottom:33%">Oak floors · 92 m²</span>
+          <p class="hint">Drag to turn</p>
+          <p class="readout" data-readout aria-live="polite"></p>
+        </div>
+        <div class="vctl" role="group" aria-label="Viewer controls">
+          <button class="btn btn--ghost btn--round" type="button" data-act="left" aria-label="Turn left"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="btn btn--ghost btn--round" type="button" data-act="right" aria-label="Turn right"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button class="tgl" type="button" data-toggle="night" aria-pressed="false"><i></i>Night</button>
+          <button class="tgl" type="button" data-toggle="plan" aria-pressed="false"><i></i>Floor plan</button>
+        </div>
+        <p class="sig-note"><span>Keyboard: focus the house, then arrow keys turn it.</span></p>
+      </div>
+
+      <aside class="side" aria-label="Rooms and details">
+        <div class="panel">
+          <h3>Rooms</h3>
+          <p class="muted" style="margin:0 0 16px;font-size:15px">Pick a room to light it up in the floor plan.</p>
+          <ul class="rooms" data-rooms></ul>
+        </div>
+        <div class="panel">
+          <h3>Specification</h3>
+          <div class="spec" style="margin-top:12px">
+            <div>Built<b>2019</b></div>
+            <div>Heating<b>Air source</b></div>
+            <div>Roof<b>Copper trim</b></div>
+            <div>Plot<b>410 m²</b></div>
+            <div>Garage<b>Single</b></div>
+            <div>Energy<b>B (84)</b></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="facts">
+      <div><b data-count="4">0</b><span>bedrooms</span></div>
+      <div><b data-count="2">0</b><span>bathrooms</span></div>
+      <div><b data-count="168">0</b><span>m² of living space</span></div>
+      <div><b data-count="410">0</b><span>m² plot</span></div>
+    </div>
+  </section>
+
+  <section data-theme="light" class="sec feature-sec" aria-labelledby="h-about" style="margin-top:56px">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="eyebrow">About the house</p>
+        <h2 id="h-about">A gable house with the evening in mind.</h2>
+      </div>
+      <div class="rv" data-d="150">
+        <p class="lead">Built in 2019 on a quiet lane at the north edge of Ashgrove. The kitchen and dining room face the morning sun. The living room has the fireplace and the best evening light, and the bedrooms sit on the garden side away from the lane.</p>
+        <p class="muted">Solid oak floors on the ground level, copper trim on the gables, triple-glazed windows, an air-source heat pump and a sealed south wall that keeps the rooms warm into the evening. Viewings are by appointment, Tuesday to Saturday.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-theme="light" class="sec" id="viewing" aria-labelledby="h-view">
+    <div class="wrap">
+      <div class="strip rv">
+        <div>
+          <p class="eyebrow">Book a viewing</p>
+          <h2 id="h-view">Walk it in person, 30 minutes.</h2>
+          <p class="muted" style="margin-top:18px">We will meet you at the front door at the time you choose. Bring the 3D view with you: the room list maps directly to the rooms in the house.</p>
+          <p class="muted">Agent: Helena Marsh · helena@foundry.example</p>
+        </div>
+        <form data-demo data-sent="Demo only. Nothing was sent." aria-label="Viewing request">
+          <div class="field"><label for="v-name">Full name</label><input id="v-name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="v-mail">Email</label><input id="v-mail" type="email" autocomplete="email" placeholder="name@brand.example" required></div>
+          <div class="field"><label for="v-time">Preferred time</label>
+            <select id="v-time"><option>Tuesday, 10:00</option><option>Wednesday, 17:30</option><option>Thursday, 12:00</option><option>Saturday, 11:00</option></select></div>
+          <button class="btn" type="submit">Request viewing</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="index.html" style="margin:0"><i></i>Foundry</a><p class="muted" style="margin-top:14px;max-width:34ch">Homes drawn before they are built. Ashgrove valley.</p></div>
+      <div><h4>Buy</h4><a href="listings.html">Listings</a><a href="property.html">3D viewer</a><a href="mortgage.html">Mortgage calculator</a></div>
+      <div><h4>Sell</h4><a href="index.html#contact">Free valuation</a><a href="index.html#contact">Plot survey</a></div>
+      <div><h4>Office</h4><a href="index.html#contact">12 Mill Street, Ashgrove</a><a href="index.html#contact">hello@foundry.example</a></div>
+    </div>
+    <small>Foundry Homes is a fictional concept created as a design demo. Names, addresses, prices and people are invented. Nothing here is a real offer.</small>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="foundry.js"></script>
+</body>
+</html>

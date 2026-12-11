@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verdant | Plant care (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="verdant.css">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+</head>
+<body data-page="plant">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional plant shop</span> ← Portfolio</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="leaf" viewBox="0 0 100 100"><path fill="currentColor" d="M6 94C4 46 36 10 96 6c2 52-30 86-90 88z"/><path d="M12 88C34 64 56 42 88 14" fill="none" stroke="#fbf8ef" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Verdant, home"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#leaf"/></svg>Verdant</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="quiz.html">Find your plant</a></li>
+      <li><a href="plant.html" aria-current="page">Plant care</a></li>
+      <li><a href="index.html#visit">Visit</a></li>
+    </ul>
+  </nav>
+  <button class="basket-btn" type="button" data-basket-toggle aria-expanded="false" aria-controls="basket">Basket <span class="count" data-basket-count>0</span></button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<aside class="basket" id="basket" aria-labelledby="basket-h" hidden>
+  <h2 id="basket-h">Your basket</h2>
+  <ul id="basket-list"></ul>
+  <p class="basket-total">Total <span id="basket-total">$0</span></p>
+  <button class="btn" type="button" data-checkout>Checkout (demo)</button>
+</aside>
+
+<main id="main">
+  <section class="plant" data-plant data-theme="cream" aria-label="Plant care guide">
+    <div class="wrap">
+      <div class="plant-hero">
+        <div>
+          <div class="plant-art" data-plant-art aria-hidden="true"></div>
+        </div>
+        <div>
+          <p class="eyebrow rv" data-plant-latin>Monstera deliciosa</p>
+          <h1 class="rv"><span data-plant-nick>Maya</span></h1>
+          <p class="plant-name rv" data-plant-name>The monstera</p>
+          <p class="blurb rv" data-plant-blurb>The one everyone photographs.</p>
+          <ul class="facts rv" data-plant-facts></ul>
+          <span class="price rv" data-plant-price>$38</span>
+          <div class="buy rv" data-stepper-wrap>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="One fewer">−</button>
+              <output data-step-out aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="One more">+</button>
+            </div>
+            <button class="btn clay" type="button" data-add="monstera">Add to basket</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panels">
+        <section class="panel rv" aria-labelledby="light-h">
+          <h2 id="light-h">Light meter</h2>
+          <p>Where does the plant sit right now? Pick a spot and the meter reads it against what this plant wants.</p>
+          <div class="seg" role="group" aria-label="Where does the plant sit now?">
+            <button type="button" data-light="0" aria-pressed="false">Dim corner</button>
+            <button type="button" data-light="1" aria-pressed="false">Bright, indirect</button>
+            <button type="button" data-light="2" aria-pressed="false">Direct sun</button>
+          </div>
+          <div class="meter" data-meter>
+            <div class="zones"><span></span><span></span><span></span></div>
+            <span class="dot" aria-hidden="true"></span>
+          </div>
+          <div class="meter-scale" aria-hidden="true"><span>Low</span><span>Medium</span><span>Bright</span></div>
+          <p id="light-msg" aria-live="polite"></p>
+        </section>
+
+        <section class="panel rv" data-d="150" aria-labelledby="water-h">
+          <h2 id="water-h">Watering calendar</h2>
+          <div class="water-top">
+            <div>
+              <p class="eyebrow">Next drink</p>
+              <p class="water-num" data-water-num aria-live="polite">Not logged</p>
+              <div class="bar" aria-hidden="true"><span data-bar></span></div>
+            </div>
+            <button class="btn ghost" type="button" data-water-now>Mark watered today</button>
+          </div>
+          <p>Tap any day to log a watering. Clay dots mark the days this plant is due.</p>
+          <div class="cal" data-cal></div>
+          <p class="hint">Sample history is pre-filled for a first look. Your entries stay in this browser only.</p>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <p><strong>Verdant</strong> · 14 Fernhill Lane, Ashby Vale · hello@verdant.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="quiz.html">Find your plant</a></li>
+        <li><a href="plant.html">Plant care</a></li>
+        <li><a href="index.html#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <p class="fine">Verdant is a fictional concept created as a design demo. No plants are sold and no orders are placed.</p>
+  </div>
+</footer>
+<script src="../shared.js"></script>
+<script src="verdant.js"></script>
+</body>
+</html>

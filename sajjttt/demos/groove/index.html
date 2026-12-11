@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Lab | Vinyl record store (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="groove.css">
+</head>
+<body data-page="home">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional record store</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Groove Lab home"><span class="mini" aria-hidden="true"></span>Groove Lab</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="crate.html">The crate</a>
+      <a href="record.html">Record of the week</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+    <div class="head-right">
+      <button class="bag-btn" type="button" aria-expanded="false" aria-controls="bag-pop">Bag <span class="bag-count">0</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+  <div class="bag-pop" id="bag-pop" hidden>
+    <p class="bag-title">Your bag</p>
+    <ul class="bag-list" id="bag-list"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <a class="btn primary" href="visit.html">Pick up in store</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" data-theme="cream" aria-labelledby="hero-t">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Used and new vinyl · 418 Alder Street</p>
+        <h1 id="hero-t">Groove<br>Lab</h1>
+        <p class="lede">Four thousand sleeves, sorted by the people who actually play them. Every used record is graded, cleaned on our Monday machine and spun for thirty seconds before it reaches the crate.</p>
+        <div class="cta">
+          <a class="btn primary" href="crate.html">Dig the crate</a>
+          <a class="btn ghost" href="visit.html">Plan a visit</a>
+        </div>
+        <dl class="stats">
+          <div><dt>Sleeves in stock</dt><dd><span data-count="4200" data-suffix="+">4200+</span></dd></div>
+          <div><dt>Years on Alder St.</dt><dd><span data-count="32">32</span></dd></div>
+          <div><dt>Seconds on the bar</dt><dd><span data-count="30">30</span> s</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun-bg"></span>
+        <span class="halftone-bg"></span>
+        <div class="disc spin"><span class="label" data-cover="hot-tar-sunset"></span></div>
+        <span class="sticker s-hero">New this week<b>14</b>sleeves</span>
+        <span class="sticker teal s-hero-2">Thursday<br>drop<br>11 am</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" data-theme="brown" aria-label="Current specials">
+    <p class="sr">Specials: Friday late dig from 6 to 9 pm. Two for one on the 7-inch wall. Monday cleaning machine. Thursday drop at 11 am.</p>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group"><span>Friday late dig 6 to 9 pm</span><i class="dot"></i><span>Two for one on the 7-inch wall</span><i class="dot"></i><span>Monday cleaning machine</span><i class="dot"></i><span>Thursday drop at 11 am</span><i class="dot"></i></div>
+        <div class="marquee-group"><span>Friday late dig 6 to 9 pm</span><i class="dot"></i><span>Two for one on the 7-inch wall</span><i class="dot"></i><span>Monday cleaning machine</span><i class="dot"></i><span>Thursday drop at 11 am</span><i class="dot"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" data-theme="cream" aria-labelledby="picks-t">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">Staff picks · re-picked every Monday</p>
+          <h2 id="picks-t">Pulled this week</h2>
+        </div>
+        <a class="btn" href="crate.html">Open the crate</a>
+      </div>
+      <div class="picks">
+        <a class="pick rv" href="record.html?r=hot-tar-sunset">
+          <span class="jacket-mini" data-cover="hot-tar-sunset"></span>
+          <span class="sticker orange">Staff<br>pick</span>
+          <span class="pick-body">
+            <span class="eyebrow">Funk · 1974</span>
+            <h3 class="pick-t">Hot Tar Sunset</h3>
+            <span class="pick-a">The Lantern Brothers</span>
+            <span class="price">$24 · VG+ / VG+</span>
+          </span>
+        </a>
+        <a class="pick rv" data-d="120" href="record.html?r=midnight-vinyl-mass">
+          <span class="jacket-mini" data-cover="midnight-vinyl-mass"></span>
+          <span class="pick-body">
+            <span class="eyebrow">Soul · 1973</span>
+            <h3 class="pick-t">Midnight Vinyl Mass</h3>
+            <span class="pick-a">Oona Brisk</span>
+            <span class="price">$34 · Best sleeve in the crate</span>
+          </span>
+        </a>
+        <a class="pick rv" data-d="240" href="record.html?r=neon-gardenia">
+          <span class="jacket-mini" data-cover="neon-gardenia"></span>
+          <span class="pick-body">
+            <span class="eyebrow">Disco · 1979</span>
+            <h3 class="pick-t">Neon Gardenia</h3>
+            <span class="pick-a">Solar Tide</span>
+            <span class="price">$22 · Die-cut window sleeve</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" data-theme="teal" aria-labelledby="how-t">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">How the crate works</p>
+          <h2 id="how-t">Dig, listen, take home</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step rv"><b>01</b><h3>Filter by genre or decade</h3><p>Funk, soul, disco, jazz and rock from the 1960s, 70s and 80s. The crate is re-sorted every Monday after the cleaning machine has run.</p></li>
+        <li class="step rv" data-d="120"><b>02</b><h3>Spin it before you pay</h3><p>The listening bar has two belt-drive decks and four pairs of headphones. One record is thirty minutes; the limit drops to twenty when the bar is full.</p></li>
+        <li class="step rv" data-d="240"><b>03</b><h3>Leave with a paper sleeve</h3><p>Every sale includes a new inner sleeve, a grading card and a Groove Lab sticker. Returns are accepted within seven days if a side skips.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" data-theme="mustard" aria-labelledby="price-t">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">Prices in US dollars</p>
+          <h2 id="price-t">What it costs</h2>
+        </div>
+      </div>
+      <ul class="prices">
+        <li class="rv"><span>Used 7-inch single</span><span class="amt">$4 to $8</span></li>
+        <li class="rv"><span>Used LP, graded VG+ or better</span><span class="amt">$12 to $38</span></li>
+        <li class="rv"><span>New pressing, shrink-wrapped</span><span class="amt">$24 to $32</span></li>
+        <li class="rv"><span>Listening bar, thirty minutes</span><span class="amt">Free with a purchase</span></li>
+      </ul>
+      <p class="rv small">Take ten percent off when you buy three or more LPs in one visit. Half-price on Sunday afternoons for anything in the 7-inch wall.</p>
+    </div>
+  </section>
+
+  <section class="band" data-theme="orange" aria-labelledby="drop-t">
+    <div class="wrap">
+      <p class="eyebrow rv">Thursday, 11 am</p>
+      <h2 id="drop-t" class="rv">The Thursday drop</h2>
+      <p class="lede rv" data-d="120">Every Thursday at 11 am we email the ten sleeves that came in that week, with a photo of each and the one line we wrote about it.</p>
+      <form class="drop-form rv" data-demo data-sent="Demo only. Nothing was sent.">
+        <label class="sr" for="drop-email">Email address</label>
+        <input id="drop-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+        <button class="btn primary" type="submit">Send me Thursdays</button>
+      </form>
+      <p class="small rv">One email a week. Unsubscribe in one click.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo logo-lg">Groove Lab</p>
+      <p>418 Alder Street, Pelham Row<br>hello@groovelab.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crate.html">The crate</a></li>
+        <li><a href="record.html">Record of the week</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p>Tue to Fri 11 am to 8 pm<br>Sat 10 am to 9 pm · Sun 12 to 6 pm<br>Closed Mondays for cleaning</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="fine">Groove Lab is a fictional concept created as a design demo. No real store, records, artists or people are represented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="groove.js"></script>
+</body>
+</html>

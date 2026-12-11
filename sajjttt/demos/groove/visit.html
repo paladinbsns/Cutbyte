@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Lab | Visit the shop (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="groove.css">
+<style>
+.faq .acc-btn{font-size:1.4rem;line-height:1.2;font-family:var(--body);font-weight:600}
+.faq .acc-btn::after{font-family:var(--display)}
+</style>
+</head>
+<body data-page="visit">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional record store</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Groove Lab home"><span class="mini" aria-hidden="true"></span>Groove Lab</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="crate.html">The crate</a>
+      <a href="record.html">Record of the week</a>
+      <a href="visit.html" aria-current="page">Visit</a>
+    </nav>
+    <div class="head-right">
+      <button class="bag-btn" type="button" aria-expanded="false" aria-controls="bag-pop">Bag <span class="bag-count">0</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+  <div class="bag-pop" id="bag-pop" hidden>
+    <p class="bag-title">Your bag</p>
+    <ul class="bag-list" id="bag-list"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <a class="btn primary" href="visit.html">Pick up in store</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" data-theme="teal" aria-labelledby="visit-t">
+    <div class="wrap">
+      <p class="eyebrow">Right now: <span id="open-status">checking</span></p>
+      <h1 id="visit-t">Come in out of the weather.</h1>
+      <p class="lede">418 Alder Street, Pelham Row. Ring the bell beside the green door, take the stairs down, and the listening bar is the room with the lamps.</p>
+      <span class="sticker mustard spin" aria-hidden="true" style="background:var(--mustard)">Six days<br>a week<b>6</b></span>
+    </div>
+  </section>
+
+  <section class="band" data-theme="cream" aria-labelledby="hours-t">
+    <div class="wrap two-col">
+      <div class="rv">
+        <p class="eyebrow">Hours</p>
+        <h2 id="hours-t">When the door is open</h2>
+        <p class="openline"><span class="dot-st" id="open-dot" aria-hidden="true"></span><span id="open-line">Checking the time.</span></p>
+        <table class="hours">
+          <caption class="sr">Opening hours by day</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Monday</th><td>Closed for cleaning</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>11 am to 8 pm</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>11 am to 8 pm</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>11 am to 8 pm, drop at 11</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>11 am to 8 pm, late dig 6 to 9</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>10 am to 9 pm</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>12 to 6 pm</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rv" data-d="150">
+        <p class="eyebrow">Find the door</p>
+        <h2>Alder Street</h2>
+        <div class="map" role="group" aria-label="Sketch map of the block">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#fbeedb"/>
+            <path d="M0 260 Q100 236 200 270 T400 250" stroke="#1f7a72" stroke-width="16" fill="none" opacity=".55"/>
+            <rect x="222" y="150" width="130" height="92" rx="10" fill="#f2b134" stroke="#3b1f10" stroke-width="4"/>
+            <circle cx="70" cy="200" r="36" fill="#f26b21" opacity=".5"/>
+            <path d="M0 120 H400" stroke="#3b1f10" stroke-width="24"/>
+            <path d="M0 120 H400" stroke="#f2b134" stroke-width="12" stroke-dasharray="18 12"/>
+            <path d="M170 0 V300" stroke="#3b1f10" stroke-width="18"/>
+            <path d="M170 0 V300" stroke="#fbeedb" stroke-width="6" stroke-dasharray="12 10"/>
+          </svg>
+          <button class="pin" type="button" style="left:42.5%;top:40%" aria-label="Pin 1: green door" aria-pressed="true" data-info="Green door, 418 Alder Street. Ring the bell, then take the stairs down.">1</button>
+          <button class="pin" type="button" style="left:72%;top:66%" aria-label="Pin 2: listening bar" aria-pressed="false" data-info="Listening bar, downstairs. Two decks, four pairs of headphones, thirty minutes a session.">2</button>
+          <button class="pin" type="button" style="left:18%;top:82%" aria-label="Pin 3: Alder lot" aria-pressed="false" data-info="Alder lot, behind the shop. Two hours free with any purchase over $20.">3</button>
+        </div>
+        <p class="map-info" id="map-info" aria-live="polite">Green door, 418 Alder Street. Ring the bell, then take the stairs down.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" data-theme="mustard" aria-labelledby="book-t">
+    <div class="wrap two-col">
+      <div class="rv">
+        <p class="eyebrow">Listening sessions</p>
+        <h2 id="book-t">Book the bar</h2>
+        <p class="lede">Thirty minutes with two decks, four pairs of headphones and up to three records from the crate. Bookings are held for ten minutes after the start time.</p>
+        <p class="small">Walk-ins are welcome when the bar is quiet. A booking guarantees your slot.</p>
+      </div>
+      <form class="rv" data-d="120" data-demo data-sent="Demo only. Nothing was sent.">
+        <div class="field">
+          <label for="b-name">Name</label>
+          <input id="b-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="b-email">Email</label>
+          <input id="b-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="b-day">Day</label>
+          <select id="b-day" name="day">
+            <option>Friday 13 November</option>
+            <option>Saturday 14 November</option>
+            <option>Sunday 15 November</option>
+            <option>Tuesday 17 November</option>
+          </select>
+        </div>
+        <div class="field">
+          <span class="lab" id="slot-l">Start time</span>
+          <div class="slots" role="group" aria-labelledby="slot-l">
+            <button class="slot" type="button" aria-pressed="false">11 am</button>
+            <button class="slot" type="button" aria-pressed="true">1 pm</button>
+            <button class="slot" type="button" aria-pressed="false">3 pm</button>
+            <button class="slot" type="button" aria-pressed="false">5 pm</button>
+            <button class="slot" type="button" aria-pressed="false">7 pm</button>
+          </div>
+          <input type="hidden" id="time-input" name="time" value="1 pm">
+        </div>
+        <div class="field">
+          <label for="b-size">People</label>
+          <select id="b-size" name="people">
+            <option>1 person</option>
+            <option>2 people</option>
+            <option>3 or 4 people</option>
+          </select>
+        </div>
+        <button class="btn primary" type="submit">Hold my slot</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="band" data-theme="orange" aria-labelledby="faq-t">
+    <div class="wrap">
+      <p class="eyebrow rv">Questions</p>
+      <h2 id="faq-t" class="rv">Before you come in</h2>
+      <div class="faq" style="margin-top:32px;max-width:860px">
+        <div class="faq-item rv">
+          <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-1">Can I sell you my records?</button></h3>
+          <div class="acc-body" id="faq-1" hidden><p>Yes. We buy collections on Tuesdays and Wednesdays from 11 am. Bring them in a sturdy box, sorted by genre if you can. Most LPs pay 40 percent of resale value, in cash or store credit.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-2">How do you grade the records?</button></h3>
+          <div class="acc-body" id="faq-2" hidden><p>Every used record gets a sleeve grade and a vinyl grade on a card inside the sleeve. The scale runs from Mint to Poor, and we do not sell anything below VG.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-3">Can I bring my own turntable?</button></h3>
+          <div class="acc-body" id="faq-3" hidden><p>Not into the listening bar, but you are welcome to bring headphones. Our decks are belt-drive, and we clean every stylus on Monday.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-4">Is the shop step-free?</button></h3>
+          <div class="acc-body" id="faq-4" hidden><p>The shop is at street level. The listening bar is down fourteen stairs, so email us and we will bring your pick up to the door.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo logo-lg">Groove Lab</p>
+      <p>418 Alder Street, Pelham Row<br>hello@groovelab.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crate.html">The crate</a></li>
+        <li><a href="record.html">Record of the week</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p>Tue to Fri 11 am to 8 pm<br>Sat 10 am to 9 pm · Sun 12 to 6 pm<br>Closed Mondays for cleaning</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="fine">Groove Lab is a fictional concept created as a design demo. No real store, records, artists or people are represented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="groove.js"></script>
+</body>
+</html>

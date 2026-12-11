@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Spa | Book a treatment (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Book a Saffron Spa treatment in four steps: ritual, therapist, time and details. Concept website.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="saffron.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-theme="cream">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional wellness spa</span> ← Portfolio</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 29V13"/><path d="M16 14c-1-5-6-8-10-9 1 5 4 9 10 9z"/><path d="M16 14c1-5 6-8 10-9-1 5-4 9-10 9z"/><path d="M16 18c-2-3-6-4-8-3 2 3 4 4 8 3z"/><path d="M16 18c2-3 6-4 8-3-2 3-4 4-8 3z"/></g></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <a class="brand" href="index.html" aria-label="Saffron Spa, home"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="treatments.html">Treatments</a>
+    <a href="ritual.html">Ritual</a>
+    <a href="book.html" aria-current="page">Book</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-label="Mobile menu">
+  <a href="index.html">Home</a>
+  <a href="treatments.html">Treatments</a>
+  <a href="ritual.html">Ritual</a>
+  <a href="book.html" aria-current="page">Book</a>
+  <p class="small">Harrowmere · hello@saffron.example</p>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="ph" data-theme="cream" aria-labelledby="book-title">
+    <div class="ph-orb" aria-hidden="true"></div>
+    <span class="eyebrow rv">Reservations · four steps · about two minutes</span>
+    <h1 id="book-title" class="rv" data-d="150">Reserve your <em>hour</em>.</h1>
+    <p class="lede rv" data-d="300">Choose a ritual, a therapist and a free time. Your slot is held for fifteen minutes while you finish. Nothing is charged until you arrive.</p>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" data-theme="sand" aria-labelledby="stepper-title">
+    <div class="wrap book-grid">
+      <div>
+        <h2 id="stepper-title" class="visually-hidden">Booking steps</h2>
+        <div class="confirmed-wrap">
+          <div class="steps-wrap">
+            <ol class="steps-ind" aria-label="Progress">
+              <li class="step-ind" aria-current="step">1 Ritual</li>
+              <li class="step-ind">2 Therapist</li>
+              <li class="step-ind">3 Time</li>
+              <li class="step-ind">4 Details</li>
+            </ol>
+            <div class="bar" aria-hidden="true"><i></i></div>
+
+            <form class="stepper" data-stepper data-demo data-sent="Demo only. Nothing was sent." novalidate>
+              <!-- STEP 1: ritual and length -->
+              <fieldset class="panel" data-panel>
+                <legend class="visually-hidden">Ritual and length</legend>
+                <h2 tabindex="-1">Which ritual are we <em>booking</em>?</h2>
+                <div class="choices" role="radiogroup" aria-label="Treatment">
+                  <label class="choice" data-treat data-prices='{"60":190,"90":260}'><input type="radio" name="treatment" value="gold-facial"><b>Saffron Gold Facial</b><span>Face · botanical</span></label>
+                  <label class="choice" data-treat data-prices='{"60":160,"90":230}'><input type="radio" name="treatment" value="sandalwood"><b>Sandalwood Deep Tissue</b><span>Body · deep tissue</span></label>
+                  <label class="choice" data-treat data-prices='{"60":150,"90":210}'><input type="radio" name="treatment" value="hot-stone"><b>Terracotta Hot Stone</b><span>Body · warm stone</span></label>
+                  <label class="choice" data-treat data-prices='{"45":95,"60":120}'><input type="radio" name="treatment" value="scalp-ritual"><b>Saffron Scalp Ritual</b><span>Scalp · saffron oil</span></label>
+                  <label class="choice" data-treat data-prices='{"60":140}'><input type="radio" name="treatment" value="breath-hour"><b>The Breath Hour</b><span>Breath · ritual</span></label>
+                  <label class="choice" data-treat data-prices='{"120":340}'><input type="radio" name="treatment" value="saffron-day"><b>The Saffron Day</b><span>Full day · all rituals</span></label>
+                </div>
+                <fieldset class="fieldset-reset">
+                  <legend class="eyebrow">Length</legend>
+                  <div class="opts mins" data-mins-box>
+                    <label class="choice" data-mins><input type="radio" name="mins" value="45"><b>45 min</b><span class="price"></span></label>
+                    <label class="choice" data-mins><input type="radio" name="mins" value="60"><b>60 min</b><span class="price"></span></label>
+                    <label class="choice" data-mins><input type="radio" name="mins" value="90"><b>90 min</b><span class="price"></span></label>
+                    <label class="choice" data-mins><input type="radio" name="mins" value="120"><b>120 min</b><span class="price"></span></label>
+                  </div>
+                </fieldset>
+              </fieldset>
+
+              <!-- STEP 2: therapist -->
+              <fieldset class="panel" data-panel hidden>
+                <legend class="visually-hidden">Therapist</legend>
+                <h2 tabindex="-1">Who would you like <em>to see</em>?</h2>
+                <div class="choices" role="radiogroup" aria-label="Therapist">
+                  <label class="choice"><input type="radio" name="therapist" value="ines"><b>Ines Calloway</b><span>Botanical facials</span></label>
+                  <label class="choice"><input type="radio" name="therapist" value="marek"><b>Marek Doyle</b><span>Deep tissue and stone</span></label>
+                  <label class="choice"><input type="radio" name="therapist" value="ada"><b>Ada Mori</b><span>Breathwork and ritual</span></label>
+                </div>
+                <p class="small">Free times are worked out for the therapist you choose. Ada Mori keeps her 10:00 slot for Breath Hour guests.</p>
+              </fieldset>
+
+              <!-- STEP 3: day and time -->
+              <fieldset class="panel" data-panel hidden>
+                <legend class="visually-hidden">Day and time</legend>
+                <h2 tabindex="-1">Pick a <em>day</em> and an hour</h2>
+                <fieldset class="fieldset-reset">
+                  <legend class="eyebrow">Day</legend>
+                  <div class="dates" data-dates></div>
+                </fieldset>
+                <fieldset class="fieldset-reset">
+                  <legend class="eyebrow">Free times</legend>
+                  <div class="times" data-times></div>
+                </fieldset>
+              </fieldset>
+
+              <!-- STEP 4: details -->
+              <fieldset class="panel" data-panel hidden>
+                <legend class="visually-hidden">Your details</legend>
+                <h2 tabindex="-1">Almost <em>yours</em></h2>
+                <div class="field">
+                  <label for="g-name">Full name</label>
+                  <input id="g-name" name="name" type="text" autocomplete="name" required placeholder="Ruth Adeyemi">
+                </div>
+                <div class="field">
+                  <label for="g-mail">Email</label>
+                  <input id="g-mail" name="email" type="email" autocomplete="email" required placeholder="name@brand.example">
+                </div>
+                <div class="field">
+                  <label for="g-note">Anything we should know (optional)</label>
+                  <textarea id="g-note" name="note" placeholder="Pressure preference, allergies, a sore shoulder"></textarea>
+                </div>
+              </fieldset>
+
+              <p class="err" data-err aria-live="polite"></p>
+              <div class="btn-row">
+                <button class="btn" type="button" data-back disabled>Back</button>
+                <button class="btn btn-solid" type="button" data-next>Continue</button>
+                <button class="btn btn-solid" type="submit" data-submit hidden>Confirm booking</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="confirmed" data-confirmed tabindex="-1" hidden>
+            <span class="eyebrow">Held for you</span>
+            <h2>See you <em>soon</em>.</h2>
+            <span class="ticket">Reference <span data-ref>SAF-0000</span></span>
+            <p class="lede" data-confirm-text style="margin:24px auto 0"></p>
+            <div class="b-actions">
+              <button class="btn" type="button" data-again-book>Book another</button>
+              <a class="btn btn-solid" href="treatments.html">Back to treatments</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="summary" data-summary-card aria-label="Your booking so far">
+        <div class="arch-top" aria-hidden="true"><div class="sky"></div><div class="sun"></div><div class="hill"></div></div>
+        <dl>
+          <div><dt>Ritual</dt><dd data-s="treat">Not chosen</dd></div>
+          <div><dt>Length</dt><dd data-s="mins">Not chosen</dd></div>
+          <div><dt>Therapist</dt><dd data-s="ther">Not chosen</dd></div>
+          <div><dt>Day</dt><dd data-s="when">Not chosen</dd></div>
+          <div><dt>Time</dt><dd data-s="time">Not chosen</dd></div>
+        </dl>
+        <p class="total" aria-live="polite"><span class="visually-hidden">Total: </span><span data-s="total">—</span></p>
+        <p class="small" style="margin-top:12px">Taxes included. Free cancellation up to 24 hours before.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="section tight" data-theme="brown" aria-labelledby="notes-title">
+    <div class="wrap treat-note">
+      <div>
+        <span class="eyebrow rv">Before you come</span>
+        <h2 id="notes-title" class="rv" data-d="100">Arrive <em>ten minutes</em> early</h2>
+        <p class="rv" data-d="180">The garden gate opens at 08:30 and the green door on Quill Lane is answered by a bell. Please remove rings and watches; a locker and a cup of tea are waiting.</p>
+      </div>
+      <dl class="facts rv" data-d="240">
+        <div><dt>Late arrival</dt><dd>Treatment ends on time, not later</dd></div>
+        <div><dt>Gift cards</dt><dd>Email hello@saffron.example</dd></div>
+        <div><dt>Accessibility</dt><dd>Step-free entry and a ground-floor room</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a><p class="small" style="margin-top:14px;max-width:24em">A wellness house for slow hours in Harrowmere.</p></div>
+    <nav aria-label="Footer, site"><h4>Explore</h4><ul><li><a href="treatments.html">Treatments</a></li><li><a href="ritual.html">The breath guide</a></li><li><a href="book.html">Book</a></li></ul></nav>
+    <div><h4>Contact</h4><ul><li><a href="mailto:hello@saffron.example">hello@saffron.example</a></li><li>14 Quill Lane</li></ul></div>
+    <div><h4>Follow</h4><ul><li><a href="#top">Back to top</a></li><li>Gift cards by email</li></ul></div>
+  </div>
+  <p class="fine">Saffron Spa is a fictional concept created as a design demo. No real business, person or address is represented.</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="saffron.js"></script>
+</body>
+</html>

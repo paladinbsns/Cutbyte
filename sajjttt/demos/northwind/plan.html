@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind | Trip planner (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="northwind.css">
+</head>
+<body data-theme="dusk">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional travel booking</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Northwind home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#ffb48a" stroke-width="2"/><path d="M16 4 L19.5 16 L16 28 L12.5 16Z" fill="#f27d72"/><path d="M4 16 L16 12.5 L28 16 L16 19.5Z" fill="#fff3e6" opacity=".9"/></svg>
+      Northwind
+    </a>
+    <nav class="nav" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="trip.html">Sample trip</a>
+      <a href="plan.html" aria-current="page">Planner</a>
+      <a class="cta" href="plan.html#planner">Price a trip</a>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero plan-hero" aria-labelledby="plan-title" data-theme="dusk">
+    <div class="hero-sky" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow rv">Live price calculator</p>
+      <h1 id="plan-title" class="rv" style="margin-top:var(--s3)">Price it before <em>you pack.</em></h1>
+      <p class="lede rv" style="margin-top:var(--s4)">Change any setting and the total moves with it. The sun tracks your trip length across the sky: it sets at the end of the stay.</p>
+      <div class="sky-track rv" id="sky-track" aria-hidden="true">
+        <div class="sun2" id="sun2"></div>
+        <span class="sky-label" id="sky-label">6 nights</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="planner" aria-labelledby="planner-title" data-theme="sand" style="padding-top:var(--s6)">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s6)">
+        <p class="eyebrow rv">Build your quote</p>
+        <h2 class="lg rv" id="planner-title">Four choices. <em>One honest total.</em></h2>
+      </div>
+
+      <div class="planner">
+        <form class="controls rv" id="controls" data-nosubmit aria-label="Trip settings">
+          <fieldset>
+            <legend>Travellers</legend>
+            <div class="row-inline">
+              <p class="lede" style="font-size:1rem;max-width:30ch">Flights and transfers are priced per person. Max six in one party.</p>
+              <div class="stepper" role="group" aria-label="Number of travellers">
+                <button type="button" data-step="-1" aria-label="Remove a traveller">−</button>
+                <output id="trav" aria-live="polite">2</output>
+                <button type="button" data-step="1" aria-label="Add a traveller">+</button>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="range">
+            <legend><label for="nights" style="font-weight:600">Nights</label></legend>
+            <div class="row-inline">
+              <span class="lede" style="font-size:1rem">From 2 to 21 nights</span>
+              <output id="nights-out" for="nights">6 nights</output>
+            </div>
+            <input id="nights" type="range" min="2" max="21" step="1" value="6" aria-describedby="nights-out">
+          </fieldset>
+
+          <fieldset>
+            <legend>Hotel tier</legend>
+            <div class="tiers">
+              <label class="tier"><input type="radio" name="tier" value="140"><span class="tier-body"><b>Harbour</b><small>Sea-view rooms, breakfast</small><em>$140 pp / night</em></span></label>
+              <label class="tier"><input type="radio" name="tier" value="250" checked><span class="tier-body"><b>Atelier</b><small>Converted kilns, late checkout</small><em>$250 pp / night</em></span></label>
+              <label class="tier"><input type="radio" name="tier" value="420"><span class="tier-body"><b>Summit</b><small>Private terraces, guide dinners</small><em>$420 pp / night</em></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="addons">
+            <legend>Add-ons</legend>
+            <label class="addon"><input type="checkbox" data-add="ridge"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><span>Guided ridge walk</span><em>$140 per person</em></label>
+            <label class="addon"><input type="checkbox" data-add="transfer"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><span>Private transfers</span><em>$90 flat</em></label>
+            <label class="addon"><input type="checkbox" data-add="sunrise"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><span>Sunrise photo session</span><em>$220 flat</em></label>
+            <label class="addon"><input type="checkbox" data-add="offset"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><span>Carbon offset</span><em>$18 per person</em></label>
+            <label class="addon"><input type="checkbox" data-add="insure"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><span>Trip insurance</span><em>6% of subtotal</em></label>
+          </fieldset>
+        </form>
+
+        <aside class="summary rv" data-d="150" aria-labelledby="sum-title">
+          <p class="eyebrow" id="sum-title">Your total · USD</p>
+          <p class="total" id="total" aria-live="polite">$4,211</p>
+          <p class="total-note" id="note">2 travellers · 6 nights · Atelier · 0 add-ons</p>
+
+          <div class="bar-stack" role="img" aria-label="Cost breakdown by category">
+            <i class="s-flight" style="width:20.1%"></i><i class="s-stay" style="width:71.2%"></i><i class="s-add" style="width:0%"></i><i class="s-fee" style="width:10.7%"></i>
+          </div>
+          <ul class="legend">
+            <li><span class="sw s-flight"></span><span>Flights and transfers</span><output id="v-flight">$760</output></li>
+            <li><span class="sw s-stay"></span><span>Stays</span><output id="v-stay">$3,000</output></li>
+            <li><span class="sw s-add"></span><span>Experiences</span><output id="v-add">$0</output></li>
+            <li><span class="sw s-fee"></span><span>Taxes, fees and insurance</span><output id="v-fee">$451</output></li>
+          </ul>
+
+          <button class="btn" type="button" id="reset-quote" style="justify-content:center;width:100%;background:transparent;color:var(--sand);box-shadow:inset 0 0 0 1.5px var(--sand)">Reset to the example quote</button>
+
+          <form class="quote-form" data-demo data-sent="Demo only. Nothing was sent." aria-label="Save this quote">
+            <label for="q-email">Email me this quote</label>
+            <input class="input" id="q-email" type="email" name="email" placeholder="you@brand.example" autocomplete="email" required>
+            <button class="btn" type="submit" data-label="Email my quote">Email my quote</button>
+          </form>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section data-theme="coral" aria-labelledby="rules-title" style="padding-block:var(--s7)">
+    <div class="wrap grid" style="grid-template-columns:1fr;gap:var(--s5)">
+      <h2 class="lg rv" id="rules-title">What the total <em>includes.</em></h2>
+      <ul class="grid rv" style="list-style:none;padding:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">Taxes at 12%.</strong><p style="margin-top:6px">Applied to the subtotal of flights, stays and add-ons.</p></li>
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">Insurance is optional.</strong><p style="margin-top:6px">Six percent of the subtotal, cancellation cover included.</p></li>
+        <li style="padding:var(--s4) 0;border-top:2px solid var(--navy)"><strong style="font-family:var(--display);font-size:1.5rem">No deposit yet.</strong><p style="margin-top:6px">A quote is held for 72 hours. You pay the deposit when you confirm.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--sand)">Northwind</a>
+        <p style="margin-top:12px;color:#d4c9e6;max-width:34ch">Travel planned like a letter from a local. Nine regions, 46 guides, one clear price.</p>
+      </div>
+      <nav aria-label="Footer, travel"><h3>Travel</h3><ul><li><a href="destinations.html">Destinations</a></li><li><a href="trip.html">Sample trip</a></li><li><a href="plan.html">Planner</a></li></ul></nav>
+      <nav aria-label="Footer, company"><h3>Company</h3><ul><li><a href="index.html#how-title">How it works</a></li><li><a href="index.html#quotes-title">Stories</a></li><li><a href="index.html#news-title">Newsletter</a></li></ul></nav>
+      <nav aria-label="Footer, help"><h3>Help</h3><ul><li><a href="mailto:hello@northwind.example">hello@northwind.example</a></li><li><a href="plan.html#planner">Price a trip</a></li></ul></nav>
+    </div>
+    <p class="fine"><span>Northwind is a fictional concept created as a design demo. No real bookings, companies or trademarks are involved.</span><span>© Northwind Travel (concept)</span></p>
+  </div>
+</footer>
+<div class="horizon" aria-hidden="true"></div>
+<script src="../shared.js"></script>
+<script src="northwind.js"></script>
+</body>
+</html>

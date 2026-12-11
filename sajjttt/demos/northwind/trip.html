@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind | Sample trip (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="northwind.css">
+</head>
+<body data-theme="dusk">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional travel booking</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Northwind home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#ffb48a" stroke-width="2"/><path d="M16 4 L19.5 16 L16 28 L12.5 16Z" fill="#f27d72"/><path d="M4 16 L16 12.5 L28 16 L16 19.5Z" fill="#fff3e6" opacity=".9"/></svg>
+      Northwind
+    </a>
+    <nav class="nav" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="trip.html" aria-current="page">Sample trip</a>
+      <a href="plan.html">Planner</a>
+      <a class="cta" href="plan.html">Price a trip</a>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="trip-title" data-theme="dusk">
+    <div class="hero-sky" aria-hidden="true"></div>
+    <div class="hero-art" aria-hidden="true" data-speed=".12">
+      <svg viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#4d3a72" opacity=".7" d="M0 190 L120 120 L230 176 L360 90 L480 170 L600 110 L740 190 L860 96 L990 168 L1120 102 L1240 180 L1340 130 L1440 170 L1440 300 L0 300Z"/><path fill="#1c1633" d="M0 250 L140 200 L280 240 L430 186 L580 236 L720 194 L870 244 L1010 190 L1160 238 L1300 206 L1440 230 L1440 300 L0 300Z"/></svg>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow rv">Sample itinerary · 9 days · 5 stops</p>
+      <h1 id="trip-title" class="rv" style="margin-top:var(--s3)">Nine days, five stops, <em>one long line.</em></h1>
+      <p class="lede rv" style="margin-top:var(--s4)">The Kiln Coast Loop is our most-booked route. Scroll to draw it across the map. Each stop appears when you reach it, with the days it covers.</p>
+    </div>
+  </section>
+
+  <section class="route-zone" id="route" aria-labelledby="route-title" data-theme="dusk">
+    <div class="route-stage">
+      <div class="wrap">
+        <div class="route-head">
+          <h2 id="route-title">The Kiln Coast Loop</h2>
+          <p style="color:#d4c9e6;max-width:36ch">Scroll to follow the route. Stops pop in as the line reaches them.</p>
+        </div>
+        <div class="map">
+          <svg viewBox="0 0 960 620" role="img" aria-labelledby="map-title map-desc" preserveAspectRatio="xMidYMid meet">
+            <title id="map-title">Kiln Coast Loop route map</title>
+            <desc id="map-desc">Five stops joined by a coral route: Lanterna Bay, Kiln Coast, Ember Steppe, Tamsin Dunes and Mistral Quays.</desc>
+            <defs>
+              <radialGradient id="sea" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2a2148"/><stop offset="1" stop-color="#120e25"/></radialGradient>
+            </defs>
+            <rect width="960" height="620" rx="28" fill="url(#sea)"/>
+            <g class="grid-lines">
+              <line x1="0" y1="150" x2="960" y2="150"/><line x1="0" y1="310" x2="960" y2="310"/><line x1="0" y1="470" x2="960" y2="470"/>
+              <line x1="240" y1="0" x2="240" y2="620"/><line x1="480" y1="0" x2="480" y2="620"/><line x1="720" y1="0" x2="720" y2="620"/>
+            </g>
+            <path class="land" d="M60 90 C180 40 320 110 300 200 C280 290 160 300 110 240 C70 190 20 150 60 90Z"/>
+            <path class="land" d="M430 60 C560 20 690 70 680 150 C670 220 560 210 500 190 C440 170 360 110 430 60Z"/>
+            <path class="land" d="M600 380 C700 340 820 380 830 470 C840 560 720 580 650 540 C580 500 530 420 600 380Z"/>
+            <path class="land" d="M780 90 C860 60 930 110 920 190 C910 270 830 250 790 210 C750 170 720 110 780 90Z"/>
+            <path class="land" d="M120 500 C200 480 260 520 240 580 C220 620 120 610 110 570 C100 530 90 510 120 500Z"/>
+            <path id="route-ghost" d="M110 470 C210 380 250 300 330 300 S 420 420 520 380 S 600 230 700 250 S 820 420 870 330"/>
+            <path id="route-path" d="M110 470 C210 380 250 300 330 300 S 420 420 520 380 S 600 230 700 250 S 820 420 870 330"/>
+            <g id="traveller" aria-hidden="true"><circle r="9"/></g>
+
+            <g transform="translate(110 470)">
+              <g class="pin" data-name="Lanterna Bay" data-days="Days 1 and 2" data-xy="110,470"><circle class="ring" r="30"/><circle r="14"/><text class="n" x="0" y="6" text-anchor="middle">1</text></g>
+              <text class="lab" x="30" y="6">Lanterna Bay</text>
+            </g>
+            <g transform="translate(330 300)">
+              <g class="pin" data-name="Kiln Coast" data-days="Days 3 and 4" data-xy="330,300"><circle class="ring" r="30"/><circle r="14"/><text class="n" x="0" y="6" text-anchor="middle">2</text></g>
+              <text class="lab" x="30" y="6">Kiln Coast</text>
+            </g>
+            <g transform="translate(520 380)">
+              <g class="pin" data-name="Ember Steppe" data-days="Days 5 and 6" data-xy="520,380"><circle class="ring" r="30"/><circle r="14"/><text class="n" x="0" y="6" text-anchor="middle">3</text></g>
+              <text class="lab" x="30" y="6">Ember Steppe</text>
+            </g>
+            <g transform="translate(700 250)">
+              <g class="pin" data-name="Tamsin Dunes" data-days="Days 7 and 8" data-xy="700,250"><circle class="ring" r="30"/><circle r="14"/><text class="n" x="0" y="6" text-anchor="middle">4</text></g>
+              <text class="lab" x="30" y="6">Tamsin Dunes</text>
+            </g>
+            <g transform="translate(870 330)">
+              <g class="pin" data-name="Mistral Quays" data-days="Day 9" data-xy="870,330"><circle class="ring" r="30"/><circle r="14"/><text class="n" x="0" y="6" text-anchor="middle">5</text></g>
+              <text class="lab" x="-30" y="6" text-anchor="end">Mistral Quays</text>
+            </g>
+          </svg>
+        </div>
+        <div class="caption" aria-live="polite">
+          <div><span id="route-days">Days 1 and 2</span><br><strong id="route-stop">Lanterna Bay</strong></div>
+          <div class="meter" aria-hidden="true"><i id="route-meter"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-theme="sand" aria-labelledby="days-title">
+    <div class="wrap">
+      <p class="eyebrow rv">Day by day</p>
+      <h2 class="lg rv" id="days-title" style="margin:var(--s3) 0 0">Five stops, <em>with the times</em> we actually plan to.</h2>
+      <ol class="itin" style="margin-top:var(--s6)">
+        <li class="rv">
+          <p class="when">Days 1 and 2 · Stop 1</p>
+          <h3>Lanterna Bay</h3>
+          <ol>
+            <li><time>14:10</time>Ferry lands at Lanterna Quay. Porter meets you at the gangway.</li>
+            <li><time>19:30</time>Lantern market walk with Emma, your local guide.</li>
+            <li><time>06:30</time>Day 2: bakery opens on Fenn Street. Coffee before the bay.</li>
+          </ol>
+        </li>
+        <li class="rv" data-d="120">
+          <p class="when">Days 3 and 4 · Stop 2</p>
+          <h3>Kiln Coast</h3>
+          <ol>
+            <li><time>09:15</time>Glassworks tour with the kiln master, 90 minutes.</li>
+            <li><time>16:00</time>Ridge walk, 6.4 km, finishing at the terrace for dinner.</li>
+            <li><time>08:00</time>Day 4: rest day. Nothing booked before noon.</li>
+          </ol>
+        </li>
+        <li class="rv" data-d="240">
+          <p class="when">Days 5 and 6 · Stop 3</p>
+          <h3>Ember Steppe</h3>
+          <ol>
+            <li><time>05:50</time>Sunrise drive across the grass, 40 minutes on gravel.</li>
+            <li><time>13:30</time>Lunch at Kestrel Well, cooked to order over open coals.</li>
+            <li><time>21:00</time>Dark-sky camp. Telescopes set up by the guide.</li>
+          </ol>
+        </li>
+        <li class="rv" data-d="360">
+          <p class="when">Days 7 and 8 · Stop 4</p>
+          <h3>Tamsin Dunes</h3>
+          <ol>
+            <li><time>10:00</time>Dune crossing by jeep, two hours with a driver.</li>
+            <li><time>17:40</time>Sand-skiing lesson on the eastern face.</li>
+            <li><time>21:00</time>Night sky lesson: 41,000 stars, one red torch.</li>
+          </ol>
+        </li>
+        <li class="rv" data-d="480">
+          <p class="when">Day 9 · Stop 5</p>
+          <h3>Mistral Quays</h3>
+          <ol>
+            <li><time>11:00</time>Last swim from the old breakwater. Towels are provided.</li>
+            <li><time>16:45</time>Private transfer to the airport, 55 minutes.</li>
+            <li><time>18:30</time>Passport stamp issued at the harbour office.</li>
+          </ol>
+        </li>
+      </ol>
+      <p class="timeline-note rv">Times are planned for a typical week in late spring. Guides adjust them on the day, and every change is messaged to you.</p>
+      <div class="rv" style="margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn" href="plan.html">Price this loop <svg class="arr" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5"/></svg></a>
+        <a class="btn ghost" href="destinations.html" style="color:var(--navy)">Browse all places</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--sand)">Northwind</a>
+        <p style="margin-top:12px;color:#d4c9e6;max-width:34ch">Travel planned like a letter from a local. Nine regions, 46 guides, one clear price.</p>
+      </div>
+      <nav aria-label="Footer, travel"><h3>Travel</h3><ul><li><a href="destinations.html">Destinations</a></li><li><a href="trip.html">Sample trip</a></li><li><a href="plan.html">Planner</a></li></ul></nav>
+      <nav aria-label="Footer, company"><h3>Company</h3><ul><li><a href="index.html#how-title">How it works</a></li><li><a href="index.html#quotes-title">Stories</a></li><li><a href="index.html#news-title">Newsletter</a></li></ul></nav>
+      <nav aria-label="Footer, help"><h3>Help</h3><ul><li><a href="mailto:hello@northwind.example">hello@northwind.example</a></li><li><a href="plan.html#planner">Price a trip</a></li></ul></nav>
+    </div>
+    <p class="fine"><span>Northwind is a fictional concept created as a design demo. No real bookings, companies or trademarks are involved.</span><span>© Northwind Travel (concept)</span></p>
+  </div>
+</footer>
+<div class="horizon" aria-hidden="true"></div>
+<script src="../shared.js"></script>
+<script src="northwind.js"></script>
+</body>
+</html>

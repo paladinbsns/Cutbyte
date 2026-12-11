@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Forge | Indie game studio (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Pixel Forge is a fictional indie game studio. Fictional concept website.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pixel.css">
+</head>
+<body data-theme="night">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional game studio</span> ← Portfolio</a>
+<div class="curtain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="cloud" viewBox="0 0 16 8">
+    <rect x="4" y="0" width="8" height="1" fill="currentColor"/><rect x="2" y="1" width="12" height="1" fill="currentColor"/>
+    <rect x="1" y="2" width="14" height="2" fill="currentColor"/><rect x="0" y="4" width="16" height="3" fill="currentColor"/>
+    <rect x="2" y="7" width="12" height="1" fill="currentColor"/>
+  </symbol>
+  <symbol id="ship" viewBox="0 0 12 12">
+    <rect x="5" y="0" width="2" height="2" fill="#ff3da5"/><rect x="4" y="2" width="4" height="2" fill="#ffb000"/>
+    <rect x="1" y="4" width="10" height="3" fill="#7dff9b"/><rect x="0" y="7" width="12" height="2" fill="#7dff9b"/>
+    <rect x="2" y="9" width="2" height="2" fill="#9be7ff"/><rect x="8" y="9" width="2" height="2" fill="#9be7ff"/>
+    <rect x="5" y="5" width="2" height="2" fill="#06061a"/>
+  </symbol>
+</svg>
+
+<header class="hdr">
+  <a class="logo" href="index.html" aria-label="Pixel Forge, home">
+    <svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+      <rect x="1" y="0" width="6" height="1" fill="#7dff9b"/><rect x="1" y="1" width="2" height="6" fill="#7dff9b"/>
+      <rect x="3" y="3" width="3" height="1" fill="#ff3da5"/><rect x="5" y="6" width="2" height="2" fill="#ffb000"/>
+    </svg>
+    <span>PIXEL <em>FORGE</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="games.html">Games</a>
+    <a href="play.html">Play</a>
+    <a href="devlog.html">Devlog</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><i></i></button>
+</header>
+
+<main id="main">
+  <!-- 1. Hero -->
+  <section class="hero" data-theme="night" aria-labelledby="hero-title">
+    <div class="clouds" aria-hidden="true">
+      <svg class="cloud" data-speed=".15" style="left:4%;top:12%;width:170px;color:#1c1c52" viewBox="0 0 16 8" shape-rendering="crispEdges"><use href="#cloud"/></svg>
+      <svg class="cloud" data-speed=".3" style="left:58%;top:8%;width:120px;color:#23235e" viewBox="0 0 16 8" shape-rendering="crispEdges"><use href="#cloud"/></svg>
+      <svg class="cloud" data-speed=".22" style="left:34%;top:62%;width:210px;color:#17174a" viewBox="0 0 16 8" shape-rendering="crispEdges"><use href="#cloud"/></svg>
+      <div class="hero-grid"></div>
+    </div>
+    <svg class="sprite-hero" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#ship"/></svg>
+    <div class="wrap hero-copy">
+      <span class="eyebrow"><span class="blink-dot" aria-hidden="true"></span>Studio log: 4 people, 1 kiln</span>
+      <h1 id="hero-title" class="glitch" data-text="PIXEL FORGE">PIXEL<span class="l2">FORGE</span><span class="l3">small sharp games with a lot of light in them</span></h1>
+      <p class="lead" data-type>Pixel Forge is an indie studio in a converted tile kiln in Bristol. We make games that fit on one screen, load in under two seconds, and remember your best score.</p>
+      <div class="hero-cta">
+        <a class="btn" href="play.html">Play Gridrunner</a>
+        <a class="btn ghost" href="games.html">See all games</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="Recent news">
+    <div class="ticker-track">
+      <span>GRIDRUNNER IS PLAYABLE BELOW</span><span>MOTH LANTERN OUT 14 MARCH, 9.99</span><span>BITROT BAZAAR IN EARLY ACCESS</span><span>CARTRIDGE ZERO IN DEVELOPMENT</span><span>DEVLOG 41: SCANLINES COST US THREE WEEKS</span>
+      <span>GRIDRUNNER IS PLAYABLE BELOW</span><span>MOTH LANTERN OUT 14 MARCH, 9.99</span><span>BITROT BAZAAR IN EARLY ACCESS</span><span>CARTRIDGE ZERO IN DEVELOPMENT</span><span>DEVLOG 41: SCANLINES COST US THREE WEEKS</span>
+    </div>
+  </div>
+
+  <!-- 2. Numbers -->
+  <section aria-labelledby="stats-title" data-theme="magenta">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">By the numbers</span><h2 id="stats-title">Four years, five games, one kiln</h2></div>
+        <p>Every number here is from our own build logs and sales dashboard, rounded down.</p>
+      </div>
+      <div class="stats">
+        <div class="stat rv"><b data-count="5">5</b><span>games out or in Early Access</span></div>
+        <div class="stat rv" data-d="100"><b data-count="41">41</b><span>devlog posts since March 2023</span></div>
+        <div class="stat rv" data-d="200"><b data-count="16">16</b><span>colors per sprite, never more</span></div>
+        <div class="stat rv" data-d="300"><b data-count="182" data-suffix="k">182k</b><span>cartridges played in browsers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Featured games -->
+  <section aria-labelledby="feat-title" data-theme="amber">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">Featured</span><h2 id="feat-title">Three games to start with</h2></div>
+        <a class="btn ghost" href="games.html">All games</a>
+      </div>
+      <div class="games">
+        <article class="game rv">
+          <canvas class="art" width="48" height="48" data-art="moth" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="MOTH LANTERN">MOTH LANTERN</h3>
+          <p>A moth carries light through a city that forgot the dark. Puzzle platformer, 14 levels, one lantern.</p>
+          <div class="row"><span class="chip">Out now</span><span class="price">9.99</span></div>
+        </article>
+        <article class="game rv" data-d="120">
+          <canvas class="art" width="48" height="48" data-art="grid" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="GRIDRUNNER">GRIDRUNNER</h3>
+          <p>Arcade defence in a 240-pixel screen. Three lives, rising waves, a high score kept on your machine.</p>
+          <div class="row"><span class="chip c3">Playable free here</span><span class="price">4.99</span></div>
+        </article>
+        <article class="game rv" data-d="240">
+          <canvas class="art" width="48" height="48" data-art="bazaar" aria-hidden="true"></canvas>
+          <h3 class="glitch" data-text="BITROT BAZAAR">BITROT BAZAAR</h3>
+          <p>Roguelike shop sim where every item decays a little each day. Early Access, updated every second Friday.</p>
+          <div class="row"><span class="chip c2">Early Access</span><span class="price">7.49</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Playable teaser -->
+  <section aria-labelledby="teaser-title" data-theme="ice">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Playable now</span>
+        <h2 id="teaser-title">Gridrunner fits in a cabinet frame, and so does your afternoon</h2>
+        <p class="lead" style="margin-top:var(--s3)">Fire at rows of invaders that march faster as you clear them. The cabinet has CRT scanlines you can switch off, a mute button, and a high score that survives a page reload.</p>
+        <p class="quote">A run takes about eleven minutes, and your best score is kept in this browser.<br><span style="font-family:var(--body);font-size:21px;color:var(--dim)">Gridrunner note</span></p>
+        <a class="btn" href="play.html">Insert coin</a>
+      </div>
+      <div class="art-frame rv" data-d="150">
+        <canvas class="art" width="48" height="48" data-art="grid-big" style="width:100%;aspect-ratio:1/1;image-rendering:pixelated;background:#000" aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Devlog preview -->
+  <section aria-labelledby="dev-title" data-theme="night">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">Devlog</span><h2 id="dev-title">Written by whoever broke the build</h2></div>
+        <a class="btn ghost" href="devlog.html">Read all 41</a>
+      </div>
+      <div class="posts">
+        <article class="post rv">
+          <time datetime="2026-10-28">28 OCT 2026<br>#41</time>
+          <div><div class="meta"><span class="chip c4">Art</span></div><h3>Scanlines cost us three weeks</h3><p>The CRT filter looked right on our desks and wrong on every phone. Here is the fix that finally held on a 360 pixel screen.</p></div>
+        </article>
+        <article class="post rv" data-d="120">
+          <time datetime="2026-10-09">09 OCT 2026<br>#40</time>
+          <div><div class="meta"><span class="chip c4">Code</span></div><h3>Sprite budget: 16 colors, 8 frames</h3><p>Why every character on screen is drawn from one palette of sixteen colors, and how the canvas sprite code keeps it honest.</p></div>
+        </article>
+        <article class="post rv" data-d="240">
+          <time datetime="2026-09-21">21 SEP 2026<br>#39</time>
+          <div><div class="meta"><span class="chip c4">Sound</span></div><h3>Why our sound is four square waves</h3><p>Four oscillators, one envelope, and a master gain that never goes above a quarter. Notes on keeping the beeps friendly.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Team -->
+  <section aria-labelledby="team-title" data-theme="magenta">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">The studio</span><h2 id="team-title">Four people, one converted kiln</h2></div>
+        <p>We work Tuesday to Saturday, ship on the second Friday of the month, and close the door at 18:00.</p>
+      </div>
+      <div class="team">
+        <div class="member rv"><canvas width="8" height="8" data-avatar="ines" aria-hidden="true" style="width:96px;height:96px;image-rendering:pixelated"></canvas><h3>Ines Varga</h3><span>Pixel art lead. Sixteen colors, no exceptions.</span></div>
+        <div class="member rv" data-d="100"><canvas width="8" height="8" data-avatar="tomas" aria-hidden="true" style="width:96px;height:96px;image-rendering:pixelated"></canvas><h3>Tomas Okafor</h3><span>Engineering. Owns the frame loop and the build.</span></div>
+        <div class="member rv" data-d="200"><canvas width="8" height="8" data-avatar="mira" aria-hidden="true" style="width:96px;height:96px;image-rendering:pixelated"></canvas><h3>Mira Lund</h3><span>Sound. Four oscillators and a strong opinion.</span></div>
+        <div class="member rv" data-d="300"><canvas width="8" height="8" data-avatar="oskar" aria-hidden="true" style="width:96px;height:96px;image-rendering:pixelated"></canvas><h3>Oskar Dahl</h3><span>Design and levels. Writes the tutorial last.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Newsletter -->
+  <section aria-labelledby="news-title" data-theme="amber">
+    <div class="wrap dispatch">
+      <div class="rv">
+        <span class="eyebrow">Dispatch</span>
+        <h2 id="news-title">The devlog, by email, once a month</h2>
+        <p class="lead" style="margin-top:var(--s3)">One letter on the second Friday. Build notes, a new sprite sheet, and one thing that went wrong. No tracking pixels.</p>
+      </div>
+      <form class="rv" data-demo data-sent="Demo only. Nothing was sent." aria-labelledby="news-title">
+        <div class="field">
+          <label for="em">Email address</label>
+          <input id="em" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div style="margin-top:var(--s3)">
+          <button class="btn" type="submit"><span class="idle-state">Subscribe</span><span class="sent-state">Subscribed</span></button>
+        </div>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <h2 style="font-size:14px;margin-bottom:var(--s3)">PIXEL FORGE</h2>
+      <p>Pixel Forge Studio, 7 Kiln Yard, Bristol. Hello at pixelforge.example.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Site</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="play.html">Play</a></li><li><a href="devlog.html">Devlog</a></li></ul>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@pixelforge.example">hello@pixelforge.example</a></li><li><a href="mailto:press@pixelforge.example">press@pixelforge.example</a></li></ul>
+    </div>
+    <p class="fine">Pixel Forge is a fictional concept created as a design demo. The studio, games, people, prices and addresses are all invented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pixel.js"></script>
+</body>
+</html>

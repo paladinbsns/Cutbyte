@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassbank | Pricing, monthly or yearly (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Glassbank pricing: Basic free, Plus at 9 euros a month, Metal at 24 euros a month. Switch between monthly and yearly. A fictional concept demo.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="glassbank.css">
+</head>
+<body data-page="pricing" data-theme="aqua">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional fintech app</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Glassbank home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 9v10l-12 7L2 19V9z" fill="none" stroke="#4de1ff" stroke-width="1.6"/><path d="M14 2v25M2 9l12 7 12-7" fill="none" stroke="#7b6cff" stroke-width="1.6"/><path d="M14 2 26 9 14 16 2 9z" fill="#ffffff30"/></svg>
+      glassbank
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="cards.html">Cards</a></li>
+      <li><a href="app.html">The app</a></li>
+      <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+      <li><a class="cta" href="pricing.html">Open account</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="phead">
+    <div class="wrap">
+      <span class="mono eyebrow">Pricing</span>
+      <h1>Simple prices. Yearly is cheaper.</h1>
+      <p class="lede">Basic is free for life. Plus and Metal add the card materials, round-ups and priority support. Cancel in one tap.</p>
+      <div class="billing">
+        <div class="seg" role="group" aria-label="Billing period">
+          <button type="button" aria-pressed="true" data-cycle="monthly">Monthly</button>
+          <button type="button" aria-pressed="false" data-cycle="yearly">Yearly</button>
+        </div>
+        <p class="save" id="saveNote" aria-live="polite">Yearly saves 20 percent on Plus and Metal</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:30px" aria-label="Plans">
+    <div class="wrap">
+      <div class="plans">
+        <article class="panel plan rv">
+          <span class="tag">Start here</span>
+          <div><h2 style="font-size:28px">Basic</h2><p style="margin-top:8px">Frosted glass card, free forever.</p></div>
+          <div class="price"><span data-price="0" data-yearly="0">€0</span><small>forever</small></div>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Frosted glass card, 14 g</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Freeze and unfreeze in one tap</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Spending donut and 90-day history</li>
+          </ul>
+          <a class="btn ghost" href="app.html">Open a Basic account</a>
+        </article>
+
+        <article class="panel plan hot rv" data-d="100">
+          <span class="tag">Most chosen</span>
+          <div><h2 style="font-size:28px">Plus</h2><p style="margin-top:8px">Anodised card, round-ups, no exchange markup on weekdays.</p></div>
+          <div class="price"><span data-price="9" data-yearly="7.2" data-dec="1">€9</span><small data-unit>per month</small></div>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Anodised violet card, 22 g</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Round-ups into goals</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mid-market FX up to €5,000 a month</li>
+          </ul>
+          <a class="btn" href="cards.html">Choose Plus</a>
+        </article>
+
+        <article class="panel plan rv" data-d="200">
+          <span class="tag">Metal</span>
+          <div><h2 style="font-size:28px">Metal</h2><p style="margin-top:8px">Brushed steel card, concierge line, insurance for travel.</p></div>
+          <div class="price"><span data-price="24" data-yearly="19.2" data-dec="1">€24</span><small data-unit>per month</small></div>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Brushed steel card, 31 g</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Travel cover up to €250,000</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Call-back within 2 minutes, 24/7</li>
+          </ul>
+          <a class="btn ghost" href="cards.html">Choose Metal</a>
+        </article>
+      </div>
+      <p class="cmp" id="cmpNote" aria-live="polite">Prices in euros, including VAT. Yearly billing is charged once a year.</p>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="violet" aria-labelledby="faq-t">
+    <div class="wrap">
+      <div class="rv">
+        <span class="mono eyebrow">Questions</span>
+        <h2 id="faq-t">Plain answers.</h2>
+      </div>
+      <div class="faq">
+        <details class="rv"><summary>Can I switch between Basic, Plus and Metal later?</summary><p>Yes. The card material changes on the next order, and your balance and history stay where they are.</p></details>
+        <details class="rv" data-d="60"><summary>What happens if I cancel Plus in March?</summary><p>You keep Plus until the end of the month you paid for. Round-up goals stay saved, and the card returns to Basic.</p></details>
+        <details class="rv" data-d="120"><summary>Is there a fee to open an account?</summary><p>No. Opening is free on every tier, and the first card is printed within 6 working days.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" style="margin:0">glassbank</a>
+      <small>Glassbank is a fictional concept created as a design demo. Not a real bank, product or offer. Figures are illustrative.</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="cards.html">Cards</a><a href="app.html">The app</a><a href="pricing.html">Pricing</a><a href="mailto:hello@glassbank.example">hello@glassbank.example</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="glassbank.js"></script>
+</body>
+</html>

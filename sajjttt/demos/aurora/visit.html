@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Observatory | Visit, hours and prices (concept)</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="aurora.css">
+</head>
+<body data-theme="deep">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional planetarium</span> ← Portfolio</a>
+<canvas class="sky" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html"><i aria-hidden="true"></i>Aurora</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <nav class="menu" id="menu" aria-label="Main" hidden>
+    <a href="index.html">Home</a>
+    <a href="planets.html">Planets</a>
+    <a href="shows.html">Shows</a>
+    <a href="visit.html" aria-current="page">Visit</a>
+    <a class="menu-cta" href="shows.html#seats">Book a seat · €14</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" data-theme="deep" style="min-height:auto;padding-bottom:40px" aria-labelledby="vi-title">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Visit · 14 Kestrel Hill Road</p>
+        <h1 id="vi-title" style="font-size:clamp(50px,7.4vw,124px)">Plan your night <em style="font-style:normal;color:var(--accent)">under the dome.</em></h1>
+        <p class="lede" style="margin:26px 0 30px">Doors 18:30, last descent 23:00. Parking for 40 cars on the ridge road, and a step-free path from the car park to the entrance.</p>
+        <p class="mono" style="font-size:13px">Sky now, local time</p>
+        <p class="clock" id="clock" style="margin-top:10px">--:--</p>
+        <p class="mono" id="next-show" style="margin-top:14px;color:var(--accent)">Next show</p>
+      </div>
+      <div class="hero-art" style="overflow:hidden">
+        <div class="globe" aria-hidden="true">
+          <div class="globe-core"></div>
+          <div class="dome3d">
+            <i class="mer" style="transform:rotateY(0deg)"></i>
+            <i class="mer" style="transform:rotateY(30deg)"></i>
+            <i class="mer" style="transform:rotateY(60deg)"></i>
+            <i class="mer" style="transform:rotateY(90deg)"></i>
+            <i class="mer" style="transform:rotateY(120deg)"></i>
+            <i class="mer" style="transform:rotateY(150deg)"></i>
+            <i class="mer" style="transform:rotateX(90deg)"></i>
+            <i class="lat" style="inset:14%;transform:rotateX(90deg) translateZ(0)"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" data-theme="aurora" aria-labelledby="hours-title">
+    <div class="wrap visit-grid">
+      <div class="rv">
+        <p class="eyebrow">Opening hours</p>
+        <h2 id="hours-title" style="margin:20px 0 26px">When the dome is open.</h2>
+        <div class="tabs" role="tablist" aria-label="Season">
+          <button class="chip" role="tab" type="button" id="t-wk" aria-controls="p-wk" aria-selected="true" tabindex="0">Weekdays</button>
+          <button class="chip" role="tab" type="button" id="t-we" aria-controls="p-we" aria-selected="false" tabindex="-1">Weekends</button>
+          <button class="chip" role="tab" type="button" id="t-late" aria-controls="p-late" aria-selected="false" tabindex="-1">Late summer</button>
+        </div>
+        <div class="tabpanel" id="p-wk" role="tabpanel" aria-labelledby="t-wk">
+          <table class="hours-table"><thead><tr><th scope="col">Day</th><th scope="col">Doors and shows</th></tr></thead>
+            <tbody><tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Tuesday to Thursday</th><td>18:30 to 23:00</td></tr>
+            <tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Friday</th><td>18:30 to 00:00, telescope deck to 01:00</td></tr>
+            <tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Monday</th><td>Closed for maintenance</td></tr></tbody></table>
+        </div>
+        <div class="tabpanel" id="p-we" role="tabpanel" aria-labelledby="t-we" hidden>
+          <table class="hours-table"><thead><tr><th scope="col">Day</th><th scope="col">Doors and shows</th></tr></thead>
+            <tbody><tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Saturday</th><td>16:30 to 00:00, family shows from 16:30</td></tr>
+            <tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Sunday</th><td>16:30 to 22:00</td></tr></tbody></table>
+        </div>
+        <div class="tabpanel" id="p-late" role="tabpanel" aria-labelledby="t-late" hidden>
+          <table class="hours-table"><thead><tr><th scope="col">Dates</th><th scope="col">Notes</th></tr></thead>
+            <tbody><tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">1 to 31 August</th><td>Perseid nights, telescope deck open until 02:00 on clear Fridays</td></tr>
+            <tr><th scope="row" style="text-transform:none;font-size:16px;letter-spacing:0;color:var(--ink)">Any night</th><td>Weather is checked at 17:00. Cloud means the deck moves to the next clear night.</td></tr></tbody></table>
+        </div>
+      </div>
+
+      <div class="rv" data-d="120">
+        <p class="eyebrow">Tickets</p>
+        <h2 style="margin:20px 0 26px">Simple prices.</h2>
+        <div class="prices">
+          <article class="card price-card"><p class="mono">Dome show</p><b>€14</b><p>€12 on Tuesdays. Includes the 45 minute show and the lawn after.</p></article>
+          <article class="card price-card"><p class="mono">Telescope deck</p><b>€22</b><p>Ninety minutes on the 40 cm reflector, with staff and a warm room.</p></article>
+          <article class="card price-card"><p class="mono">Family pass</p><b>€48</b><p>Two adults and two children, any show, booked online.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="deep" aria-labelledby="getting-title" style="padding-top:40px">
+    <div class="wrap visit-grid">
+      <div class="rv">
+        <p class="eyebrow">Getting here</p>
+        <h2 id="getting-title" style="margin:20px 0 10px">Up the ridge road.</h2>
+        <p class="addr">14 Kestrel Hill Road, Halverston Ridge</p>
+        <p class="lede" style="font-size:17px">From the valley, take the ridge road for 6 km. The car park is on the left after the old water tower. Buses stop at Halverston Green, then a 25 minute walk with a path light at dusk.</p>
+        <div class="copy-row" style="margin-top:26px">
+          <button class="btn ghost" type="button" data-copy="14 Kestrel Hill Road, Halverston Ridge" data-out="copy-out">Copy address</button>
+          <output id="copy-out" for="" aria-live="polite"></output>
+        </div>
+      </div>
+      <figure class="map rv" data-d="120" style="margin:0" aria-label="Schematic route map from the valley to the observatory">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="rgba(170,180,255,.12)"/></pattern></defs>
+          <rect width="400" height="300" fill="url(#g)"/>
+          <path d="M20 250 C 90 240, 120 200, 170 190 S 280 120, 320 70 L 372 40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="14" stroke-linecap="round"/>
+          <path d="M20 250 C 90 240, 120 200, 170 190 S 280 120, 320 70 L 372 40" fill="none" stroke="#4dffb8" stroke-width="3" stroke-dasharray="6 9"/>
+          <path d="M40 40 L 120 90 L 200 60 L 300 130 L 380 110" fill="none" stroke="rgba(138,92,255,.5)" stroke-width="1.5"/>
+          <circle cx="20" cy="250" r="7" fill="#05071a" stroke="#eef0ff" stroke-width="2"/>
+          <circle cx="372" cy="40" r="11" fill="#ffd9a0"/>
+          <circle cx="372" cy="40" r="26" fill="none" stroke="#ffd9a0" stroke-opacity=".4"/>
+          <text x="34" y="276" fill="#aab2e6" font-family="Space Mono, monospace" font-size="12">VALLEY</text>
+          <text x="262" y="30" fill="#ffd9a0" font-family="Space Mono, monospace" font-size="12">AURORA</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:40px" data-theme="aurora" aria-labelledby="faq-title">
+    <div class="wrap visit-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)">
+      <div class="rv">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title" style="margin:20px 0 22px">Answers before you ask.</h2>
+        <p class="lede">Anything else? Write to hello@aurora.example and a person on the desk will reply the same day.</p>
+      </div>
+      <div class="faq rv" data-d="120">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="f1">Can I bring my own telescope?<i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="f1" hidden><p>Yes, on the lawn only. Telescopes are not allowed in the dome. Staff will help you set up after 21:00.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="f2">What happens if the sky is cloudy?<i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="f2" hidden><p>The dome show never depends on weather. Only the telescope deck does. If it is cloudy at 17:00, we move your deck ticket to the next clear night at no charge.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="f3">Is the dome accessible?<i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="f3" hidden><p>Yes. Four wheelchair bays sit in row A with a companion seat beside each, the entrance is step-free, and the hearing loop runs on every show.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="f4">Can I book a school or group visit?<i aria-hidden="true"></i></button></h3>
+          <div class="faq-a" id="f4" hidden><p>Groups of 10 or more can book a private show for €9 a seat. Use the form below, and expect a reply within two working days.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:40px" data-theme="warm" aria-labelledby="group-title">
+    <div class="wrap visit-grid">
+      <div class="rv">
+        <p class="eyebrow">Groups and schools</p>
+        <h2 id="group-title" style="margin:20px 0 22px">Bring the whole class.</h2>
+        <p class="lede">Private shows for 10 to 60 guests, with a 20 minute live talk before the dome opens. Teachers get one free seat for every ten students.</p>
+      </div>
+      <form class="card rv" data-demo data-sent="Demo only. Nothing was sent." style="padding:clamp(22px,3vw,36px)">
+        <div class="field"><label for="g-name">Organiser name</label><input id="g-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="g-mail">Email</label><input id="g-mail" name="email" type="email" autocomplete="email" placeholder="you@school.example" required></div>
+        <div class="field"><label for="g-size">Group size</label>
+          <select id="g-size" name="size"><option>10 to 20</option><option>21 to 40</option><option>41 to 60</option></select></div>
+        <div class="field"><label for="g-date">Preferred date</label><input id="g-date" name="date" type="date"></div>
+        <div class="field"><label for="g-need">Access needs</label><textarea id="g-need" name="needs" placeholder="Wheelchair users, hearing loop, quiet seats"></textarea></div>
+        <div class="actions" style="margin-top:22px"><button class="btn" type="submit">Request a quote</button></div>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h3>Aurora Observatory</h3>
+      <p>A fictional planetarium and telescope deck on Halverston Ridge. Built as a design demo.</p>
+      <small>This is a fictional concept created as a design demo. No real venue, people or bookings exist.</small>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="planets.html">Planets</a></li><li><a href="shows.html">Shows</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@aurora.example">hello@aurora.example</a></li><li>14 Kestrel Hill Road</li><li>Halverston Ridge</li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="aurora.js"></script>
+</body>
+</html>

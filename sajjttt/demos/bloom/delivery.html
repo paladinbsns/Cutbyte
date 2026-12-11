@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom &amp; Co. | Delivery zones (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Bloom &amp; Co. delivers in three fictional zones, in three daily windows, with a live postcode check and a delivery note form.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="bloom.css">
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional florist</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Bloom and Co. home">Bloom <em>&amp;</em> Co.</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-open="false">
+      <a href="index.html">Home</a>
+      <a href="bouquets.html">Bouquets</a>
+      <a href="builder.html">Bouquet builder</a>
+      <a href="delivery.html" aria-current="page">Delivery</a>
+    </nav>
+    <div class="nav-cluster">
+      <a class="btn btn-small header-cta" href="builder.html">Build a bouquet</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><span class="burger-lines" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero hero-plain" data-theme="blush" aria-labelledby="deliver-title">
+  <div class="wrap">
+    <p class="eyebrow">Delivery · Tuesday to Saturday, plus Monday mornings</p>
+    <h1 id="deliver-title" class="big-type">Delivered by noon, <em>or we call first.</em></h1>
+    <p class="lede" style="margin-top:var(--s3)">Three zones, three windows a day, and a text when the van is two stops away. We do not deliver on Sundays, because the growers rest and so do we.</p>
+    <div class="rv" style="margin-top:var(--s4)">
+      <svg class="route" viewBox="0 0 480 120" role="img" aria-label="Illustration of a delivery van driving a route between three zones">
+        <path d="M10 80 Q120 10 240 70 T470 60" fill="none" stroke="#2b1d20" stroke-width="2" stroke-dasharray="6 8"/>
+        <circle cx="40" cy="78" r="6" fill="#1f4d3a"/>
+        <circle cx="240" cy="70" r="6" fill="#e8607f"/>
+        <circle cx="440" cy="60" r="6" fill="#2b1d20"/>
+        <g class="van">
+          <rect x="30" y="36" width="44" height="26" rx="6" fill="#1f4d3a"/>
+          <rect x="66" y="44" width="16" height="18" rx="3" fill="#1f4d3a"/>
+          <circle cx="44" cy="66" r="5" fill="#2b1d20"/>
+          <circle cx="72" cy="66" r="5" fill="#2b1d20"/>
+          <text x="36" y="53" font-size="10" fill="#fff8f3" font-family="DM Sans, system-ui, sans-serif">BLOOM</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section data-theme="cream" aria-labelledby="zones-title">
+  <div class="wrap zone-layout">
+    <div class="rv">
+      <p class="eyebrow">Delivery zones</p>
+      <h2 id="zones-title">Pick a zone, <em>see the van</em></h2>
+      <p class="lede">The map is simplified. Select a zone to see its fee and window, or check your postcode below.</p>
+
+      <svg id="zone-map" class="zone-map" viewBox="0 0 480 380" role="img" aria-label="Simplified map of three delivery zones: Little Mere, Harbour Row and Outer Fields" style="margin-top:var(--s3)">
+        <path d="M30 150 Q240 120 460 160" fill="none" stroke="#1f4d3a" stroke-width="8" stroke-opacity=".12"/>
+        <path class="zone-path" data-zone-path="a" d="M40 60 Q120 20 220 50 L240 170 Q150 200 60 170 Z"/>
+        <path class="zone-path" data-zone-path="b" d="M250 50 Q360 30 440 80 L430 190 Q340 210 240 170 Z"/>
+        <path class="zone-path" data-zone-path="c" d="M60 200 Q150 220 240 190 Q340 230 430 210 L440 330 Q250 360 70 340 Z"/>
+        <text x="110" y="120" font-family="Instrument Serif, Georgia, serif" font-size="26" fill="#2b1d20">Little Mere</text>
+        <text x="280" y="120" font-family="Instrument Serif, Georgia, serif" font-size="26" fill="#2b1d20">Harbour Row</text>
+        <text x="160" y="290" font-family="Instrument Serif, Georgia, serif" font-size="26" fill="#2b1d20">Outer Fields</text>
+      </svg>
+
+      <div class="zone-btns">
+        <button class="opt" type="button" data-zone="a" aria-pressed="true">Zone A, Little Mere<small>£4.50, morning, midday and afternoon</small></button>
+        <button class="opt" type="button" data-zone="b" aria-pressed="false">Zone B, Harbour Row<small>£6.00, midday van and Thursday second drop</small></button>
+        <button class="opt" type="button" data-zone="c" aria-pressed="false">Zone C, Outer Fields<small>£9.00, afternoon window only</small></button>
+      </div>
+    </div>
+
+    <div class="rv" data-d="150">
+      <div class="zone-result" aria-live="polite">
+        <h3 id="zone-name">Little Mere</h3>
+        <p id="zone-detail"></p>
+      </div>
+      <div class="checker">
+        <label for="postcode">Check your postcode</label>
+        <div class="checker-row">
+          <input id="postcode" type="text" autocomplete="postal-code" placeholder="For example LM2" maxlength="8">
+          <button class="btn" id="check-btn" type="button">Check</button>
+        </div>
+        <p class="status" id="check-msg" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-theme="forest" aria-labelledby="windows-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Delivery windows</p>
+        <h2 id="windows-title">Three windows, <em>one van each</em></h2>
+      </div>
+      <p class="lede">A window is a promise, not an estimate. If the van is outside it we phone the recipient, and the bouquet is never left on a step.</p>
+    </div>
+    <ol class="window-list" style="list-style:none;padding:0;margin:0">
+      <li class="rv"><time>08:00</time><div><strong>Morning</strong><br><span>Little Mere first, then Harbour Row on Mondays</span></div><span>Van leaves 07:30</span></li>
+      <li class="rv" data-d="120"><time>11:00</time><div><strong>Midday</strong><br><span>Harbour Row, with Thursday second drops</span></div><span>Van leaves 10:30</span></li>
+      <li class="rv" data-d="240"><time>14:00</time><div><strong>Afternoon</strong><br><span>Outer Fields only, orders close at 12:00</span></div><span>Van leaves 13:30</span></li>
+    </ol>
+  </div>
+</section>
+
+<section data-theme="cream" aria-labelledby="note-title">
+  <div class="wrap newsletter">
+    <div class="rv">
+      <p class="eyebrow">Delivery note</p>
+      <h2 id="note-title">Tell the van <em>where to leave it</em></h2>
+      <p class="lede">Safe place, buzzer code, or a note for the person who answers. We write it on the tag so the driver never has to guess.</p>
+    </div>
+    <form data-demo data-sent="Demo only. Nothing was sent." class="rv" data-d="150">
+      <label>Your name
+        <input type="text" name="name" autocomplete="name" required placeholder="Jordan Ellis">
+      </label>
+      <label>Email address
+        <input type="email" name="email" autocomplete="email" required placeholder="you@brand.example">
+      </label>
+      <label>Delivery date
+        <input type="date" name="date" required>
+      </label>
+      <label>Note for the driver
+        <textarea name="note" rows="4" maxlength="200" placeholder="Leave with the neighbour at number 12 if nobody answers."></textarea>
+      </label>
+      <button class="btn" type="submit">Send delivery note</button>
+      <p class="sent-note" role="status">Demo only. Nothing was sent.</p>
+    </form>
+  </div>
+</section>
+
+<section data-theme="blush" aria-labelledby="faq-title">
+  <div class="wrap" style="display:grid;gap:var(--s4)">
+    <div class="section-head" style="margin:0">
+      <div>
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Before you <em>book</em></h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Can you deliver to an office or a hospital?</summary>
+        <p>Yes. Offices in Little Mere and Harbour Row can receive until 17:00 if reception has been told. Hospitals need a ward name and a visitor's name on the card.</p>
+      </details>
+      <details>
+        <summary>What if nobody answers the door?</summary>
+        <p>The driver leaves the bouquet with the safe-place note, texts a photo, and the recipient gets a second message within the hour. We never leave flowers in the rain without a note.</p>
+      </details>
+      <details>
+        <summary>Can I change the day after I book?</summary>
+        <p>Yes, up to 18:00 the day before. The bouquet is re-cut from the morning's stock, so the colours may shift slightly.</p>
+      </details>
+      <details>
+        <summary>Do you deliver on Sundays?</summary>
+        <p>No. The growers rest on Sundays, so the earliest date is always the Monday after a Saturday order.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-mark">Bloom <em>&amp;</em> Co.</span>
+        <p>A florist in Little Mere, cutting at dawn and arranging by eight. Hello at <a href="mailto:hello@bloomco.example">hello@bloomco.example</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Shop</h4>
+        <a href="bouquets.html">Bouquets</a>
+        <a href="builder.html">Bouquet builder</a>
+        <a href="delivery.html">Delivery zones</a>
+      </nav>
+      <div>
+        <h4>Studio</h4>
+        <p>14 Orchard Lane, Little Mere</p>
+        <p>Open Tuesday to Saturday, 08:00 to 18:00</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p>Field notes every Friday</p>
+      </div>
+    </div>
+    <p class="fine">Bloom &amp; Co. is a fictional concept created as a design demo. Nothing here is a real florist, and no orders are taken.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="bloom.js"></script>
+</body>
+</html>

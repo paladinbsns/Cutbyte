@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Motors | Specs and performance (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="nova.css">
+</head>
+<body data-theme="dark">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional electric car brand</span> ← Portfolio</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="index.html" aria-label="Nova Motors home"><i></i>NOVA</a>
+  <nav aria-label="Main">
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="configure.html">Configure</a></li>
+      <li><a href="specs.html" aria-current="page">Specs</a></li>
+      <li><a href="drive.html">Test drive</a></li>
+    </ul>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+</header>
+<div class="drawer" id="menu" aria-label="Mobile menu">
+  <a href="index.html">Home</a>
+  <a href="configure.html">Configure</a>
+  <a href="specs.html" aria-current="page">Specs</a>
+  <a href="drive.html">Test drive</a>
+</div>
+
+<main>
+  <section class="hero-spec" data-theme="dark" aria-labelledby="spec-h">
+    <div class="wrap">
+      <p class="eyebrow">Specifications</p>
+      <h1 class="h1" id="spec-h">Measured, <b>not</b> marketed.</h1>
+      <p class="lede">Two battery sizes, one body. Pick a pack to compare the numbers. Figures are fictional concept values, shown for layout and interaction.</p>
+      <div class="tabs" role="tablist" aria-label="Battery" data-tabs>
+        <button class="tab" type="button" role="tab" id="tab-std" data-tab="std" aria-selected="false" aria-controls="panel" tabindex="-1">68 kWh standard</button>
+        <button class="tab" type="button" role="tab" id="tab-long" data-tab="long" aria-selected="true" aria-controls="panel" tabindex="0">92 kWh long range</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="steel" aria-label="Performance">
+    <div class="wrap sheet" data-sheet role="tabpanel" id="panel" aria-labelledby="tab-long">
+      <div>
+        <div class="metric rv">
+          <div class="row"><h3>0 to 100 km/h</h3><output data-m="zero">3.4 s</output></div>
+          <div class="bar"><i data-bar="zero"></i></div>
+        </div>
+        <div class="metric rv" data-d="150">
+          <div class="row"><h3>Estimated range</h3><output data-m="range">556 km</output></div>
+          <div class="bar"><i data-bar="range"></i></div>
+        </div>
+        <div class="metric rv">
+          <div class="row"><h3>10 to 80 percent charge</h3><output data-m="dc">21 min</output></div>
+          <div class="bar"><i data-bar="dc"></i></div>
+        </div>
+        <div class="metric rv" data-d="150">
+          <div class="row"><h3>Peak drive power</h3><output data-m="power">420 kW</output></div>
+          <div class="bar"><i data-bar="power"></i></div>
+        </div>
+      </div>
+      <div class="gauge rv" aria-hidden="false">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(234,244,255,.1)" stroke-width="2.4"/>
+          <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gg)" stroke-width="2.4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" style="stroke-dashoffset:0" class="arc" data-arc transform="rotate(-90 50 50)"/>
+          <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3aa0ff"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient></defs>
+        </svg>
+        <div class="core">
+          <p class="lab" style="font:500 11px/1.4 var(--ff);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)">Range, km</p>
+          <p class="num" data-gauge-num style="font-size:clamp(34px,4.4vw,60px)">556 km</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="dark" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <p class="eyebrow" id="cmp-h">Side by side</p>
+      <h2 class="h2">Standard or <b>long range.</b></h2>
+      <div class="tablewrap" style="margin-top:48px">
+        <table class="compare">
+          <thead><tr><th scope="col">Spec</th><th scope="col">68 kWh standard</th><th scope="col">92 kWh long range</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">Battery usable energy</th><td>68 kWh</td><td>92 kWh</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">Range, estimated</th><td>412 km</td><td>556 km</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">Motor power, peak</th><td>260 kW</td><td>420 kW</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">0 to 100 km/h</th><td>4.6 s</td><td>3.4 s</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">DC fast charge, 10 to 80%</th><td>26 min</td><td>21 min</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">Kerb weight</th><td>2,060 kg</td><td>2,140 kg</td></tr>
+            <tr><th scope="row" style="text-transform:none;letter-spacing:0;font-size:15px;color:var(--ice)">Drag coefficient</th><td>0.21 Cd</td><td>0.19 Cd</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="btns">
+        <a class="btn blue" href="configure.html">Build with this pack</a>
+        <a class="btn ghost" href="drive.html">Book a drive</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="notice">Nova Motors is a fictional concept created as a design demo. Figures are illustrative, not measured on any vehicle.</p>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="configure.html">Configure</a><a href="drive.html">Test drive</a><a href="mailto:hello@nova.example">hello@nova.example</a></nav>
+  </div>
+</footer>
+<script src="../shared.js"></script>
+<script src="nova.js"></script>
+</body>
+</html>

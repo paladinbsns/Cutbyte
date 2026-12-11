@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse | Festival site (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="pulse.css">
+</head>
+<body data-theme="dark">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional festival</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Pulse Festival home"><span class="logo__dot" id="dot" aria-hidden="true"></span>Pulse</a>
+  <a class="cta" href="tickets.html">Tickets</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="lineup.html">Lineup</a>
+    <a href="tickets.html">Tickets</a>
+    <a href="info.html">Info</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" data-theme="dark" aria-labelledby="hero-title">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="badge" aria-hidden="true" data-speed="-.04">
+    <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#circ" textLength="456" lengthAdjust="spacing">Make your beat · Pulse 27 · Make your beat ·</textPath></text></svg>
+    <span class="badge__core"></span>
+  </div>
+  <p class="hero__kicker rv"><span>Festival 27</span><span>13–15 August</span><span>Marrow Bay, Northern Coast</span></p>
+  <h1 class="hero__title" id="hero-title" data-split>Pulse</h1>
+  <span class="hero__sub" data-speed=".08" aria-hidden="true">Festival 27</span>
+  <div class="hero__meta">
+    <p class="hero__copy rv" data-d="100">Three days of loud, honest music on a former salt quarry. 41 acts, 3 stages and one very long night that ends at 4am on Saturday.</p>
+    <div class="rv" data-d="150">
+      <p class="count-label" id="cdLabel">Early bird prices end at midnight, 30 June</p>
+      <div class="count" role="group" aria-label="Time until early bird prices end">
+        <div><b data-cd="d">00</b><small>Days</small></div>
+        <div><b data-cd="h">00</b><small>Hours</small></div>
+        <div><b data-cd="m">00</b><small>Min</small></div>
+        <div><b data-cd="s">00</b><small>Sec</small></div>
+      </div>
+    </div>
+    <div class="rv" data-d="200"><a class="btn btn--solid" href="tickets.html">Build your pass</a></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Make your beat <em>/</em> 41 acts <em>/</em> 3 stages <em>/</em> Lights off 4am <em>/</em> Water refill every 50 m <em>/</em></span>
+    <span>Make your beat <em>/</em> 41 acts <em>/</em> 3 stages <em>/</em> Lights off 4am <em>/</em> Water refill every 50 m <em>/</em></span>
+  </div>
+</div>
+
+<section class="sec" data-theme="acid" aria-labelledby="seq-title">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <p class="eyebrow rv">02 · Signature</p>
+        <h2 class="h2 rv" id="seq-title">Make your beat</h2>
+      </div>
+      <p class="lead rv" data-d="100">Sixteen steps, four sounds, synthesized live in your browser. Tap the grid, set the tempo and watch the visualizer follow your groove. Nothing makes a sound until you press Play.</p>
+    </div>
+
+    <div class="machine rv" data-d="100">
+      <div class="machine__top">
+        <div class="transport">
+          <button class="btn btn--solid" type="button" id="seqPlay" aria-pressed="false">Play</button>
+          <button class="btn" type="button" id="seqMute" aria-pressed="false">Mute</button>
+          <button class="btn" type="button" id="seqRand">Random groove</button>
+          <button class="btn" type="button" id="seqClear">Clear</button>
+        </div>
+        <div class="bpm">
+          <label for="bpm">BPM</label>
+          <input type="range" id="bpm" min="70" max="170" step="1" value="124">
+          <output id="bpmOut" for="bpm">124</output>
+        </div>
+      </div>
+      <p class="status" id="seqStatus" aria-live="polite">Stopped · 124 BPM · 9 hits</p>
+
+      <div class="seq" id="seq">
+        <div class="steps-head"><span></span><div class="ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></div></div>
+        <div id="seqRows"></div>
+      </div>
+      <p class="seq-hint"><span>Swipe the grid</span> sideways to reach every step.</p>
+
+      <canvas class="viz" id="viz" aria-hidden="true"></canvas>
+      <p class="code" aria-live="off">Your beat: <span id="seqCode"></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-theme="dark" aria-labelledby="lineup-title">
+  <div class="sticker sticker--pink" style="right:var(--pad);top:40px" aria-hidden="true">Sat only · 4am</div>
+  <div class="wrap">
+    <p class="eyebrow rv">03 · Lineup</p>
+    <h2 class="h2 rv" id="lineup-title">Saturday runs<br>until four</h2>
+    <p class="lead rv" data-d="100">Three of the 41 acts we are proudest of. The full lineup is grouped by day and stage, with set times that are printed on the gate wristband.</p>
+    <ol class="lineup teaser" style="margin-top:48px;list-style:none;padding:0">
+      <li class="act rv"><span class="act__time">20:15</span><div><h3 class="act__name">Hollow Sun</h3><p class="act__meta">Main Stage · Post-punk</p></div></li>
+      <li class="act rv" data-d="100"><span class="act__time">22:40</span><div><h3 class="act__name">Vela Noor</h3><p class="act__meta">Night Room · Techno</p></div></li>
+      <li class="act rv" data-d="200"><span class="act__time">00:15</span><div><h3 class="act__name">Mira Kestrel &amp; The Undertow</h3><p class="act__meta">Main Stage · Indie rock</p></div></li>
+    </ol>
+    <p class="rv" style="margin-top:32px"><a class="more" href="lineup.html">Full lineup, filter by day and stage →</a></p>
+  </div>
+</section>
+
+<section class="sec" data-theme="pink" aria-labelledby="tickets-title">
+  <div class="wrap">
+    <p class="eyebrow rv">04 · Tickets</p>
+    <h2 class="h2 rv" id="tickets-title">From $89.<br>Early bird ends 30 June.</h2>
+    <p class="lead rv" data-d="100">Day passes, weekend passes and the Basin VIP lounge. Add camping for $55 per ticket. Our 8 percent service fee is shown up front, not at the last step.</p>
+    <div class="tt-grid">
+      <a class="tt rv" href="tickets.html"><span>Day pass · one day</span><b>$89</b></a>
+      <a class="tt rv" data-d="100" href="tickets.html"><span>Weekend pass · 3 days</span><b>$199</b></a>
+      <a class="tt rv" data-d="200" href="tickets.html"><span>Basin VIP · 3 days + lounge</span><b>$449</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-theme="violet" aria-labelledby="stats-title" style="padding-top:0;padding-bottom:0">
+  <div class="sec" style="padding-left:0;padding-right:0">
+    <h2 class="sr" id="stats-title">Festival in numbers</h2>
+    <div class="stats wrap">
+      <div class="stat rv"><b data-count="41">0</b><span>Acts across 3 days</span></div>
+      <div class="stat rv" data-d="100"><b data-count="3">0</b><span>Stages, one bowl</span></div>
+      <div class="stat rv" data-d="150"><b data-count="38" data-suffix="k">0</b><span>Guests per day, max</span></div>
+      <div class="stat rv" data-d="200"><b data-count="62">0</b><span>Food stalls on Food Row</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" data-theme="dark">
+  <p class="foot__big" aria-hidden="true">Pulse</p>
+  <nav class="foot__links" aria-label="Footer">
+    <a href="index.html">Home</a><a href="lineup.html">Lineup</a><a href="tickets.html">Tickets</a><a href="info.html">Info</a>
+    <a href="mailto:hello@pulse.example">hello@pulse.example</a>
+  </nav>
+  <p class="foot__legal">Pulse Festival is a fictional concept created as a design demo. The acts, venue, prices and people are invented. © 2027 Pulse Festival (concept).</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="pulse.js"></script>
+</body></html>

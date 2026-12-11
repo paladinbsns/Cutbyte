@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Spa | The breath guide (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="saffron.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-theme="cream">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional wellness spa</span> ← Portfolio</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 29V13"/><path d="M16 14c-1-5-6-8-10-9 1 5 4 9 10 9z"/><path d="M16 14c1-5 6-8 10-9-1 5-4 9-10 9z"/><path d="M16 18c-2-3-6-4-8-3 2 3 4 4 8 3z"/><path d="M16 18c2-3 6-4 8-3-2 3-4 4-8 3z"/></g></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <a class="brand" href="index.html" aria-label="Saffron Spa, home"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="treatments.html">Treatments</a>
+    <a href="ritual.html" aria-current="page">Ritual</a>
+    <a href="book.html">Book</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-label="Mobile menu">
+  <a href="index.html">Home</a>
+  <a href="treatments.html">Treatments</a>
+  <a href="ritual.html" aria-current="page">Ritual</a>
+  <a href="book.html">Book</a>
+  <p class="small">Harrowmere · hello@saffron.example</p>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="ph" data-theme="cream" aria-labelledby="ritual-title">
+    <div class="ph-orb" aria-hidden="true"></div>
+    <span class="eyebrow rv">The breath guide · free to use</span>
+    <h1 id="ritual-title" class="rv" data-d="150">Breathe before you <em>touch</em> anything.</h1>
+    <p class="lede rv" data-d="300">Every Saffron ritual opens with a breathing practice. Choose a pattern, pick a length and follow the orb. It is the same guide our therapists use in the first ten minutes of a session.</p>
+  </section>
+
+  <!-- SIGNATURE BREATH GUIDE -->
+  <section class="section" data-theme="sand" aria-labelledby="guide-title">
+    <div class="breathe wrap">
+      <div class="b-panel rv">
+        <span class="eyebrow">Guided session</span>
+        <h2 id="guide-title">Follow the <em>orb</em></h2>
+        <p>Breathe in while the orb grows, out while it settles. The words tell you what to do, the numbers count the seconds, and the ring fills as your session runs.</p>
+
+        <fieldset class="fieldset-reset">
+          <legend class="legend">Pattern</legend>
+          <div class="opts" role="group" aria-label="Breathing pattern">
+            <button class="opt" type="button" data-pattern="calm" aria-pressed="true">Calm<small>4 in · 6 out</small></button>
+            <button class="opt" type="button" data-pattern="box" aria-pressed="false">Box<small>4 · 4 · 4 · 4</small></button>
+            <button class="opt" type="button" data-pattern="478" aria-pressed="false">4-7-8<small>in · hold · out</small></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset-reset">
+          <legend class="legend">Session length</legend>
+          <div class="opts" role="group" aria-label="Session length">
+            <button class="opt" type="button" data-length="2" aria-pressed="true">2 minutes</button>
+            <button class="opt" type="button" data-length="5" aria-pressed="false">5 minutes</button>
+          </div>
+        </fieldset>
+        <p class="small" data-desc>Calm: four counts in, six counts out. Gentle and easy to hold for a long time.</p>
+      </div>
+
+      <div class="stage-wrap" data-guide>
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="bg" cx="50" cy="50" r="48"/>
+          <circle class="fg" cx="50" cy="50" r="48" pathLength="100" data-ring></circle>
+        </svg>
+        <div class="stage">
+          <div class="orb-halo" aria-hidden="true"></div>
+          <div class="orb" data-orb aria-hidden="true"></div>
+          <div class="cue" aria-live="polite">
+            <p class="cue-word" data-cue>Ready when you are</p>
+            <p class="cue-count" data-count-cue aria-hidden="true">·</p>
+          </div>
+        </div>
+        <div class="b-done" data-done role="status" tabindex="-1" hidden>
+          <div>
+            <h3>Session complete</h3>
+            <p data-summary>You completed 14 breaths.</p>
+            <button class="btn btn-solid" type="button" data-again>Breathe again</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="b-panel-foot" style="grid-column:1/-1">
+        <div class="b-readout" aria-label="Session progress">
+          <div>Time left<strong data-timer>02:00</strong></div>
+          <div>Breaths<strong data-breaths>0</strong></div>
+          <div>Kept on this device<strong data-kept>0</strong></div>
+        </div>
+        <div class="b-actions">
+          <button class="btn btn-solid" type="button" data-start>Begin session</button>
+          <button class="btn" type="button" data-pause disabled aria-pressed="false">Pause</button>
+          <button class="btn" type="button" data-stop disabled>Stop</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR MOVEMENTS -->
+  <section class="section" data-theme="cream" aria-labelledby="moves-title">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <span class="eyebrow rv">The ritual, in four movements</span>
+          <h2 id="moves-title" class="rv" data-d="100">What happens <em>after</em> the breath</h2>
+        </div>
+      </div>
+      <ol class="moves">
+        <li class="move rv"><span class="num">I</span><h3>Settle</h3><p>Ten minutes of breath with the lights low. Your therapist waits and says nothing until your count slows.</p></li>
+        <li class="move rv" data-d="120"><span class="num">II</span><h3>Warm</h3><p>Warm sesame or sandalwood, poured by hand. The temperature is checked on your wrist, never on a dial.</p></li>
+        <li class="move rv" data-d="240"><span class="num">III</span><h3>Release</h3><p>Long strokes along the muscles, timed to your exhale. Most guests notice the change at the second long stroke.</p></li>
+        <li class="move rv" data-d="360"><span class="num">IV</span><h3>Return</h3><p>Ten minutes with saffron milk and no obligations. Dress slowly. The tea garden is open until the last guest leaves.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ACCORDION -->
+  <section class="section tight" data-theme="sand" aria-labelledby="faq-title">
+    <div class="wrap split" style="grid-template-columns:minmax(0,4fr) minmax(0,7fr)">
+      <div>
+        <span class="eyebrow rv">Before you come</span>
+        <h2 id="faq-title" class="rv" data-d="100">Questions we <em>hear</em> often</h2>
+      </div>
+      <div class="acc rv" data-d="200">
+        <div class="acc-item">
+          <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a1">Do I need to be able to meditate?<span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="a1"><div><p>No. The guide asks only that you breathe at the pace of the orb. Most guests find the calm pattern easy after one round and the box pattern easier after three.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a2">Can I stop a session halfway?<span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="a2"><div><p>Yes. Pause keeps your place, and Stop ends the session without marking it as complete. Nothing is saved to our servers. The count of kept sessions lives only in this browser.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="a3">What should I wear for a treatment?<span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="a3"><div><p>Something loose that you do not mind getting warm oil on. Our robes and slippers are provided. Please remove rings and watches before your session.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="section" data-theme="brown" aria-labelledby="cta-title">
+    <div class="wrap" style="display:grid;gap:28px;justify-items:start">
+      <span class="eyebrow rv">Ready when you are</span>
+      <h2 id="cta-title" class="rv" data-d="100">Take the breath <em>into</em> the room.</h2>
+      <p class="lede rv" data-d="200">The Breath Hour is 60 minutes with Ada Mori, every Tuesday and Saturday at 10:00 and 16:30.</p>
+      <div class="cta rv" data-d="300" style="margin-top:0"><a class="btn btn-solid" href="book.html">Book The Breath Hour</a><a class="btn" href="treatments.html">See all treatments</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a><p class="small" style="margin-top:14px;max-width:24em">A wellness house for slow hours in Harrowmere.</p></div>
+    <nav aria-label="Footer, site"><h4>Explore</h4><ul><li><a href="treatments.html">Treatments</a></li><li><a href="ritual.html">The breath guide</a></li><li><a href="book.html">Book</a></li></ul></nav>
+    <div><h4>Contact</h4><ul><li><a href="mailto:hello@saffron.example">hello@saffron.example</a></li><li>14 Quill Lane</li></ul></div>
+    <div><h4>Follow</h4><ul><li><a href="#top">Back to top</a></li><li>Gift cards by email</li></ul></div>
+  </div>
+  <p class="fine">Saffron Spa is a fictional concept created as a design demo. No real business, person or address is represented.</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="saffron.js"></script>
+</body>
+</html>

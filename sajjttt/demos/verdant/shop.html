@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verdant | Shop (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="verdant.css">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+</head>
+<body data-page="shop">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional plant shop</span> ← Portfolio</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="leaf" viewBox="0 0 100 100"><path fill="currentColor" d="M6 94C4 46 36 10 96 6c2 52-30 86-90 88z"/><path d="M12 88C34 64 56 42 88 14" fill="none" stroke="#fbf8ef" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Verdant, home"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#leaf"/></svg>Verdant</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="shop.html" aria-current="page">Shop</a></li>
+      <li><a href="quiz.html">Find your plant</a></li>
+      <li><a href="plant.html">Plant care</a></li>
+      <li><a href="index.html#visit">Visit</a></li>
+    </ul>
+  </nav>
+  <button class="basket-btn" type="button" data-basket-toggle aria-expanded="false" aria-controls="basket">Basket <span class="count" data-basket-count>0</span></button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<aside class="basket" id="basket" aria-labelledby="basket-h" hidden>
+  <h2 id="basket-h">Your basket</h2>
+  <ul id="basket-list"></ul>
+  <p class="basket-total">Total <span id="basket-total">$0</span></p>
+  <button class="btn" type="button" data-checkout>Checkout (demo)</button>
+</aside>
+
+<main id="main">
+  <section class="page-head" data-theme="cream" aria-labelledby="shop-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Six plants · Ashby Vale</p>
+      <h1 class="rv" id="shop-h">The shelf, sorted by what your home can do.</h1>
+      <p class="lede rv">Every plant comes with a printed care card, a 30 day repot promise and a note on what it likes about your window.</p>
+    </div>
+  </section>
+
+  <section class="shop" data-theme="cream" aria-label="Plants for sale" style="padding-bottom:var(--s6)">
+    <div class="wrap">
+      <div class="filters rv" role="group" aria-label="Filter plants">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="low" aria-pressed="false">Low light</button>
+        <button class="filter" type="button" data-filter="bright" aria-pressed="false">Bright window</button>
+        <button class="filter" type="button" data-filter="pets" aria-pressed="false">Pet-safe</button>
+        <button class="filter" type="button" data-filter="easy" aria-pressed="false">Easy weekly</button>
+      </div>
+      <p class="result-count" aria-live="polite" data-filter-count></p>
+      <div class="cards" data-shop></div>
+    </div>
+  </section>
+
+  <section data-theme="sage" aria-label="Promises" style="padding:var(--s5) 0">
+    <div class="wrap shop-band">
+      <div class="rv"><h2>Repot promise</h2><p>Not thriving in 30 days? We repot it or swap it, no questions and no postage.</p></div>
+      <div class="rv" data-d="120"><h2>Care card</h2><p>Light, water and room in plain words, printed the day it is cut and tied to the pot.</p></div>
+      <div class="rv" data-d="240"><h2>Delivery</h2><p>Local van Tuesday to Thursday, packed in cardboard with a sleeve of paper, never plastic.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <p><strong>Verdant</strong> · 14 Fernhill Lane, Ashby Vale · hello@verdant.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="quiz.html">Find your plant</a></li>
+        <li><a href="plant.html">Plant care</a></li>
+        <li><a href="index.html#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <p class="fine">Verdant is a fictional concept created as a design demo. No plants are sold and no orders are placed.</p>
+  </div>
+</footer>
+<script src="../shared.js"></script>
+<script src="verdant.js"></script>
+</body>
+</html>

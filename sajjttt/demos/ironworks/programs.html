@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironworks | Programs (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="ironworks.css">
+</head>
+<body data-theme="yellow">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional gym</span> ← Portfolio</a>
+<header class="top" id="top">
+  <a class="brand" href="index.html" aria-label="Ironworks home"><i></i>IRONWORKS</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Main">
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html" aria-current="page">Programs</a></li>
+      <li><a href="builder.html">Plate loader</a></li>
+      <li><a href="join.html" class="cta">Join</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-head wrap" aria-labelledby="programs-title">
+    <p class="kicker rv">Programs · spring block, 12 weeks</p>
+    <h1 id="programs-title" class="disp rv">PICK YOUR<br><span class="outline">PROGRAM.</span></h1>
+    <p class="lede rv">Every program is coached, capped at 12 people and built around one measurable target. Filter by goal, then open a week to see exactly what the session asks of you.</p>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-label="Program list">
+    <div class="wrap">
+      <div class="chips" role="group" aria-label="Filter programs by goal">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="strength" aria-pressed="false">Strength</button>
+        <button class="chip" type="button" data-filter="fat" aria-pressed="false">Fat loss</button>
+        <button class="chip" type="button" data-filter="mobility" aria-pressed="false">Mobility</button>
+      </div>
+      <p class="count-line" id="prog-count" aria-live="polite">Showing 6 of 6 programs</p>
+
+      <div class="progs">
+        <article class="prog strength" data-cat="strength">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Strength</p>
+          <h3>Iron Base</h3>
+          <p>Squat, bench and deadlift in a 4-day split. Heavy triples in week 4, a deload in week 8, a test max in week 12.</p>
+          <dl><div><dt>Weeks</dt><dd>12</dd></div><div><dt>Days</dt><dd>4</dd></div><div><dt>Per rack</dt><dd>4</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-base">See the week</button>
+          <div class="more" id="wk-base" role="region" aria-label="Iron Base week" hidden>Mon squat 5x5 · Tue bench 5x5 · Wed off · Thu deadlift 3x5 · Fri press and pull · Sat coached max work</div>
+        </article>
+
+        <article class="prog strength" data-cat="strength">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Strength</p>
+          <h3>Bar Speed</h3>
+          <p>Fast concentric work at 60 to 75 percent. Velocity is timed on the rack so you see whether the bar is still moving.</p>
+          <dl><div><dt>Weeks</dt><dd>8</dd></div><div><dt>Days</dt><dd>3</dd></div><div><dt>Per rack</dt><dd>3</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-speed">See the week</button>
+          <div class="more" id="wk-speed" role="region" aria-label="Bar Speed week" hidden>Mon squat 6x3 at 70 percent · Wed bench 6x3 · Fri deadlift 5x2 · Each rep timed, drop set when speed falls below 0.6 m/s.</div>
+        </article>
+
+        <article class="prog fat" data-cat="fat">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Fat loss</p>
+          <h3>Sled &amp; Sweat</h3>
+          <p>Forty-minute circuits on the turf: sled push, carries, rower intervals and a finisher on the cold-plunge timer.</p>
+          <dl><div><dt>Weeks</dt><dd>6</dd></div><div><dt>Days</dt><dd>5</dd></div><div><dt>Per class</dt><dd>10</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-sled">See the week</button>
+          <div class="more" id="wk-sled" role="region" aria-label="Sled and Sweat week" hidden>Mon sled 8x20 m · Tue carries 4x40 m · Wed rest · Thu rower 10x250 m · Fri full circuit · Sat walk and mobility.</div>
+        </article>
+
+        <article class="prog fat" data-cat="fat">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Fat loss</p>
+          <h3>Metabolic 45</h3>
+          <p>Forty-five minutes of barbell complexes and kettlebell flows, rated on a heart-rate band. Built for people who train at 06:00.</p>
+          <dl><div><dt>Weeks</dt><dd>8</dd></div><div><dt>Days</dt><dd>4</dd></div><div><dt>Per class</dt><dd>12</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-meta">See the week</button>
+          <div class="more" id="wk-meta" role="region" aria-label="Metabolic 45 week" hidden>Mon complex A · Tue kettlebell flow · Thu complex B · Sat 20-minute finisher and a weigh-in.</div>
+        </article>
+
+        <article class="prog mobility" data-cat="mobility">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Mobility</p>
+          <h3>Joint Shop</h3>
+          <p>Hips, shoulders and ankles, with loaded end-range holds. Ideal before a heavy block or after a long week at a desk.</p>
+          <dl><div><dt>Weeks</dt><dd>4</dd></div><div><dt>Days</dt><dd>3</dd></div><div><dt>Per class</dt><dd>8</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-joint">See the week</button>
+          <div class="more" id="wk-joint" role="region" aria-label="Joint Shop week" hidden>Mon hip CARs and goblet squat holds · Wed shoulder end-range · Fri ankle and calf loading · 25 minutes each.</div>
+        </article>
+
+        <article class="prog mobility" data-cat="mobility">
+          <div class="bar-top" aria-hidden="true"></div>
+          <p class="cat">Mobility</p>
+          <h3>Cold Hands</h3>
+          <p>Breath work, slow tempo stretching and a 3-minute plunge at 8 C. The lightest program here and the one most people repeat.</p>
+          <dl><div><dt>Weeks</dt><dd>6</dd></div><div><dt>Days</dt><dd>2</dd></div><div><dt>Per class</dt><dd>6</dd></div></dl>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="wk-cold" >See the week</button>
+          <div class="more" id="wk-cold" role="region" aria-label="Cold Hands week" hidden>Tue 40-minute flow and breath work · Sat plunge bay session, 3 minutes in, 2 minutes out, 3 rounds.</div>
+        </article>
+      </div>
+      <p class="empty-note" id="prog-empty" hidden>Nothing here yet. Choose All.</p>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="red" aria-labelledby="fit-title" style="padding-top:60px">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="kicker">Not sure yet</p>
+        <h2 id="fit-title" class="h2">TWO MINUTES<br><span class="outline">WITH A COACH.</span></h2>
+        <p class="lede">Tell a coach your goal and your weekly time. They will reply within one working day with a program, a start date and a first session time.</p>
+      </div>
+      <ul class="sched rv" data-d="120" aria-label="Coach matching steps">
+        <li><time>01</time><b>Send your goal</b><span>Two sentences are enough</span></li>
+        <li><time>02</time><b>Coach call, 10 minutes</b><span>Mon to Fri, 07:00 to 19:00</span></li>
+        <li><time>03</time><b>Pick a block</b><span>Four starts a month</span></li>
+        <li><time>04</time><b>Session one</b><span>Booked at the rack you choose</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<div class="hazard" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><b>IRONWORKS</b><p>14 Foundry Row, Harbor District. Open 05:30 to 22:30, 24/7 access for members.</p></div>
+    <ul><li>hello@ironworks.example</li><li>Fictional address and contact</li></ul>
+    <ul><li><a href="programs.html">Programs</a></li><li><a href="builder.html">Plate loader</a></li><li><a href="join.html">Join</a></li></ul>
+  </div>
+  <div class="wrap"><p class="fine">Ironworks is a fictional concept created as a design demo. No real gym, brand or person is depicted.</p></div>
+</footer>
+<script src="../shared.js"></script>
+<script src="ironworks.js"></script>
+</body>
+</html>

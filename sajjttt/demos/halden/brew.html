@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden | Pour-over brew timer (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A pour-over guide with a live timer: 18 g of coffee, 270 g of water, five timed stages in 3 minutes 30 seconds.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="halden.css">
+</head>
+<body data-page="brew">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional coffee roastery</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="index.html" aria-label="Halden Coffee, home">
+    <svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1C21 1 25 9 25 17s-4 16-12 16S1 25 1 17 5 1 13 1z" fill="currentColor"/><path d="M13 4c-3 7 3 12 0 26" fill="none" stroke="#f2e8d5" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Halden</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="shop.html">Shop</a>
+    <a href="brew.html" aria-current="page">Brew guide</a>
+    <a href="index.html#origins">Origins</a>
+    <a href="index.html#subscribe">Subscribe</a>
+    <a href="index.html#faq">Help</a>
+  </nav>
+  <button class="cart-btn" type="button" data-open-cart aria-controls="cart" aria-expanded="false">
+    <span class="cart-label">Bag</span><span class="cart-count" data-cart-count>0</span>
+  </button>
+  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu" data-burger>
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="scrim" data-scrim></div>
+<aside class="cart" id="cart" aria-labelledby="cart-title" inert>
+  <div class="cart-head">
+    <h2 id="cart-title">Your bag</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close bag"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="ship">
+    <p data-ship-msg>Free shipping at €30.00.</p>
+    <div class="ship-track" role="presentation"><i data-ship-bar></i></div>
+  </div>
+  <ul class="cart-lines" data-cart-lines></ul>
+  <div class="cart-empty" data-cart-empty>
+    <h3 class="h3">Your bag is empty.</h3>
+    <p>Start with Fjord Morning. It tastes like bergamot and peach, and it is roasted on Tuesday.</p>
+  </div>
+  <form class="cart-foot" data-demo data-sent="Demo only. Nothing was sent.">
+    <div class="sub"><span>Subtotal</span><b data-cart-sub>€0.00</b></div>
+    <p class="fine">Shipping is calculated at checkout. Roasted within 48 hours of dispatch.</p>
+    <button class="btn btn-primary" type="submit" data-checkout disabled>Checkout</button>
+  </form>
+</aside>
+
+<main id="main">
+  <section class="wrap page-hero" aria-labelledby="brew-title" style="padding-bottom:var(--s4)">
+    <p class="eyebrow">Pour-over · 18 g to 270 g</p>
+    <h1 class="display" id="brew-title">3:30 for <em>one</em> perfect cup.</h1>
+    <p class="lede">Start the timer, pour when the ring tells you to, and stop when it says done. Tap any stage to jump to it.</p>
+  </section>
+
+  <section class="wrap brew-grid section--tight" aria-labelledby="timer-title" style="padding-top:0">
+    <div class="timer" data-timer>
+      <h2 class="visually-hidden" id="timer-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Brew timer</h2>
+      <div class="ring-wrap" data-ring-wrap>
+        <svg viewBox="0 0 300 300" aria-hidden="true">
+          <circle class="t-track" cx="150" cy="150" r="130"/>
+          <circle class="t-bar" cx="150" cy="150" r="130" stroke-dasharray="816.81" stroke-dashoffset="0" data-ring/>
+        </svg>
+        <div class="ring-center" aria-live="polite">
+          <span class="count" data-count-down>0:40</span>
+          <span class="stage-name" data-stage-name>Ready</span>
+          <p class="stage-note" data-stage-note>Press start. Weigh 18 g of ground coffee into the cone.</p>
+        </div>
+      </div>
+      <div class="timer-ctl">
+        <button class="btn btn-primary" type="button" data-start aria-pressed="false">Start</button>
+        <button class="btn btn-ghost" type="button" data-reset>Reset</button>
+      </div>
+      <p class="clock-line" aria-live="off">Total <span data-clock>0:00</span> / 3:30</p>
+    </div>
+
+    <div class="recipe">
+      <div class="dose" role="group" aria-label="Dose">
+        <span class="eyebrow">Dose</span>
+        <button class="icon-btn" type="button" data-dose="-1" aria-label="One gram less">−</button>
+        <output data-dose-out aria-live="polite">18 g</output>
+        <button class="icon-btn" type="button" data-dose="1" aria-label="One gram more">+</button>
+        <span class="small">Ratio 1 : 15 · water <b data-water>270 g</b></span>
+      </div>
+
+      <div class="recipe-card">
+        <div><b>18 g</b><span>Medium-fine grind, like table salt</span></div>
+        <div><b data-water-big>270 g</b><span>Water at 94 °C, filtered</span></div>
+        <div><b>3:30</b><span>Total, bloom to drawdown</span></div>
+      </div>
+
+      <ol class="stages" data-stages aria-label="Brew stages"></ol>
+      <p class="small">Stage targets are cumulative water weight on the scale. Keep the kettle spout low and the pour steady.</p>
+    </div>
+  </section>
+
+  <section class="section" data-theme="pine" aria-labelledby="grind-title">
+    <div class="wrap split-head">
+      <div class="rv">
+        <p class="eyebrow">Grind guide</p>
+        <h2 class="h2" id="grind-title">Coarser for <em>slower</em>, finer for faster.</h2>
+      </div>
+      <p class="lede rv" data-d="120">If your cup tastes sour and thin, grind finer. If it tastes bitter and dry, grind coarser. Change one thing at a time.</p>
+    </div>
+    <div class="wrap" style="margin-top:var(--s5)">
+      <table class="grind-table rv">
+        <caption class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Grind size by brew method</caption>
+        <thead><tr><th scope="col">Size</th><th scope="col">Method</th><th scope="col">Drawdown</th><th scope="col">Feel</th></tr></thead>
+        <tbody>
+          <tr><td>Fine</td><td>Espresso, plunger brewer</td><td>25 to 30 s</td><td>Heavy, syrupy</td></tr>
+          <tr><td>Medium-fine</td><td>Pour-over, V60, Kalita</td><td>2:45 to 3:15</td><td>Clean, sweet</td></tr>
+          <tr><td>Medium</td><td>Drip machine, Chemex</td><td>4:00 to 5:00</td><td>Round, balanced</td></tr>
+          <tr><td>Coarse</td><td>French press, cold brew</td><td>4:00 min steep</td><td>Full, chocolatey</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2>Fresh coffee on Tuesdays, <em style="color:#e9896f">by email on Monday.</em></h2>
+      <form class="foot-form" data-demo data-sent="Demo only. Nothing was sent.">
+        <div class="field"><label for="news-email">Roast notes, once a week</label><input id="news-email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </div>
+    <div class="foot-cols">
+      <nav aria-label="Footer">
+        <h3>Shop</h3>
+        <ul><li><a href="shop.html">All coffees</a></li><li><a href="product.html?id=kiln-night">Kiln Night</a></li><li><a href="product.html?id=low-sun">Low Sun</a></li></ul>
+      </nav>
+      <nav aria-label="Learn">
+        <h3>Learn</h3>
+        <ul><li><a href="brew.html">Pour-over timer</a></li><li><a href="index.html#origins">How we roast</a></li><li><a href="index.html#faq">Help</a></li></ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <p style="color:#d6c3a5">Unit 4, Kiln Yard, Halden<br>hello@halden.example</p>
+      </div>
+    </div>
+    <p class="foot-fine"><span>Halden Coffee is a fictional concept created as a design demo.</span><span>© 2026 Halden Coffee Ltd (fictional)</span></p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="halden.js"></script>
+</body>
+</html>

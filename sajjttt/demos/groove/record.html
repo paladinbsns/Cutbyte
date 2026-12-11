@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Lab | Record of the week (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="groove.css">
+</head>
+<body data-page="record">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional record store</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Groove Lab home"><span class="mini" aria-hidden="true"></span>Groove Lab</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="crate.html">The crate</a>
+      <a href="record.html" aria-current="page">Record of the week</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+    <div class="head-right">
+      <button class="bag-btn" type="button" aria-expanded="false" aria-controls="bag-pop">Bag <span class="bag-count">0</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+  <div class="bag-pop" id="bag-pop" hidden>
+    <p class="bag-title">Your bag</p>
+    <ul class="bag-list" id="bag-list"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <a class="btn primary" href="visit.html">Pick up in store</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero rec-hero" data-theme="brown" aria-labelledby="rec-t">
+    <div class="wrap rec-grid">
+      <div class="deck-col">
+        <div class="deck" id="deck">
+          <div class="platter">
+            <span class="label" data-cover="current"></span>
+          </div>
+          <svg class="armsvg" viewBox="0 0 520 520" aria-hidden="true" focusable="false">
+            <g class="armg">
+              <line x1="460" y1="40" x2="460" y2="318" stroke="#d9d0c2" stroke-width="10" stroke-linecap="round"/>
+              <rect x="446" y="308" width="30" height="46" rx="4" fill="#f26b21" stroke="#fbeedb" stroke-width="3"/>
+              <circle cx="460" cy="40" r="28" fill="#fbeedb"/>
+              <circle cx="460" cy="40" r="11" fill="#f2b134"/>
+            </g>
+          </svg>
+        </div>
+        <div class="deck-ctrl">
+          <button class="btn primary" id="play" type="button" aria-pressed="false">Spin the loop</button>
+          <button class="btn ghost" id="stop" type="button">Stop</button>
+          <button class="btn ghost" id="mute" type="button" aria-pressed="false">Mute</button>
+          <label class="vol"><span>Volume</span><input id="vol" type="range" min="0" max="100" value="60"></label>
+          <div class="beats" id="beats" aria-hidden="true"></div>
+          <p class="status" id="status" aria-live="polite">Stopped. Press Spin to hear the 8-second loop.</p>
+        </div>
+      </div>
+
+      <div class="rec-info">
+        <span class="eyebrow" id="rec-eyebrow">Record of the week · Funk · 1974</span>
+        <h1 class="title" id="rec-t">Hot Tar Sunset</h1>
+        <p class="artist" id="rec-artist">The Lantern Brothers</p>
+        <p class="lede" id="blurb">Recorded in one weekend in a converted bowling alley.</p>
+        <div class="buy">
+          <p class="price" id="price">$24</p>
+          <button class="btn primary" id="add" type="button" aria-pressed="false">Add to bag</button>
+        </div>
+        <dl class="specs">
+          <div><dt>Label</dt><dd id="s-label">Sunset Pressing</dd></div>
+          <div><dt>Catalogue</dt><dd id="s-cat">GL-014</dd></div>
+          <div><dt>Grade</dt><dd id="s-grade">VG+ sleeve, VG+ vinyl</dd></div>
+          <div><dt>Year and genre</dt><dd><span id="s-year">1974</span>, <span id="s-genre">Funk</span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" data-theme="cream" aria-labelledby="tracks-t">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">Tracklist</p>
+          <h2 id="tracks-t">Both sides</h2>
+        </div>
+      </div>
+      <ol class="tracklist rv" id="tracks"></ol>
+    </div>
+  </section>
+
+  <section class="band" data-theme="teal" aria-labelledby="notes-t">
+    <div class="wrap two-col">
+      <div class="rv">
+        <p class="eyebrow">Read the back of the sleeve</p>
+        <h2 id="notes-t">The fine print</h2>
+        <p class="lede">Three panels from the record card. Open one to read it.</p>
+      </div>
+      <div class="rv" data-d="120" id="notes"></div>
+    </div>
+  </section>
+
+  <section class="band" data-theme="mustard" aria-labelledby="pairs-t">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">Keep digging</p>
+          <h2 id="pairs-t">Pairs well with</h2>
+        </div>
+      </div>
+      <div class="pairs" id="pairs"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo logo-lg">Groove Lab</p>
+      <p>418 Alder Street, Pelham Row<br>hello@groovelab.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crate.html">The crate</a></li>
+        <li><a href="record.html">Record of the week</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p>Tue to Fri 11 am to 8 pm<br>Sat 10 am to 9 pm · Sun 12 to 6 pm<br>Closed Mondays for cleaning</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="fine">Groove Lab is a fictional concept created as a design demo. No real store, records, artists or people are represented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="groove.js"></script>
+</body>
+</html>

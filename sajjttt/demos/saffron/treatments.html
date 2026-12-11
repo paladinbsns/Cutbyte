@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Spa | Treatment menu (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="The Saffron Spa treatment menu: six rituals, each with its length and price. Concept website.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="saffron.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-theme="cream">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional wellness spa</span> ← Portfolio</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 29V13"/><path d="M16 14c-1-5-6-8-10-9 1 5 4 9 10 9z"/><path d="M16 14c1-5 6-8 10-9-1 5-4 9-10 9z"/><path d="M16 18c-2-3-6-4-8-3 2 3 4 4 8 3z"/><path d="M16 18c2-3 6-4 8-3-2 3-4 4-8 3z"/></g></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <a class="brand" href="index.html" aria-label="Saffron Spa, home"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="treatments.html" aria-current="page">Treatments</a>
+    <a href="ritual.html">Ritual</a>
+    <a href="book.html">Book</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer" aria-label="Mobile menu">
+  <a href="index.html">Home</a>
+  <a href="treatments.html" aria-current="page">Treatments</a>
+  <a href="ritual.html">Ritual</a>
+  <a href="book.html">Book</a>
+  <p class="small">Harrowmere · hello@saffron.example</p>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="ph" data-theme="cream" aria-labelledby="menu-title">
+    <div class="ph-orb" aria-hidden="true"></div>
+    <span class="eyebrow rv">Treatment menu · prices include robes and tea</span>
+    <h1 id="menu-title" class="rv" data-d="150">Six rituals, <em>priced</em> plainly.</h1>
+    <p class="lede rv" data-d="300">Choose a category, then a length. Every price below is the price you will pay, with no booking fee and no surprise add-ons. Gift cards are sent by email within the hour.</p>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" data-theme="sand" aria-labelledby="list-title">
+    <div class="wrap">
+      <h2 id="list-title" class="visually-hidden">Treatments</h2>
+      <div class="tabs rv" role="tablist" aria-label="Filter treatments by category">
+        <button class="tab" type="button" role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0">All</button>
+        <button class="tab" type="button" role="tab" id="tab-face" data-filter="face" aria-selected="false" tabindex="-1">Face and scalp</button>
+        <button class="tab" type="button" role="tab" id="tab-body" data-filter="body" aria-selected="false" tabindex="-1">Body</button>
+        <button class="tab" type="button" role="tab" id="tab-ritual" data-filter="ritual" aria-selected="false" tabindex="-1">Breath and ritual</button>
+      </div>
+      <p class="small rv" data-count-label aria-live="polite" data-d="100">Showing 6 of 6 treatments</p>
+
+      <ul class="menu">
+        <li class="t-row rv" id="gold-facial" data-cat="face">
+          <div>
+            <span class="cat">Face · botanical</span>
+            <h3>Saffron Gold Facial</h3>
+            <p>Cold-pressed saffron serum, a warm gold mask and a twelve-minute scalp massage. Skin looks rested before you stand. Ines Calloway mixes the serum by hand each morning.</p>
+            <div class="durs" role="group" aria-label="Length for Saffron Gold Facial">
+              <button class="dur" type="button" data-mins="60" data-price="$190" aria-pressed="true">60 min</button>
+              <button class="dur" type="button" data-mins="90" data-price="$260" aria-pressed="false">90 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky"></div><div class="hill b"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$190</span><small>60 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=gold-facial&amp;mins=60" data-book>Book this ritual</a>
+          </div>
+        </li>
+
+        <li class="t-row rv" id="sandalwood" data-cat="body">
+          <div>
+            <span class="cat">Body · deep tissue</span>
+            <h3>Sandalwood Deep Tissue</h3>
+            <p>Slow pressure along the long muscles, with warm sandalwood oil poured by hand. Built for people who carry their week in their shoulders. Marek Doyle works without music.</p>
+            <div class="durs" role="group" aria-label="Length for Sandalwood Deep Tissue">
+              <button class="dur" type="button" data-mins="60" data-price="$160" aria-pressed="true">60 min</button>
+              <button class="dur" type="button" data-mins="90" data-price="$230" aria-pressed="false">90 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky" style="background:linear-gradient(180deg,#e9cfa6,#b98457 55%,#6e4630)"></div><div class="hill"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$160</span><small>60 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=sandalwood&amp;mins=60" data-book>Book this ritual</a>
+          </div>
+        </li>
+
+        <li class="t-row rv" id="breath-hour" data-cat="ritual">
+          <div>
+            <span class="cat">Breath · ritual</span>
+            <h3>The Breath Hour</h3>
+            <p>A guided breathing practice with Ada Mori, followed by a hand and forearm ritual in warm sesame. The first session of the week is the one most guests remember.</p>
+            <div class="durs" role="group" aria-label="Length for The Breath Hour">
+              <button class="dur" type="button" data-mins="60" data-price="$140" aria-pressed="true">60 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky" style="background:linear-gradient(180deg,#f6e7c8,#e8a33d 60%,#b5603f)"></div><div class="sun" style="top:30%;width:40%"></div><div class="hill"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$140</span><small>60 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=breath-hour&amp;mins=60" data-book>Book this ritual</a>
+          </div>
+        </li>
+
+        <li class="t-row rv" id="hot-stone" data-cat="body">
+          <div>
+            <span class="cat">Body · warm stone</span>
+            <h3>Terracotta Hot Stone</h3>
+            <p>Smooth river stones warmed in clay, glided along the spine and held in the palms. A quiet treatment for a racing mind, with the stones kept at 48 degrees throughout.</p>
+            <div class="durs" role="group" aria-label="Length for Terracotta Hot Stone">
+              <button class="dur" type="button" data-mins="60" data-price="$150" aria-pressed="true">60 min</button>
+              <button class="dur" type="button" data-mins="90" data-price="$210" aria-pressed="false">90 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky" style="background:linear-gradient(180deg,#f0d5b8,#b5603f 60%,#7a3a24)"></div><div class="hill b"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$150</span><small>60 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=hot-stone&amp;mins=60" data-book>Book this ritual</a>
+          </div>
+        </li>
+
+        <li class="t-row rv" id="scalp-ritual" data-cat="face">
+          <div>
+            <span class="cat">Scalp · saffron oil</span>
+            <h3>Saffron Scalp Ritual</h3>
+            <p>A warm oil is worked from the crown to the nape, followed by a steam towel and a slow comb-through. Best added to any facial, or booked alone on a heavy week.</p>
+            <div class="durs" role="group" aria-label="Length for Saffron Scalp Ritual">
+              <button class="dur" type="button" data-mins="45" data-price="$95" aria-pressed="true">45 min</button>
+              <button class="dur" type="button" data-mins="60" data-price="$120" aria-pressed="false">60 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky" style="background:linear-gradient(180deg,#f7e9d2,#e8a33d 70%,#c98a2f)"></div><div class="hill"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$95</span><small>45 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=scalp-ritual&amp;mins=45" data-book>Book this ritual</a>
+          </div>
+        </li>
+
+        <li class="t-row rv" id="saffron-day" data-cat="ritual">
+          <div>
+            <span class="cat">Full day · all rituals</span>
+            <h3>The Saffron Day</h3>
+            <p>Two hours of gold facial, sandalwood and a closing tea in the garden. Booked by appointment only, with a therapist held for the full afternoon.</p>
+            <div class="durs" role="group" aria-label="Length for The Saffron Day">
+              <button class="dur" type="button" data-mins="120" data-price="$340" aria-pressed="true">120 min</button>
+            </div>
+          </div>
+          <div class="glyph" aria-hidden="true"><div class="sky"></div><div class="sun" style="top:34%;width:44%"></div><div class="hill b"></div></div>
+          <div class="act">
+            <p class="t-price"><span class="amount">$340</span><small>120 minutes</small></p>
+            <a class="btn btn-solid" href="book.html?treatment=saffron-day&amp;mins=120" data-book>Book this ritual</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HOW A SESSION RUNS -->
+  <section class="section" data-theme="brown" aria-labelledby="flow-title">
+    <div class="wrap treat-note">
+      <div>
+        <span class="eyebrow rv">How a session runs</span>
+        <h2 id="flow-title" class="rv" data-d="100">Ten minutes of silence, <em>then</em> the work</h2>
+        <p class="rv" data-d="180">Every treatment opens with ten minutes of quiet on the couch, a breath with your therapist and a question about where you are holding tension. The clock starts after that, not before.</p>
+      </div>
+      <dl class="facts rv" data-d="240">
+        <div><dt>Arrival</dt><dd>Ten minutes before your time</dd></div>
+        <div><dt>Cancellation</dt><dd>Free up to 24 hours before</dd></div>
+        <div><dt>Robes and slippers</dt><dd>Provided, always</dd></div>
+        <div><dt>Gift cards</dt><dd>Sent by email, any amount from $50</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" data-theme="cream" aria-labelledby="cta-title">
+    <div class="wrap" style="display:grid;gap:28px;justify-items:start">
+      <span class="eyebrow rv">Next step</span>
+      <h2 id="cta-title" class="rv" data-d="100">Choose a ritual, then <em>a time</em></h2>
+      <div class="cta rv" data-d="200" style="margin-top:0"><a class="btn btn-solid" href="book.html">Start a booking</a><a class="btn" href="ritual.html">Try the breath guide first</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Saffron Spa</a><p class="small" style="margin-top:14px;max-width:24em">A wellness house for slow hours in Harrowmere.</p></div>
+    <nav aria-label="Footer, site"><h4>Explore</h4><ul><li><a href="treatments.html">Treatments</a></li><li><a href="ritual.html">The breath guide</a></li><li><a href="book.html">Book</a></li></ul></nav>
+    <div><h4>Contact</h4><ul><li><a href="mailto:hello@saffron.example">hello@saffron.example</a></li><li>14 Quill Lane</li></ul></div>
+    <div><h4>Follow</h4><ul><li><a href="#top">Back to top</a></li><li>Gift cards by email</li></ul></div>
+  </div>
+  <p class="fine">Saffron Spa is a fictional concept created as a design demo. No real business, person or address is represented.</p>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="saffron.js"></script>
+</body>
+</html>

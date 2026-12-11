@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Kite Learning | Lesson library (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="kite.css">
+</head>
+<body data-theme="sky">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional children's learning app</span> ← Portfolio</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Kite Learning home">
+      <svg viewBox="0 0 200 240" aria-hidden="true"><path d="M100 10 L15 95 L100 95Z" fill="#ffd23f"/><path d="M100 10 L185 95 L100 95Z" fill="#ff6fa5"/><path d="M15 95 L100 95 L100 190Z" fill="#4cc9ff"/><path d="M185 95 L100 95 L100 190Z" fill="#5bd66b"/><path d="M100 10 L185 95 L100 190 L15 95Z" fill="none" stroke="#1a1a40" stroke-width="12" stroke-linejoin="round"/></svg>
+      <span>Kite Learning</span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr">Menu</span></button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="lessons.html" aria-current="page">Lessons</a>
+      <a href="play.html">Play</a>
+      <a href="parents.html">Parents</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="sec page-hero" data-theme="sky" aria-labelledby="lib-h">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rv">240 lessons · 12 minutes each</span>
+      <h1 id="lib-h" class="rv" data-d="80">Every lesson is a <span class="hl">tiny adventure.</span></h1>
+      <p class="lead rv" data-d="160">Pick a subject, tap start, and watch the rings fill. Three stars mean a lesson is mastered, and every finished lesson earns a sticker.</p>
+    </div>
+    <div class="card quest rv" data-d="200" aria-labelledby="quest-h">
+      <div>
+        <h2 id="quest-h" style="font-size:clamp(1.6rem,3vw,2.1rem);margin:0">Daily quest</h2>
+        <p style="margin:6px 0 0"><span id="quest-text">Finish 3 lessons today</span></p>
+        <div class="quest-bar" role="progressbar" aria-label="Daily quest progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="quest-bar"><i id="quest-fill"></i></div>
+      </div>
+      <div style="text-align:center"><span class="hud-item" style="display:inline-flex;min-width:96px"><small>Stickers</small><strong id="sticker-count">0/6</strong></span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stickers" id="stickers" aria-label="Sticker book"></div>
+  </div>
+</section>
+
+<section class="sec" data-theme="sun" aria-labelledby="grid-h">
+  <div class="wrap">
+    <h2 id="grid-h" class="sr">Lessons</h2>
+    <div class="tabs" role="tablist" aria-label="Subjects" id="tabs">
+      <button class="tab" role="tab" type="button" id="t-all" aria-selected="true" aria-controls="lessons" data-f="all">All</button>
+      <button class="tab" role="tab" type="button" id="t-numbers" aria-selected="false" aria-controls="lessons" data-f="numbers" tabindex="-1">Numbers</button>
+      <button class="tab" role="tab" type="button" id="t-letters" aria-selected="false" aria-controls="lessons" data-f="letters" tabindex="-1">Letters</button>
+      <button class="tab" role="tab" type="button" id="t-shapes" aria-selected="false" aria-controls="lessons" data-f="shapes" tabindex="-1">Shapes</button>
+      <button class="tab" role="tab" type="button" id="t-time" aria-selected="false" aria-controls="lessons" data-f="time" tabindex="-1">Time</button>
+    </div>
+    <div class="lessons" id="lessons" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="index.html" style="color:var(--cream)">Kite Learning</a>
+      <p>Lessons for ages 3 to 8, built by a small team in Maple Hill. 12 Kestrel Lane (fictional address).</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="play.html">Balloon Math</a></li>
+        <li><a href="parents.html">Pricing and safety</a></li>
+      </ul>
+    </nav>
+    <div>
+      <ul>
+        <li><a href="mailto:hello@kite.example">hello@kite.example</a></li>
+        <li>Replies within one school day</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><small>Kite Learning is a fictional concept created as a design demo. All names, people and figures are invented.</small></div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="kite.js"></script>
+</body>
+</html>

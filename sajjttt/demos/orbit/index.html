@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit | Crypto dashboard (concept)</title>
+<meta name="description" content="Orbit is a fictional crypto dashboard concept: live markets, portfolio and security in one terminal.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="orbit.css">
+</head>
+<body data-page="home">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional crypto dashboard</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html" aria-label="Orbit home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+      Orbit
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="markets.html">Markets</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="security.html">Security</a>
+      <a class="btn btn-accent hdr-cta" href="markets.html">Open terminal</a>
+    </nav>
+    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span>Terminal v4.2 · 20 assets live</p>
+        <h1 id="hero-title">
+          <span class="hl"><span style="--d:0ms">Every market.</span></span>
+          <span class="hl"><span style="--d:140ms">One orbit.</span></span>
+        </h1>
+        <p class="lead">Orbit streams 20 assets, three venues and your whole portfolio into one terminal. Prices refresh every 120 milliseconds, and the book never drops a tick.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="markets.html">Open the live markets <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="security.html">How we secure funds</a>
+        </div>
+        <div class="meta-row">
+          <div><b>38 ms</b>Median tick latency</div>
+          <div><b>99.99%</b>Uptime, last 12 months</div>
+          <div><b>0</b>Lost ticks in 2026</div>
+        </div>
+      </div>
+
+      <div class="orbit" data-orbit aria-label="Orbit diagram: twenty assets circling a core. Hover or tap a planet to read it.">
+        <canvas aria-hidden="true"></canvas>
+        <div class="orbit-read" aria-live="off" id="orbit-read"><b>Nimbus · NMB</b>$4,120.50 · 24h <span class="up">+1.24%</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="Live prices">
+    <div class="ticker-track">
+      <div class="ticker-group" data-ticker>
+        <span class="tk"><b>NMB</b><span data-tk="NMB">4,120.50</span><span class="chg up" data-tc="NMB">+1.24%</span></span>
+        <span class="tk"><b>HLX</b><span data-tk="HLX">218.40</span><span class="chg down" data-tc="HLX">-0.62%</span></span>
+        <span class="tk"><b>QSR</b><span data-tk="QSR">96.12</span><span class="chg up" data-tc="QSR">+2.08%</span></span>
+        <span class="tk"><b>AURA</b><span data-tk="AURA">1.840</span><span class="chg up" data-tc="AURA">+0.44%</span></span>
+        <span class="tk"><b>VLT</b><span data-tk="VLT">14.72</span><span class="chg down" data-tc="VLT">-1.10%</span></span>
+        <span class="tk"><b>PRSM</b><span data-tk="PRSM">38.90</span><span class="chg up" data-tc="PRSM">+0.91%</span></span>
+        <span class="tk"><b>MRQ</b><span data-tk="MRQ">512.80</span><span class="chg up" data-tc="MRQ">+0.27%</span></span>
+        <span class="tk"><b>SNW</b><span data-tk="SNW">0.0472</span><span class="chg down" data-tc="SNW">-2.31%</span></span>
+        <span class="tk"><b>CDR</b><span data-tk="CDR">61.25</span><span class="chg up" data-tc="CDR">+0.58%</span></span>
+        <span class="tk"><b>MOSS</b><span data-tk="MOSS">0.0716</span><span class="chg up" data-tc="MOSS">+3.02%</span></span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="tk"><b>NMB</b><span data-tk="NMB">4,120.50</span><span class="chg up" data-tc="NMB">+1.24%</span></span>
+        <span class="tk"><b>HLX</b><span data-tk="HLX">218.40</span><span class="chg down" data-tc="HLX">-0.62%</span></span>
+        <span class="tk"><b>QSR</b><span data-tk="QSR">96.12</span><span class="chg up" data-tc="QSR">+2.08%</span></span>
+        <span class="tk"><b>AURA</b><span data-tk="AURA">1.840</span><span class="chg up" data-tc="AURA">+0.44%</span></span>
+        <span class="tk"><b>VLT</b><span data-tk="VLT">14.72</span><span class="chg down" data-tc="VLT">-1.10%</span></span>
+        <span class="tk"><b>PRSM</b><span data-tk="PRSM">38.90</span><span class="chg up" data-tc="PRSM">+0.91%</span></span>
+        <span class="tk"><b>MRQ</b><span data-tk="MRQ">512.80</span><span class="chg up" data-tc="MRQ">+0.27%</span></span>
+        <span class="tk"><b>SNW</b><span data-tk="SNW">0.0472</span><span class="chg down" data-tc="SNW">-2.31%</span></span>
+        <span class="tk"><b>CDR</b><span data-tk="CDR">61.25</span><span class="chg up" data-tc="CDR">+0.58%</span></span>
+        <span class="tk"><b>MOSS</b><span data-tk="MOSS">0.0716</span><span class="chg up" data-tc="MOSS">+3.02%</span></span>
+      </div>
+    </div>
+  </div>
+
+  <section class="stats" aria-label="Key numbers">
+    <div class="stat rv"><b><span data-count="20">20</span></b><span>Simulated assets in the demo</span></div>
+    <div class="stat rv" data-d="100"><b><span data-count="500">500</span> ms</b><span>Stale-quote cutoff</span></div>
+    <div class="stat rv" data-d="200"><b><span data-count="3">3</span></b><span>Venues merged into one book</span></div>
+    <div class="stat rv" data-d="300"><b><span data-count="120">120</span> ms</b><span>Price refresh</span></div>
+  </section>
+
+  <section class="sec" aria-labelledby="features-title" data-theme="cyan">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow"><span class="live-dot"></span>What you get</p>
+        <h2 id="features-title">Built for people who watch the tape all day.</h2>
+        <p class="lead">Every number on screen is live, every change is explained, and nothing moves without a reason you can see.</p>
+      </div>
+      <div class="bento">
+        <article class="card b-big rv glow-card" data-d="0">
+          <h3>Live tape, flash-coded</h3>
+          <p>Each price cell flashes green on an uptick and red on a downtick, so you read motion before you read the number. The 24-hour change re-bases every 30 seconds, not once a day.</p>
+          <div class="bars" aria-hidden="true">
+            <i style="--h:.42;--i:0"></i><i style="--h:.58;--i:1"></i><i style="--h:.36;--i:2"></i><i style="--h:.71;--i:3"></i><i style="--h:.5;--i:4"></i><i style="--h:.84;--i:5"></i><i style="--h:.63;--i:6"></i><i style="--h:.92;--i:7"></i><i style="--h:.7;--i:8"></i><i style="--h:.78;--i:9"></i><i style="--h:.55;--i:10"></i><i style="--h:.89;--i:11"></i>
+          </div>
+        </article>
+        <article class="card b-sm rv glow-card" data-d="120">
+          <h3>Sparklines on every row</h3>
+          <p>Seven days of price in a few pixels, drawn on canvas so twenty of them update at once without a stutter.</p>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-row"><span>Helix</span><span class="up">+2.4%</span></div>
+            <div class="mini-row"><span>Moss</span><span class="down">-0.9%</span></div>
+          </div>
+        </article>
+        <article class="card b-sm rv glow-card" data-d="160">
+          <h3>Portfolio at a glance</h3>
+          <p>An allocation donut that tells you what you hold, what it is worth now and how much of the book each position carries.</p>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-row"><span>Nimbus</span><span>38.2%</span></div>
+            <div class="mini-row"><span>Volt</span><span>21.6%</span></div>
+          </div>
+        </article>
+        <article class="card b-big rv glow-card" data-d="200">
+          <h3>Alerts that fire in 38 ms</h3>
+          <p>Set a level, a percentage move or a volume spike. Alerts run on the same stream as the chart, so they fire from the tick that crossed the line, not from a poll that ran a minute later.</p>
+          <div class="cta-row" style="margin-top:var(--s6)">
+            <span class="pill"><i></i>Nimbus above 4,200</span>
+            <span class="pill"><i></i>Snowfall moves 3%</span>
+            <span class="pill"><i></i>Volt volume x2</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="how-title">
+    <div class="wrap how-grid">
+      <div class="how-sticky rv">
+        <p class="eyebrow"><span class="live-dot"></span>How it works</p>
+        <h2 id="how-title" style="margin-top:var(--s4)">Three steps. Ninety seconds.</h2>
+        <p class="lead" style="margin-top:var(--s6)">Connect read-only keys, watch the merged book, then act behind guardrails you configured yourself.</p>
+      </div>
+      <ol class="steps" style="list-style:none;margin:0;padding:0">
+        <li class="step rv">
+          <span class="step-n">01</span>
+          <div><h3>Connect your venues</h3><p>Paste read-only API keys for up to three exchanges. Orbit checks the permissions and rejects any key that can withdraw. Average setup: 90 seconds.</p></div>
+        </li>
+        <li class="step rv" data-d="120">
+          <span class="step-n">02</span>
+          <div><h3>Watch one merged book</h3><p>Bids and asks from every venue collapse into one ladder per asset. Spreads under 0.05% show as a single green line, so arbitrage is obvious at a glance.</p></div>
+        </li>
+        <li class="step rv" data-d="240">
+          <span class="step-n">03</span>
+          <div><h3>Act behind guardrails</h3><p>Orders above your limit need a second confirmation with a hardware key. Daily loss caps lock the terminal at the threshold you chose, not the one we suggest.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="pricing-title" data-theme="lime">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow"><span class="live-dot"></span>Pricing</p>
+        <h2 id="pricing-title">Start free. Upgrade when the market gets loud.</h2>
+      </div>
+      <div class="toggle rv" role="group" aria-label="Billing period">
+        <button type="button" aria-pressed="false" data-billing="month">Monthly</button>
+        <button type="button" aria-pressed="true" data-billing="year">Annual <span class="save">save 17%</span></button>
+      </div>
+      <div class="plans">
+        <article class="card plan rv glow-card">
+          <h3>Starter</h3>
+          <p class="muted">Watch the markets and two venues.</p>
+          <div class="price"><span data-price-m="0" data-price-y="0">$0</span></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>20 assets, 120 ms refresh</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Two connected venues</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>7-day sparklines</li>
+          </ul>
+          <a class="btn btn-ghost" href="markets.html">Start free</a>
+        </article>
+        <article class="card plan featured rv glow-card" data-d="120">
+          <h3>Desk</h3>
+          <p class="muted">For active traders with a portfolio to protect.</p>
+          <div class="price"><span data-price-m="29" data-price-y="24">$24</span><small> /mo</small></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Three venues, one merged book</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Price alerts at 38 ms</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Hardware-key confirmation</li>
+          </ul>
+          <a class="btn btn-accent" href="markets.html">Get Desk</a>
+        </article>
+        <article class="card plan rv glow-card" data-d="240">
+          <h3>Desk Pro</h3>
+          <p class="muted">Teams, audit trails and loss limits.</p>
+          <div class="price"><span data-price-m="179" data-price-y="149">$149</span><small> /mo</small></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Unlimited seats and venues</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Exportable audit log</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Daily loss caps per desk</li>
+          </ul>
+          <a class="btn btn-ghost" href="security.html">Read the security model</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow"><span class="live-dot"></span>Built for the desk</p>
+        <h2 id="voices-title">One book, one tab.</h2>
+      </div>
+      <div class="quotes">
+        <figure class="card rv glow-card" style="margin:0">
+          <blockquote class="quote-text" style="margin:0">Three venues stream into one merged book, and quotes older than 500 ms are dropped.</blockquote>
+          <figcaption class="who"><span class="avatar" style="--h:198">MB</span><span><b>Merged book</b>Every price shows its venue</span></figcaption>
+        </figure>
+        <figure class="card rv glow-card" style="margin:0" data-d="120">
+          <blockquote class="quote-text" style="margin:0">A daily loss cap locks the screen when you reach the limit you set.</blockquote>
+          <figcaption class="who"><span class="avatar" style="--h:262">LC</span><span><b>Loss cap</b>You choose the limit</span></figcaption>
+        </figure>
+        <figure class="card rv glow-card" style="margin:0" data-d="240">
+          <blockquote class="quote-text" style="margin:0">The chart redraws smoothly as prices move, so it is easy to keep open on a second monitor.</blockquote>
+          <figcaption class="who"><span class="avatar" style="--h:70">LC</span><span><b>Live chart</b>Smooth redraws</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow"><span class="live-dot"></span>Questions</p>
+        <h2 id="faq-title">Straight answers.</h2>
+      </div>
+      <div class="faq">
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-1">Do you ever hold my keys?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="faq-1" role="region"><div><p>No. Orbit only asks for read-only keys and refuses any key with withdrawal rights. Trading keys are stored encrypted on your device.</p></div></div>
+        </div>
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-2">Where do the prices come from?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="faq-2" role="region"><div><p>Three venues stream order books directly. Orbit merges them, drops stale quotes older than 500 ms and labels every price with the venue it came from.</p></div></div>
+        </div>
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-3">Is the portfolio view taxed correctly?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="faq-3" role="region"><div><p>Orbit calculates cost basis with FIFO or average cost, whichever you choose, and exports a CSV in the format most tax software reads.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="cta-title" data-theme="cyan">
+    <div class="wrap">
+      <div class="card rv glow-card" style="padding:var(--s12) var(--s6)">
+        <p class="eyebrow"><span class="live-dot"></span>Early access</p>
+        <h2 id="cta-title" style="margin-top:var(--s4);max-width:14ch">Your orbit is ready when you are.</h2>
+        <p class="lead" style="margin-top:var(--s4)">Join the waitlist for the Desk plan. Invites go out in batches of 200 each Thursday at 09:00 UTC.</p>
+        <form data-demo data-sent="Demo only. Nothing was sent." class="form" novalidate>
+          <label for="email">Work email</label>
+          <input class="field" id="email" name="email" type="email" autocomplete="email" placeholder="you@desk.example" required>
+          <button class="btn btn-accent" type="submit">Request invite</button>
+          <p class="form-note">Demo only. Nothing is sent. We never sell email addresses.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--text);padding:0;min-height:0">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+          Orbit
+        </a>
+        <p style="margin-top:var(--s4);max-width:36ch">Orbit Labs, 14 Lattice Row, Nowhere Harbor. hello@orbit.example</p>
+      </div>
+      <nav aria-label="Product">
+        <h4>Product</h4>
+        <a href="markets.html">Markets</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="security.html">Security</a>
+      </nav>
+      <nav aria-label="Company">
+        <h4>Company</h4>
+        <a href="#pricing-title">Pricing</a>
+        <a href="#faq-title">Questions</a>
+        <a href="security.html#audit">Audit log</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="security.html">Risk notice</a>
+        <a href="security.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="ftr-legal">Orbit is a fictional concept created as a design demo. It is not a real product, company or exchange, holds no funds, and shows no real market data. Prices are simulated.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="orbit.js"></script>
+</body>
+</html>

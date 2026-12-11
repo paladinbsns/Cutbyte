@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Observatory | Planetarium website (concept)</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="aurora.css">
+</head>
+<body data-theme="deep">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional planetarium</span> ← Portfolio</a>
+<canvas class="sky" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html"><i aria-hidden="true"></i>Aurora</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <nav class="menu" id="menu" aria-label="Main" hidden>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="planets.html">Planets</a>
+    <a href="shows.html">Shows</a>
+    <a href="visit.html">Visit</a>
+    <a class="menu-cta" href="shows.html#seats">Book a seat · €14</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. Hero: CSS 3D solar system -->
+  <section class="hero" data-theme="deep" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Aurora Observatory · Halverston Ridge</p>
+        <h1 id="hero-title">Look <em>up.</em></h1>
+        <p class="lede">Live shows under a 20-metre dome, telescope nights every clear Friday, and a solar system you can tilt with your hand.</p>
+        <div class="actions">
+          <a class="btn" href="shows.html#seats">Book a show · €14</a>
+          <a class="btn ghost" href="planets.html">Meet the planets</a>
+        </div>
+        <div class="hero-meta mono">
+          <span>Next show 20:30 · Dome A</span>
+          <span>186 seats</span>
+          <span>Open 7 nights a week</span>
+        </div>
+      </div>
+
+      <div class="hero-art rv">
+        <div class="stage" data-scene data-tilt="hero" aria-hidden="true">
+          <div class="cam">
+            <div class="sys">
+              <i class="sun"></i>
+              <div class="orbit" style="--R:120" data-a0="30" data-s="26"><i class="pl" style="--s:16;--c1:#ffd9b0;--c2:#b8683a;--rim:rgba(255,170,110,.35)"></i></div>
+              <div class="orbit" style="--R:170" data-a0="200" data-s="18"><i class="pl" style="--s:24;--c1:#a8f0ff;--c2:#2a78c8;--rim:rgba(120,200,255,.4)"></i></div>
+              <div class="orbit dashed" style="--R:225" data-a0="110" data-s="12"><i class="pl" style="--s:28;--c1:#ffd1a1;--c2:#c9482a;--rim:rgba(255,120,80,.35)"></i></div>
+              <div class="orbit" style="--R:280" data-a0="300" data-s="8"><i class="pl ringed" style="--s:36;--c1:#fff0c4;--c2:#c9953a;--rim:rgba(255,220,150,.3)"></i></div>
+            </div>
+          </div>
+          <div class="hud">
+            <span class="h-a">AZ 214.7°</span>
+            <span class="h-c">Orbits 04</span>
+            <span class="h-b">Alt 38°</span>
+            <span class="h-d">Sun · G2V</span>
+          </div>
+        </div>
+        <div class="scene-note mono"><span>Drag or tilt to move the system</span><span>Scroll to tilt it flat</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Stats -->
+  <section aria-label="Observatory in numbers" data-theme="deep">
+    <div class="wrap stats">
+      <div class="stat rv"><b data-count="20" data-suffix=" m">0</b><span>Dome diameter</span></div>
+      <div class="stat rv" data-d="100"><b data-count="38">0</b><span>Shows every month</span></div>
+      <div class="stat rv" data-d="200"><b data-count="6">0</b><span>Planets in the model</span></div>
+      <div class="stat rv" data-d="300"><b data-count="186">0</b><span>Seats in the dome</span></div>
+    </div>
+  </section>
+
+  <!-- 3. Shows teaser -->
+  <section class="sec" data-theme="aurora" aria-labelledby="tonight-title">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="eyebrow">Tonight under the dome</p>
+          <h2 id="tonight-title" class="rv" style="margin-top:20px">Three shows.<br>One clear sky.</h2>
+        </div>
+        <p class="lede rv" data-d="120">Every show is seated, lights low, and narrated live. Doors open thirty minutes before start. Children under six sit on laps.</p>
+      </div>
+      <div class="show-grid">
+        <article class="card show-card rv">
+          <p class="mono">Dome A · 45 min</p>
+          <p class="show-time" style="margin-top:22px">19:00</p>
+          <h3>Deep Sky Tuesday</h3>
+          <p>A tour of the Milky Way's dust lanes and the nebulae that hide inside them, narrated by our resident astronomer.</p>
+          <div class="show-foot"><span class="price">€12</span><a class="btn ghost" href="shows.html#seats">Choose seats</a></div>
+        </article>
+        <article class="card show-card rv" data-d="120">
+          <p class="mono">Dome A · 45 min</p>
+          <p class="show-time" style="margin-top:22px">20:30</p>
+          <h3>Starfield Live</h3>
+          <p>The ceiling becomes a full 360 degree sky. Flying from the Sun to the edge of the Local Group in forty-five minutes.</p>
+          <div class="show-foot"><span class="price">€14</span><a class="btn" href="shows.html#seats">Book seats</a></div>
+        </article>
+        <article class="card show-card rv" data-d="240">
+          <p class="mono">Telescope deck · 90 min</p>
+          <p class="show-time" style="margin-top:22px">22:00</p>
+          <h3>Telescope Friday</h3>
+          <p>Open deck with our 40 cm reflector, weather permitting. Staff point it at Saturn when the ring tilt is kind.</p>
+          <div class="show-foot"><span class="price">€22</span><a class="btn ghost" href="visit.html">Weather rules</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Planets teaser -->
+  <section class="sec" data-theme="deep" aria-labelledby="scale-title">
+    <div class="wrap">
+      <div class="sec-head split">
+        <div>
+          <p class="eyebrow">Scale, honestly</p>
+          <h2 id="scale-title" class="rv" style="margin-top:20px">Distance from the Sun.</h2>
+        </div>
+        <p class="lede rv" data-d="120">Our model fits on a 20 metre floor. Each bar is the orbit's real radius in astronomical units, so Saturn sits at the far wall.</p>
+      </div>
+      <div class="dist rv" id="dist">
+        <div class="dist-row"><b>Mercury</b><div class="bar" style="--w:4.1%"><i></i></div><output>0.39 AU</output></div>
+        <div class="dist-row"><b>Venus</b><div class="bar" style="--w:7.5%"><i></i></div><output>0.72 AU</output></div>
+        <div class="dist-row"><b>Earth</b><div class="bar" style="--w:10.5%"><i></i></div><output>1.00 AU</output></div>
+        <div class="dist-row"><b>Mars</b><div class="bar" style="--w:15.9%"><i></i></div><output>1.52 AU</output></div>
+        <div class="dist-row"><b>Jupiter</b><div class="bar" style="--w:54.5%"><i></i></div><output>5.20 AU</output></div>
+        <div class="dist-row"><b>Saturn</b><div class="bar" style="--w:100%"><i></i></div><output>9.54 AU</output></div>
+      </div>
+      <div class="actions" style="margin-top:44px"><a class="btn" href="planets.html">Fly to a planet</a></div>
+    </div>
+  </section>
+
+  <!-- 5. Telescope nights timeline -->
+  <section class="sec" data-theme="aurora" aria-labelledby="night-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">A Friday, step by step</p>
+        <h2 id="night-title" class="rv" style="margin-top:20px">Telescope night.</h2>
+      </div>
+      <ol class="tl">
+        <li class="rv"><time>18:30</time><div><h3>Doors and red torches</h3><p>Arrive, choose a bench on the lawn and let your eyes adjust. Red torches only after dark.</p></div></li>
+        <li class="rv" data-d="100"><time>20:30</time><div><h3>Starfield Live</h3><p>Forty-five minutes under the dome, then the lights come up slowly so the dark stays with you.</p></div></li>
+        <li class="rv" data-d="200"><time>21:45</time><div><h3>The 40 cm reflector</h3><p>Opened only when the sky clears. Up to 12 guests per session, booked on the night at the desk.</p></div></li>
+        <li class="rv" data-d="300"><time>23:00</time><div><h3>Last descent</h3><p>The dome closes and the observatory lights go to amber. Walk back down the ridge path with the stars.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. Closing band -->
+  <section class="sec" data-theme="warm" aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="band rv">
+        <p class="eyebrow">Plan the night</p>
+        <h2 id="cta-title" style="margin-top:20px">Bring a clear night.</h2>
+        <p class="lede" style="margin-top:20px">Seats for Starfield Live are €14. Members book 48 hours early and bring one guest for free.</p>
+        <div class="actions"><a class="btn" href="shows.html#seats">Reserve seats</a><a class="btn ghost" href="visit.html">Plan your visit</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h3>Aurora Observatory</h3>
+      <p>A fictional planetarium and telescope deck on Halverston Ridge. Built as a design demo.</p>
+      <small>This is a fictional concept created as a design demo. No real venue, people or bookings exist.</small>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="planets.html">Planets</a></li><li><a href="shows.html">Shows</a></li><li><a href="visit.html">Visit</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:hello@aurora.example">hello@aurora.example</a></li><li>14 Kestrel Hill Road</li><li>Halverston Ridge</li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="aurora.js"></script>
+</body>
+</html>

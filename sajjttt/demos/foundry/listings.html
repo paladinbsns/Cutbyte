@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Listings | Foundry Homes (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="foundry.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional real-estate agency</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Foundry Homes home"><i></i>Foundry</a>
+  <nav class="nav" id="menu" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="listings.html" aria-current="page">Buy</a>
+    <a href="property.html">3D viewer</a>
+    <a href="mortgage.html">Mortgage</a>
+    <a href="index.html#contact">Sell</a>
+    <a class="btn" href="property.html#viewing">Book a viewing</a>
+  </nav>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</header>
+
+<main id="main">
+  <section data-theme="light" class="wrap" aria-labelledby="h-list" style="padding-top:clamp(40px,6vw,80px)">
+    <p class="eyebrow">Ashgrove valley · 10 homes shown</p>
+    <h1 id="h-list" style="font-size:clamp(44px,6.4vw,100px)">Homes you can <em style="font-style:normal;color:var(--copper-ink)">turn</em> before you visit.</h1>
+    <p class="lead" style="margin-top:22px">Filter by price, bedrooms and type. Every listing with a 3D model opens in the viewer. Save the ones you like; they stay on this device.</p>
+
+    <form class="filters" style="margin-top:44px" aria-label="Filter homes" data-nosubmit>
+      <div class="fgroup">
+        <div class="rng-h"><label for="f-price" class="lbl">Maximum price</label><output data-price-out for="f-price">Up to €800,000</output></div>
+        <input id="f-price" type="range" min="250000" max="800000" step="5000" value="800000">
+      </div>
+      <div class="fgroup">
+        <span class="lbl" id="beds-l">Bedrooms</span>
+        <div class="bedchips" role="group" aria-labelledby="beds-l">
+          <button class="chip" type="button" data-beds="0" aria-pressed="true">Any</button>
+          <button class="chip" type="button" data-beds="2" aria-pressed="false">2+</button>
+          <button class="chip" type="button" data-beds="3" aria-pressed="false">3+</button>
+          <button class="chip" type="button" data-beds="4" aria-pressed="false">4+</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label for="f-type" class="lbl">Type</label>
+        <select id="f-type">
+          <option>Any</option><option>House</option><option>Townhouse</option><option>Bungalow</option><option>Apartment</option>
+        </select>
+      </div>
+      <div class="fgroup">
+        <label for="f-sort" class="lbl">Sort by</label>
+        <select id="f-sort" class="sort">
+          <option value="price-asc">Price, low to high</option>
+          <option value="price-desc">Price, high to low</option>
+          <option value="area">Largest first</option>
+          <option value="new">Newest first</option>
+        </select>
+      </div>
+      <button class="btn btn--ghost" type="button" data-reset style="min-height:50px">Reset</button>
+    </form>
+
+    <div class="count">
+      <output data-count-out aria-live="polite">Showing 10 of 10 homes</output>
+      <span class="muted">Saved: <b data-favs>0</b></span>
+    </div>
+
+    <div class="lgrid" data-listings>
+      <div data-grid style="display:contents"></div>
+    </div>
+    <div class="empty" data-empty>No homes match these filters. Try a higher price or fewer bedrooms.</div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="index.html" style="margin:0"><i></i>Foundry</a><p class="muted" style="margin-top:14px;max-width:34ch">Homes drawn before they are built. Ashgrove valley.</p></div>
+      <div><h4>Buy</h4><a href="listings.html">Listings</a><a href="property.html">3D viewer</a><a href="mortgage.html">Mortgage calculator</a></div>
+      <div><h4>Sell</h4><a href="index.html#contact">Free valuation</a><a href="index.html#contact">Plot survey</a></div>
+      <div><h4>Office</h4><a href="index.html#contact">12 Mill Street, Ashgrove</a><a href="index.html#contact">hello@foundry.example</a></div>
+    </div>
+    <small>Foundry Homes is a fictional concept created as a design demo. Names, addresses, prices and people are invented. Nothing here is a real offer.</small>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="foundry.js"></script>
+</body>
+</html>

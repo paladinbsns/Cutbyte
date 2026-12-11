@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AI booking assistant demo | Cutbyte</title>
+  <meta name="description" content="Try an AI assistant that answers clients and books appointments. Pick a business, chat with the bot or simulate a missed call, and watch the owner's calendar fill up.">
+  <meta name="theme-color" content="#05060a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-theme="bots">
+  <a class="skip" href="#main">Skip to content</a>
+  <!--
+    The full-screen version of the demo from the "AI bots for websites" section.
+    Direct links for showing it to a client (language + business):
+      bot.html#en-barber   bot.html#en-dental   bot.html#en-auto
+      bot.html#sr-barber   bot.html#sr-dental   bot.html#sr-auto
+    The demo itself lives in js/bot.js (script) and css/bot.css (look).
+  -->
+  <header class="top solid">
+    <a class="logo" href="index.html" aria-label="Cutbyte, back to the site">
+      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="currentColor" stroke-width="2.400"/><path d="M14 13 7.500 20 14 27" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 13 32.500 20 26 27" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.500 14.500v11l6.500-5.500z" fill="var(--accent)"/></svg>
+      <span>Cutbyte</span>
+    </a>
+    <div class="top-right"><a class="btn btn-small" href="index.html#bots">Back to the site</a></div>
+  </header>
+
+  <main class="wrap botpage" id="main" tabindex="-1">
+    <p class="eyebrow">AI bots for websites</p>
+    <h1>A front desk for your website.</h1>
+    <p class="tagline">Less routine work. One quoted setup. Fewer missed enquiries.</p>
+    <p class="lead">Pick a business, chat with the booking assistant or simulate a missed call, and watch the owner's calendar fill up on its own.</p>
+    <div class="bot-stage">
+      <div data-bot data-bot-hash></div>
+    </div>
+    <p class="bot-note">This is a demo with invented businesses and scripted answers, not a real AI. Nothing you type is sent or stored, so please do not enter real personal data.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div><a class="logo" href="index.html" aria-label="Cutbyte, back to the site"><span>Cutbyte</span></a><p>Websites, AI bots, video editing and coaching.</p></div>
+      <nav aria-label="Footer"><a href="index.html#web">Websites</a><a href="index.html#bots">AI bots</a><a href="index.html#video">Video editing</a><a href="index.html#coaching">First $</a><a href="index.html#faq">Questions</a></nav>
+      <nav aria-label="Contact"><a href="mailto:paladinbsns@gmail.com">paladinbsns@gmail.com</a><a href="tel:+381616573169">+381 61 657 3169</a></nav>
+    </div>
+    <p class="copy wrap">© Cutbyte. All rights reserved.</p>
+  </footer>
+
+  <script src="js/bot.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden | Coffee roasted on Tuesdays (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Halden Coffee: small-batch specialty coffee roasted on Tuesdays and Thursdays, shipped within 24 hours. A fictional concept.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="halden.css">
+</head>
+<body data-page="index">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional coffee roastery</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="index.html" aria-label="Halden Coffee, home">
+    <svg viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1C21 1 25 9 25 17s-4 16-12 16S1 25 1 17 5 1 13 1z" fill="currentColor"/><path d="M13 4c-3 7 3 12 0 26" fill="none" stroke="#f2e8d5" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Halden</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="shop.html">Shop</a>
+    <a href="brew.html">Brew guide</a>
+    <a href="index.html#origins" aria-current="page">Origins</a>
+    <a href="index.html#subscribe">Subscribe</a>
+    <a href="index.html#faq">Help</a>
+  </nav>
+  <button class="cart-btn" type="button" data-open-cart aria-controls="cart" aria-expanded="false">
+    <span class="cart-label">Bag</span><span class="cart-count" data-cart-count>0</span>
+  </button>
+  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu" data-burger>
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="scrim" data-scrim></div>
+<aside class="cart" id="cart" aria-labelledby="cart-title" inert>
+  <div class="cart-head">
+    <h2 id="cart-title">Your bag</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close bag"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="ship">
+    <p data-ship-msg>Free shipping at €30.00.</p>
+    <div class="ship-track" role="presentation"><i data-ship-bar></i></div>
+  </div>
+  <ul class="cart-lines" data-cart-lines></ul>
+  <div class="cart-empty" data-cart-empty>
+    <h3 class="h3">Your bag is empty.</h3>
+    <p>Start with Fjord Morning. It tastes like bergamot and peach, and it is roasted on Tuesday.</p>
+  </div>
+  <form class="cart-foot" data-demo data-sent="Demo only. Nothing was sent.">
+    <div class="sub"><span>Subtotal</span><b data-cart-sub>€0.00</b></div>
+    <p class="fine">Shipping is calculated at checkout. Roasted within 48 hours of dispatch.</p>
+    <button class="btn btn-primary" type="submit" data-checkout disabled>Checkout</button>
+  </form>
+</aside>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Roasted in Halden</p>
+      <h1 class="display" id="hero-title" aria-label="Coffee that tastes like where it came from.">
+        <span class="line" aria-hidden="true"><span class="w" style="--i:0">Coffee</span> <span class="w" style="--i:1">that</span></span>
+        <span class="line" aria-hidden="true"><span class="w" style="--i:2">tastes</span> <span class="w" style="--i:3">like</span></span>
+        <span class="line" aria-hidden="true"><span class="w" style="--i:4"><em>where</em></span> <span class="w" style="--i:5"><em>it</em></span></span>
+        <span class="line" aria-hidden="true"><span class="w" style="--i:6"><em>came</em></span> <span class="w" style="--i:7"><em>from.</em></span></span>
+      </h1>
+      <p class="lede">We roast 40 kg on Tuesdays and Thursdays, pack by 11:30, and dispatch the same afternoon. Every bag shows the farm, the altitude and the day it was roasted.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-arrow" href="shop.html">Shop this week's roast</a>
+        <a class="btn btn-ghost" href="brew.html">Open the brew guide</a>
+      </div>
+    </div>
+
+    <div class="stack" aria-hidden="true">
+      <svg class="steam" viewBox="0 0 150 130" focusable="false">
+        <path d="M30 120C18 96 42 84 30 60S44 30 36 6"/>
+        <path d="M70 124C56 98 84 84 70 58S86 28 78 4"/>
+        <path d="M110 120C98 98 122 84 110 60S124 32 116 10"/>
+      </svg>
+      <div class="stack-item a" data-speed=".08"><div class="bag-wrap"><div class="bag" style="--bag:#324a7a"><span class="valve"></span><div class="label"><span class="kicker">Dark roast</span><h3>Kiln Night</h3><p class="origin">Huila, Colombia + Minas, Brazil</p><div class="meta"><svg class="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="8" fill="currentColor"/></svg><span class="wt">250 g</span></div></div></div></div></div>
+      <div class="stack-item b" data-speed="-.06"><div class="bag-wrap"><div class="bag" style="--bag:#2e5d4b"><span class="valve"></span><div class="label"><span class="kicker">Light roast</span><h3>Fjord Morning</h3><p class="origin">Yirgacheffe, Ethiopia · 1,950 m</p><div class="meta"><svg class="mark" viewBox="0 0 40 40"><path d="M2 28 Q 12 14 20 26 T 38 22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M2 36 Q 12 24 20 34 T 38 30" fill="none" stroke="currentColor" stroke-width="3"/></svg><span class="wt">250 g</span></div></div></div></div></div>
+      <div class="stack-item c" data-speed=".12"><div class="bag-wrap"><div class="bag" style="--bag:#c8553d"><span class="valve"></span><div class="label"><span class="kicker">Medium light</span><h3>Low Sun</h3><p class="origin">Nyeri, Kenya · Washed</p><div class="meta"><svg class="mark" viewBox="0 0 40 40"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 30 A16 16 0 0 1 36 30" fill="none" stroke="currentColor" stroke-width="3"/></svg><span class="wt">250 g</span></div></div></div></div></div>
+      <p class="hero-note"><b>Roast day: Tuesday</b>The bag on top went into the roaster at 07:10 this morning.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Roasted Tuesday and Thursday</span><span>Free shipping over €30</span><span>Ships within 24 hours</span><span>Grind for free, any method</span><span>Roasted Tuesday and Thursday</span><span>Free shipping over €30</span><span>Ships within 24 hours</span><span>Grind for free, any method</span>
+  </div>
+</div>
+
+<!-- 2. STATS -->
+<section class="wrap stats" aria-label="Halden in numbers">
+  <div class="stat rv"><b data-count="38" data-suffix="">0</b><span>partner farms in 9 countries, named on every bag</span></div>
+  <div class="stat rv" data-d="120"><b data-count="5" data-suffix=" kg">0</b><span>drum size, so every batch stays small</span></div>
+  <div class="stat rv" data-d="240"><b data-count="6" data-suffix="">0</b><span>roast days a month, never more than 40 kg a day</span></div>
+  <div class="stat rv" data-d="360"><b data-count="24" data-suffix=" h">0</b><span>longest time between roast and dispatch</span></div>
+</section>
+
+<!-- 3. BEAN RAIL -->
+<section class="section--tight" aria-labelledby="lots-title" data-theme="pine">
+  <div class="wrap">
+    <div class="rail-head rv">
+      <div>
+        <p class="eyebrow">This week's lots</p>
+        <h2 class="h2" id="lots-title">Six coffees, <em>six farms.</em></h2>
+      </div>
+      <div class="rail-ctl">
+        <button class="round-btn" type="button" data-rail="-1" aria-label="Previous lot" aria-controls="lot-rail"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4L6 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="round-btn" type="button" data-rail="1" aria-label="Next lot" aria-controls="lot-rail"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="rail" id="lot-rail" tabindex="0" role="region" aria-label="Coffee lots, scroll sideways" data-rail-track></div>
+  </div>
+</section>
+
+<!-- 4. PROCESS -->
+<section class="section" id="origins" aria-labelledby="process-title" data-theme="espresso">
+  <div class="wrap">
+    <div class="split-head">
+      <div class="rv">
+        <p class="eyebrow">From roast to door</p>
+        <h2 class="h2" id="process-title">Tuesday at 07:10. <em>Your door by Thursday.</em></h2>
+      </div>
+      <p class="lede rv" data-d="150">We time every step because freshness is a number. Roasts are 9 to 13 days old when they ship, never older than 16.</p>
+    </div>
+    <ol class="steps" style="list-style:none;padding:0;margin-left:0">
+      <li class="step rv"><time>Tue 07:10</time><h3>Roast</h3><p>Drum to 205 °C, first crack near 196 °C, drop at 11 minutes. Cooled in 90 seconds.</p></li>
+      <li class="step rv" data-d="120"><time>Tue 11:30</time><h3>Rest and pack</h3><p>Rested 48 hours in a degassing valve bag. Packed by hand, sealed with the date stamped on the flap.</p></li>
+      <li class="step rv" data-d="240"><time>Tue 15:00</time><h3>Dispatch</h3><p>Collected by the 15:00 courier. Orders placed before 14:00 ship the same afternoon.</p></li>
+      <li class="step rv" data-d="360"><time>Thu 10:00</time><h3>At your door</h3><p>Tracked, insulated and in your hallway in about two working days across the UK and EU.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 5. SUBSCRIBE -->
+<section class="section" id="subscribe" aria-labelledby="sub-title" data-theme="pine">
+  <div class="wrap split-head" style="align-items:start">
+    <div class="rv">
+      <p class="eyebrow">Subscribe and save 10%</p>
+      <h2 class="h2" id="sub-title">A fresh bag, <em>on your schedule.</em></h2>
+      <p class="lede" style="margin-top:24px">Pick a rhythm, pick a coffee, and skip or pause whenever you like. Subscribers get the first lot from each roast day, usually two days before the shop.</p>
+    </div>
+    <form class="rv" data-demo data-sent="Demo only. Nothing was sent." data-d="150" style="display:block" aria-labelledby="sub-title">
+      <fieldset class="plans" data-plans>
+        <legend>How often?</legend>
+        <label class="plan"><input type="radio" name="plan" value="once" data-price="18.50"><span><strong>One bag</strong><small>No commitment</small></span><span class="p">€18.50</span></label>
+        <label class="plan"><input type="radio" name="plan" value="4" data-price="16.65" checked><span><strong>Every 4 weeks</strong><small>Saves 10% on every bag</small></span><span class="p">€16.65</span></label>
+        <label class="plan"><input type="radio" name="plan" value="2" data-price="16.28"><span><strong>Every 2 weeks</strong><small>Saves 12% and gets first pick</small></span><span class="p">€16.28</span></label>
+      </fieldset>
+      <div class="plan-preview">
+        <div><p class="small">Low Sun, 250 g, per bag</p><output data-plan-out for="" aria-live="polite">€16.65</output></div>
+        <p class="small" data-plan-note>Next bag ships Tue 15 Dec.</p>
+      </div>
+      <div class="sub-form">
+        <div class="field"><label for="sub-email">Email for your schedule</label><input id="sub-email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+        <button class="btn btn-solid btn-arrow" type="submit">Start subscription</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- 6. QUOTES + FAQ -->
+<section class="section" aria-labelledby="voices-title" data-theme="slate">
+  <div class="wrap">
+    <p class="eyebrow rv">Notes from the roaster</p>
+    <h2 class="h2 rv" id="voices-title" style="margin-top:12px">Three cups, <em>three notes.</em></h2>
+    <div class="quotes">
+      <figure class="quote rv" style="margin:0"><blockquote>Bergamot, then peach, then a clean finish.</blockquote><figcaption><b>Fjord Morning</b> · tasting note</figcaption></figure>
+      <figure class="quote rv" data-d="150" style="margin:0"><blockquote>Dark and slow, with cocoa and toasted bread. Made for milk and for the first cup after a long walk.</blockquote><figcaption><b>Kiln Night</b> · tasting note</figcaption></figure>
+      <figure class="quote rv" data-d="300" style="margin:0"><blockquote>Brew at 3:30 with the timer on the brew page. The card lists the dose to the gram.</blockquote><figcaption><b>Brew guide</b> · pour-over</figcaption></figure>
+    </div>
+
+    <div style="margin-top:var(--s7)" id="faq">
+      <p class="eyebrow rv">Questions</p>
+      <h2 class="h2 rv" style="margin:12px 0 var(--s4)">Things people ask <em>before the first bag.</em></h2>
+      <div class="faq" data-faq>
+        <div class="faq-item rv">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-b1">Do you roast to order? <span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-1" role="region" aria-labelledby="faq-b1" hidden><p>Yes, in batches. The roast days are Tuesday and Thursday, and an order placed before 14:00 is packed with that day's batch.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">Can I change the grind after I order? <span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-2" role="region" aria-labelledby="faq-b2" hidden><p>Choose whole bean at checkout and we will grind at dispatch for filter, espresso or French press. Change it on any open order from your account before 14:00 on roast day.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">What if the coffee is not right? <span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-3" role="region" aria-labelledby="faq-b3" hidden><p>Tell us within 30 days. Send a photo of the bag and the brew recipe, and we will replace the bag or refund it, with no return needed under 500 g.</p></div>
+        </div>
+        <div class="faq-item rv">
+          <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4">Where do you ship? <span class="pm" aria-hidden="true"></span></button></h3>
+          <div class="faq-a" id="faq-4" role="region" aria-labelledby="faq-b4" hidden><p>The UK, Ireland, and most of the EU. Shipping is €4.90 for orders under €30, and free above that. Orders to the Canary Islands take about five working days.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2>Fresh coffee on Tuesdays, <em style="color:#e9896f">by email on Monday.</em></h2>
+      <form class="foot-form" data-demo data-sent="Demo only. Nothing was sent.">
+        <div class="field"><label for="news-email">Roast notes, once a week</label><input id="news-email" type="email" autocomplete="email" placeholder="you@brand.example" required></div>
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </div>
+    <div class="foot-cols">
+      <nav aria-label="Footer">
+        <h3>Shop</h3>
+        <ul><li><a href="shop.html">All coffees</a></li><li><a href="product.html?id=kiln-night">Kiln Night</a></li><li><a href="product.html?id=low-sun">Low Sun</a></li></ul>
+      </nav>
+      <nav aria-label="Learn">
+        <h3>Learn</h3>
+        <ul><li><a href="brew.html">Pour-over timer</a></li><li><a href="index.html#origins">How we roast</a></li><li><a href="index.html#faq">Help</a></li></ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <p style="color:#d6c3a5">Unit 4, Kiln Yard, Halden<br>hello@halden.example</p>
+      </div>
+    </div>
+    <p class="foot-fine"><span>Halden Coffee is a fictional concept created as a design demo.</span><span>© 2026 Halden Coffee Ltd (fictional)</span></p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="halden.js"></script>
+</body>
+</html>

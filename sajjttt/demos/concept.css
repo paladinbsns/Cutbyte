@@ -1,0 +1,32 @@
+/* Small label shown on every demo page so visitors know these are concept projects */
+.concept-pill {
+  position: fixed; left: 14px; bottom: 14px; z-index: 9999;
+  display: inline-flex; gap: 8px; align-items: center;
+  padding: 8px 14px; border-radius: 999px;
+  background: #111; color: #fff; border: 1px solid rgba(255, 255, 255, .25);
+  font: 500 12px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-decoration: none; box-shadow: 0 8px 24px rgba(0, 0, 0, .3);
+}
+.concept-pill b { font-weight: 700; }
+.concept-pill:hover { background: #000; text-decoration: underline; }
+@media (max-width: 520px) { .concept-pill span { display: none; } }
+
+/* Note shown at the top of every demo form (injected by shared.js): inherits the form's own colours so contrast always matches the design */
+.demo-note { display: block; margin: 0 0 12px; padding: 0; font: 500 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: inherit; text-align: left; letter-spacing: 0; text-transform: none; }
+
+/* Skip link: fallback look for pages whose own stylesheet has none (:where keeps specificity at zero, so a demo's own .skip rules always win) */
+:where(.skip) { position: absolute; left: 12px; top: -80px; z-index: 10000; padding: 12px 18px; background: #fff; color: #000; border: 2px solid #000; border-radius: 8px; font: 600 15px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none; }
+:where(.skip):focus, :where(.skip):focus-visible { top: 12px; outline: 3px solid #1a56db; outline-offset: 2px; }
+main:focus { outline: none; }
+
+/* Pause / play button for animations (WCAG 2.2.2). shared.js adds the button and toggles html.motion-off. */
+.motion-toggle { position: fixed; right: 14px; bottom: 14px; z-index: 9998; width: 44px; height: 44px; padding: 0; display: grid; place-items: center; border-radius: 50%; background: #111; color: #fff; border: 1px solid rgba(255, 255, 255, .4); box-shadow: 0 8px 24px rgba(0, 0, 0, .3); cursor: pointer; }
+.motion-toggle:hover { background: #000; }
+.motion-toggle:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #111; }
+.motion-toggle svg { width: 20px; height: 20px; fill: currentColor; }
+html.motion-off *, html.motion-off *::before, html.motion-off *::after { animation-duration: .001s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; transition-duration: .001s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+@media (max-width: 520px) { .motion-toggle { width: 40px; height: 40px; right: 10px; bottom: 10px; } }
+
+/* Guaranteed focus ring for text fields: some demo stylesheets only change a border colour on focus. The ring takes the field's own text colour, so it works on every theme. */
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]):not([type=color]):focus-visible,
+select:focus-visible, textarea:focus-visible { outline: 2px solid currentColor !important; outline-offset: 4px !important; }

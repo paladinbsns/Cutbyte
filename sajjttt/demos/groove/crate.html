@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groove Lab | The crate (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="groove.css">
+<style>
+@media (max-width:999px){.now{order:1}.crate-main{order:2}}
+</style>
+</head>
+<body data-page="crate">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional record store</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Groove Lab home"><span class="mini" aria-hidden="true"></span>Groove Lab</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="crate.html" aria-current="page">The crate</a>
+      <a href="record.html">Record of the week</a>
+      <a href="visit.html">Visit</a>
+    </nav>
+    <div class="head-right">
+      <button class="bag-btn" type="button" aria-expanded="false" aria-controls="bag-pop">Bag <span class="bag-count">0</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+  <div class="bag-pop" id="bag-pop" hidden>
+    <p class="bag-title">Your bag</p>
+    <ul class="bag-list" id="bag-list"></ul>
+    <p class="bag-total" id="bag-total"></p>
+    <a class="btn primary" href="visit.html">Pick up in store</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" data-theme="orange" aria-labelledby="crate-t">
+    <span class="dots" aria-hidden="true"></span>
+    <div class="wrap">
+      <span class="eyebrow">Sleeves on the wall today</span>
+      <h1 id="crate-t">The Crate</h1>
+      <p class="lede">Tap a sleeve to slide it out. Filter by genre or decade, or let the crate pick for you.</p>
+      <p class="count">Showing <span id="count">12</span> of 12 sleeves on display</p>
+      <span class="sticker cream" aria-hidden="true">Dig<br>deep<br>today</span>
+    </div>
+  </section>
+
+  <section class="band" data-theme="cream" aria-label="Record crate">
+    <div class="wrap dig-grid">
+      <aside class="panel" aria-label="Filters">
+        <h2>Filter</h2>
+        <div class="group">
+          <p class="group-l" id="genre-l">Genre</p>
+          <div class="chips" role="group" aria-labelledby="genre-l">
+            <button class="chip" type="button" aria-pressed="true" data-genre-chip="All">All</button>
+            <button class="chip" type="button" aria-pressed="false" data-genre-chip="Funk">Funk</button>
+            <button class="chip" type="button" aria-pressed="false" data-genre-chip="Soul">Soul</button>
+            <button class="chip" type="button" aria-pressed="false" data-genre-chip="Disco">Disco</button>
+            <button class="chip" type="button" aria-pressed="false" data-genre-chip="Jazz">Jazz</button>
+            <button class="chip" type="button" aria-pressed="false" data-genre-chip="Rock">Rock</button>
+          </div>
+        </div>
+        <div class="group">
+          <p class="group-l" id="decade-l">Decade</p>
+          <div class="chips" role="group" aria-labelledby="decade-l">
+            <button class="chip" type="button" aria-pressed="true" data-decade-chip="all">Any</button>
+            <button class="chip" type="button" aria-pressed="false" data-decade-chip="60s">1960s</button>
+            <button class="chip" type="button" aria-pressed="false" data-decade-chip="70s">1970s</button>
+            <button class="chip" type="button" aria-pressed="false" data-decade-chip="80s">1980s</button>
+          </div>
+        </div>
+        <button class="btn primary" type="button" id="random">Pull a random sleeve</button>
+        <button class="btn ghost" type="button" id="reset">Clear filters</button>
+      </aside>
+
+      <div class="crate-main">
+        <div class="sleeves" id="grid"></div>
+        <p class="empty" id="empty" hidden>Nothing in that genre and decade this week. Try Any decade.</p>
+      </div>
+
+      <div class="now" id="now" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo logo-lg">Groove Lab</p>
+      <p>418 Alder Street, Pelham Row<br>hello@groovelab.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crate.html">The crate</a></li>
+        <li><a href="record.html">Record of the week</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p>Tue to Fri 11 am to 8 pm<br>Sat 10 am to 9 pm · Sun 12 to 6 pm<br>Closed Mondays for cleaning</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="fine">Groove Lab is a fictional concept created as a design demo. No real store, records, artists or people are represented.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="groove.js"></script>
+</body>
+</html>

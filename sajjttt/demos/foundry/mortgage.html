@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mortgage calculator | Foundry Homes (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="foundry.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional real-estate agency</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Foundry Homes home"><i></i>Foundry</a>
+  <nav class="nav" id="menu" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Buy</a>
+    <a href="property.html">3D viewer</a>
+    <a href="mortgage.html" aria-current="page">Mortgage</a>
+    <a href="index.html#contact">Sell</a>
+    <a class="btn" href="property.html#viewing">Book a viewing</a>
+  </nav>
+  <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+    <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</header>
+
+<main id="main">
+  <section data-theme="light" class="wrap" aria-labelledby="h-mort" style="padding-top:clamp(40px,6vw,80px)">
+    <p class="eyebrow">Mortgage calculator</p>
+    <h1 id="h-mort" style="font-size:clamp(44px,6.4vw,100px)">Know the monthly figure <em style="font-style:normal;color:var(--copper-ink)">before</em> the bank does.</h1>
+    <p class="lead" style="margin-top:22px">Move a slider and the payment follows. The bar shows how much of every euro you repay goes to the loan and how much goes to interest. Figures are illustrative, not an offer of credit.</p>
+
+    <div class="calc" style="margin-top:50px" data-calc>
+      <form class="panel" aria-label="Loan inputs" data-nosubmit>
+        <div class="rng">
+          <div class="rng-h"><label for="m-price" class="lbl">House price</label><output data-o="price" for="m-price">€480,000</output></div>
+          <input id="m-price" type="range" min="150000" max="1000000" step="5000" value="480000">
+        </div>
+        <div class="rng">
+          <div class="rng-h"><label for="m-dep" class="lbl">Deposit</label><output data-o="dep" for="m-dep">20% · €96,000</output></div>
+          <input id="m-dep" type="range" min="5" max="50" step="1" value="20">
+        </div>
+        <div class="rng">
+          <div class="rng-h"><label for="m-rate" class="lbl">Interest rate, yearly</label><output data-o="rate" for="m-rate">4.25%</output></div>
+          <input id="m-rate" type="range" min="1" max="9" step="0.05" value="4.25">
+        </div>
+        <div class="fgroup">
+          <span class="lbl" id="term-l">Term in years</span>
+          <div class="seg" role="group" aria-labelledby="term-l">
+            <button class="chip" type="button" data-term="15" aria-pressed="false">15</button>
+            <button class="chip" type="button" data-term="20" aria-pressed="false">20</button>
+            <button class="chip" type="button" data-term="25" aria-pressed="false">25</button>
+            <button class="chip" type="button" data-term="30" aria-pressed="true">30</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="panel result" aria-live="polite">
+        <p class="lbl muted" style="margin:0 0 6px">Monthly payment</p>
+        <p class="pay"><span data-pay>€0</span><small> /mo</small></p>
+        <div class="split-bar" role="img" aria-label="Share of total repayments that is loan principal and interest">
+          <span class="pr" data-bar-pr style="width:50%"></span><span class="in" data-bar-in style="width:50%"></span>
+        </div>
+        <div class="legend">
+          <span style="--c:var(--graphite)"><b data-pr-pct>0% principal</b></span>
+          <span style="--c:var(--copper)">Interest</span>
+        </div>
+        <ul class="rows">
+          <li>Loan amount <b data-loan>€0</b></li>
+          <li>Total interest <b data-int>€0</b></li>
+          <li>Total repaid over term <b data-total>€0</b></li>
+        </ul>
+        <p class="lbl" style="margin:26px 0 4px">Loan balance by year</p>
+        <div class="amort" data-amort aria-hidden="true"></div>
+        <p class="muted" style="font-size:14px;margin:10px 0 0">Each bar is the balance left at the end of a year. It falls slowly at first, then quicker.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-theme="light" class="sec" aria-labelledby="h-steps">
+    <div class="wrap">
+      <p class="eyebrow">What to bring</p>
+      <h2 id="h-steps">Four documents, one call, two weeks.</h2>
+      <div class="grid3" style="margin-top:50px">
+        <article class="card rv"><p class="step-n">01</p><h3 style="margin:16px 0 10px">Proof of income</h3><p class="muted">Last two payslips and the latest tax return. Self-employed clients add two years of accounts.</p></article>
+        <article class="card rv" data-d="120"><p class="step-n">02</p><h3 style="margin:16px 0 10px">Deposit trail</h3><p class="muted">Statements showing where the deposit came from, going back ninety days. A family gift needs a signed letter.</p></article>
+        <article class="card rv" data-d="240"><p class="step-n">03</p><h3 style="margin:16px 0 10px">Broker call</h3><p class="muted">Take the figure to a call and talk it through with a broker. Fees are agreed before the call.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="index.html" style="margin:0"><i></i>Foundry</a><p class="muted" style="margin-top:14px;max-width:34ch">Homes drawn before they are built. Ashgrove valley.</p></div>
+      <div><h4>Buy</h4><a href="listings.html">Listings</a><a href="property.html">3D viewer</a><a href="mortgage.html">Mortgage calculator</a></div>
+      <div><h4>Sell</h4><a href="index.html#contact">Free valuation</a><a href="index.html#contact">Plot survey</a></div>
+      <div><h4>Office</h4><a href="index.html#contact">12 Mill Street, Ashgrove</a><a href="index.html#contact">hello@foundry.example</a></div>
+    </div>
+    <small>Foundry Homes is a fictional concept created as a design demo. Names, addresses, prices and people are invented. Nothing here is a real offer.</small>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="foundry.js"></script>
+</body>
+</html>

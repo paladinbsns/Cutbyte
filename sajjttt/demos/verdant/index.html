@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verdant | Plant shop (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="verdant.css">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+</head>
+<body data-page="home">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional plant shop</span> ← Portfolio</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="leaf" viewBox="0 0 100 100"><path fill="currentColor" d="M6 94C4 46 36 10 96 6c2 52-30 86-90 88z"/><path d="M12 88C34 64 56 42 88 14" fill="none" stroke="#fbf8ef" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Verdant, home"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#leaf"/></svg>Verdant</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="quiz.html">Find your plant</a></li>
+      <li><a href="plant.html">Plant care</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </nav>
+  <button class="basket-btn" type="button" data-basket-toggle aria-expanded="false" aria-controls="basket">Basket <span class="count" data-basket-count>0</span></button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<aside class="basket" id="basket" aria-labelledby="basket-h" hidden>
+  <h2 id="basket-h">Your basket</h2>
+  <ul id="basket-list"></ul>
+  <p class="basket-total">Total <span id="basket-total">$0</span></p>
+  <button class="btn" type="button" data-checkout>Checkout (demo)</button>
+</aside>
+
+<main id="main">
+  <section class="hero" data-theme="sage" aria-label="Introduction">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Plant shop · 14 Fernhill Lane · Open 08:00 to 19:00</p>
+        <h1 class="display">Plants picked for the <em>life</em> you actually live.</h1>
+        <p class="lede">Four questions about your window, your shelf and your Tuesdays. You get one honest plant and a care card you can actually follow.</p>
+        <div class="cta"><a class="btn clay" href="quiz.html">Find your plant</a><a class="btn ghost" href="shop.html">Browse the shelf</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true" data-hero-art>
+        <span class="blob"></span>
+        <span class="blob b2"></span>
+        <svg class="float-leaf fl1" viewBox="0 0 100 100"><g class="sway"><use href="#leaf" width="100" height="100"/></g></svg>
+        <svg class="float-leaf fl2" viewBox="0 0 100 100"><g class="sway" style="animation-delay:-2s"><use href="#leaf" width="100" height="100"/></g></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="grown" data-theme="cream" aria-labelledby="grown-h">
+    <div class="wrap grown-inner">
+      <div class="vine-col" aria-hidden="true">
+        <svg class="vine" data-vine viewBox="0 0 100 1000" preserveAspectRatio="none"><path pathLength="1" d="M50 0C90 110 10 220 50 330S90 550 50 660S10 880 50 1000"/></svg>
+        <svg class="vleaf" data-at=".12" style="left:58%;top:12%" viewBox="0 0 100 100"><g class="sway"><use href="#leaf" width="100" height="100"/></g></svg>
+        <svg class="vleaf" data-at=".34" style="left:14%;top:34%" viewBox="0 0 100 100"><g class="sway"><use href="#leaf" width="100" height="100"/></g></svg>
+        <svg class="vleaf" data-at=".55" style="left:60%;top:56%" viewBox="0 0 100 100"><g class="sway"><use href="#leaf" width="100" height="100"/></g></svg>
+        <svg class="vleaf" data-at=".74" style="left:16%;top:76%" viewBox="0 0 100 100"><g class="sway"><use href="#leaf" width="100" height="100"/></g></svg>
+      </div>
+      <div class="grown-copy">
+        <p class="eyebrow rv">Our glasshouse</p>
+        <h2 class="section-h rv" id="grown-h">Grown by hand, in 1,200 m² of glass.</h2>
+        <p class="rv">Every cutting starts on the bench by the east windows. We pot by hand, check each leaf under a lamp and send out only what we would keep at home. Keep scrolling and the vine follows you down the page.</p>
+        <dl class="stats rv">
+          <div><dt>species on the shelves</dt><dd data-count="46">46</dd></div>
+          <div><dt>days from cutting to crate</dt><dd data-count="14">14</dd></div>
+          <div><dt>m² of glass</dt><dd data-count="1200">1,200</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="teaser" data-theme="deep" aria-labelledby="teaser-h">
+    <div class="wrap teaser-inner">
+      <div>
+        <p class="eyebrow rv">Four questions, about a minute</p>
+        <h2 class="section-h rv" id="teaser-h">Find your plant before you buy a pot.</h2>
+        <p class="rv">Light, room, pets and how often you can really water. The quiz scores all six plants on the shelf and shows the one that fits, with a care card.</p>
+        <div class="cta rv"><a class="btn clay" href="quiz.html">Start the quiz</a><span class="meta" data-last-match></span></div>
+      </div>
+      <ol class="qlist rv" aria-label="The four questions">
+        <li>How much light does the spot get?</li>
+        <li>How much room is there?</li>
+        <li>Do pets or small children visit?</li>
+        <li>How often can you water?</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="shelf" data-theme="cream" aria-labelledby="shelf-h">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">This month's shelf</p>
+          <h2 class="section-h" id="shelf-h">Three we keep coming back to.</h2>
+        </div>
+        <a class="btn ghost" href="shop.html">See all six</a>
+      </div>
+      <div class="cards" data-featured></div>
+    </div>
+  </section>
+
+  <section class="morning" data-theme="clay" aria-labelledby="morning-h">
+    <div class="wrap">
+      <p class="eyebrow rv">A day at the glasshouse</p>
+      <h2 class="section-h rv" id="morning-h">Five times that matter, every day.</h2>
+      <ol class="steps">
+        <li class="step rv" data-d="0"><time>06:40</time><h3>First cut</h3><p>Cuttings taken from mother stock before the lights warm up, while the sap is calmest.</p></li>
+        <li class="step rv" data-d="120"><time>09:15</time><h3>Potted by hand</h3><p>Each root ball checked for rot, then set in bark, perlite and a little worm casting.</p></li>
+        <li class="step rv" data-d="240"><time>11:00</time><h3>Leaf check</h3><p>Every plant inspected under a daylight lamp. Anything with pests spends a week in quarantine.</p></li>
+        <li class="step rv" data-d="360"><time>14:00</time><h3>On the shelf</h3><p>Care cards printed, tags tied, and the afternoon light moved to the window that needs it.</p></li>
+        <li class="step rv" data-d="480"><time>19:00</time><h3>Lights down</h3><p>Tomorrow's watering list goes on the back door. We always check the last pot twice.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="voices" data-theme="cream" aria-labelledby="voices-h">
+    <div class="wrap">
+      <h2 class="section-h rv" id="voices-h">Care notes, mostly about the fig.</h2>
+      <div data-tabs class="rv">
+        <div class="tabs" role="tablist" aria-label="Care notes">
+          <button class="tab" type="button" role="tab" id="t1" aria-controls="q1" aria-selected="true" tabindex="0">Fiddle-leaf fig</button>
+          <button class="tab" type="button" role="tab" id="t2" aria-controls="q2" aria-selected="false" tabindex="-1">Snake plant</button>
+          <button class="tab" type="button" role="tab" id="t3" aria-controls="q3" aria-selected="false" tabindex="-1">Calathea</button>
+        </div>
+        <div role="tabpanel" id="q1" aria-labelledby="t1">
+          <p class="quote">Bright, indirect light and a steady watering rhythm. Turn the pot a quarter turn each week.</p>
+          <p class="by">Bramble, the fiddle-leaf fig.</p>
+        </div>
+        <div role="tabpanel" id="q2" aria-labelledby="t2" hidden>
+          <p class="quote">Copes with low light and long gaps between waterings, which is why the quiz suggests it for busy weeks.</p>
+          <p class="by">Sentinel, the snake plant.</p>
+        </div>
+        <div role="tabpanel" id="q3" aria-labelledby="t3" hidden>
+          <p class="quote">Likes bright, indirect light and evenly damp soil. The quiz asks about pets before it suggests a plant.</p>
+          <p class="by">Orla, the calathea.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" data-theme="sage" aria-labelledby="visit-h">
+    <div class="wrap visit-inner">
+      <div class="rv">
+        <p class="eyebrow">Visit</p>
+        <h2 class="section-h" id="visit-h">Come and smell the soil.</h2>
+        <p>14 Fernhill Lane, Ashby Vale. Two minutes from the stop on Fernhill Road, and one door down from the bakery with the blue door.</p>
+        <dl class="hours">
+          <div><dt>Monday to Friday</dt><dd>08:00 to 19:00</dd></div>
+          <div><dt>Saturday</dt><dd>09:00 to 18:00</dd></div>
+          <div><dt>Sunday</dt><dd>10:00 to 16:00</dd></div>
+        </dl>
+        <p>Questions? <a href="mailto:hello@verdant.example">hello@verdant.example</a></p>
+      </div>
+      <div class="join rv">
+        <form data-demo data-sent="Demo only. Nothing was sent.">
+          <h3 class="join-h">The greenhouse letter</h3>
+          <p>One email a month: new species, the watering calendar and first pick of cuttings.</p>
+          <label for="em">Email address</label>
+          <div class="row">
+            <input id="em" name="email" type="email" required autocomplete="email" placeholder="you@brand.example">
+            <button class="btn" type="submit">Join the list</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <p><strong>Verdant</strong> · 14 Fernhill Lane, Ashby Vale · hello@verdant.example</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="quiz.html">Find your plant</a></li>
+        <li><a href="plant.html">Plant care</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <p class="fine">Verdant is a fictional concept created as a design demo. No plants are sold and no orders are placed.</p>
+  </div>
+</footer>
+<script src="../shared.js"></script>
+<script src="verdant.js"></script>
+</body>
+</html>

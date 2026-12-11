@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassbank | The app, on a glass phone (concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Explore the Glassbank app: a spending donut, filterable transactions and switches that freeze the card. A fictional concept demo.">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="glassbank.css">
+</head>
+<body data-page="app" data-theme="violet">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional fintech app</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Glassbank home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 9v10l-12 7L2 19V9z" fill="none" stroke="#4de1ff" stroke-width="1.6"/><path d="M14 2v25M2 9l12 7 12-7" fill="none" stroke="#7b6cff" stroke-width="1.6"/><path d="M14 2 26 9 14 16 2 9z" fill="#ffffff30"/></svg>
+      glassbank
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="cards.html">Cards</a></li>
+      <li><a href="app.html" aria-current="page">The app</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a class="cta" href="pricing.html">Open account</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="phead">
+    <div class="wrap">
+      <span class="mono eyebrow">The app</span>
+      <h1>Your money, explained on one screen.</h1>
+      <p class="lede">Every category, every card and every switch sits on one page. Tap the donut or a chip and the list follows.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-labelledby="ph-t">
+    <div class="wrap app-hero">
+      <div class="rv">
+        <h2 id="ph-t" style="font-size:clamp(30px,3.6vw,48px)">Tap a category. The list follows.</h2>
+        <div class="bullets">
+          <div><b>Donut</b><span>Five categories for November, €1,284 in total. Tap a slice to focus it.</span></div>
+          <div><b>Transactions</b><span>Filter by category from the donut, the legend or the chips. Nothing reloads.</span></div>
+          <div><b>Switches</b><span>Freeze the card and the mini card turns grey at once. Round-ups add up as you spend.</span></div>
+        </div>
+        <p class="hint" style="margin-top:26px">Demo screen. Figures and merchants are invented.</p>
+      </div>
+
+      <div class="phone-stage stage-wrap" data-stage data-tilt-stage>
+        <div class="phone" id="phone">
+          <div class="screen" aria-label="Glassbank app screen">
+            <i class="island" aria-hidden="true"></i>
+            <div class="scr-top"><span>Good morning, Mara</span><span class="mono">Nov 2026</span></div>
+
+            <div class="mini-card" id="mini" style="margin-top:6px">
+              <div style="display:flex;justify-content:space-between;align-items:center"><b>Plus · 0093</b><span id="miniState">Active</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:flex-end"><b style="font-size:20px;letter-spacing:-.02em">€2,314.80</b><span>4821 •••• 0093</span></div>
+            </div>
+
+            <div class="donut-wrap">
+              <div class="donut" aria-live="polite">
+                <svg viewBox="0 0 120 120" role="img" aria-label="Spending by category, November" id="donutSvg"></svg>
+                <div class="donut-c"><b id="dTotal">€1,284</b><span id="dLabel">total spent</span></div>
+              </div>
+              <div class="legend" id="legend"></div>
+            </div>
+
+            <div class="chips" role="group" aria-label="Filter transactions" id="chips"></div>
+            <ul class="tx" id="txList" aria-live="polite" aria-label="Transactions"></ul>
+            <p class="phone-note" id="count" style="font-size:12px">9 transactions</p>
+
+            <div class="sets">
+              <button class="toggle" type="button" role="switch" aria-checked="false" id="freezeSw">
+                <span><b>Freeze card</b><small>Stops new payments</small></span><span class="sw" aria-hidden="true"></span>
+              </button>
+              <button class="toggle" type="button" role="switch" aria-checked="true" id="roundSw">
+                <span><b>Round-ups</b><small id="roundText">Saved €3.40 this month</small></span><span class="sw" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-theme="pink" aria-labelledby="sec-t">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="mono eyebrow">Security, in the same place</span>
+        <h2 id="sec-t">Lock the card without finding a menu.</h2>
+        <p style="margin-top:20px;max-width:34em">Freeze lives on the home screen because it is the thing you reach for at 2 a.m. Passkeys replace passwords, and every transfer shows the recipient's name before you confirm.</p>
+      </div>
+      <ul class="list rv" data-d="120" style="padding:0;list-style:none">
+        <li><span class="idx">A</span><div><b>Passkey sign-in</b><span>Face or fingerprint on the phone. No password to leak.</span></div></li>
+        <li><span class="idx">B</span><div><b>Named payees</b><span>Confirm the name of the person before any transfer leaves.</span></div></li>
+        <li><span class="idx">C</span><div><b>Spending alerts</b><span>A push when a payment is over €100 or abroad.</span></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" style="margin:0">glassbank</a>
+      <small>Glassbank is a fictional concept created as a design demo. Not a real bank, product or offer. Figures are illustrative.</small>
+    </div>
+    <nav aria-label="Footer">
+      <a href="cards.html">Cards</a><a href="app.html">The app</a><a href="pricing.html">Pricing</a><a href="mailto:hello@glassbank.example">hello@glassbank.example</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="glassbank.js"></script>
+</body>
+</html>

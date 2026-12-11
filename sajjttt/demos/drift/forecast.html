@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drift Surf | Seven-day swell forecast (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="drift.css">
+</head>
+<body data-theme="foam">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional surf shop</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Drift Surf home">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ffcf6b" stroke="#0b2a4a" stroke-width="2"/><path d="M4 19c4-4 7-4 10 0s6 4 10 0 5-3 6-2" fill="none" stroke="#c64b8a" stroke-width="3" stroke-linecap="round"/><path d="M5 25c4-3 7-3 10 0s6 3 10 0" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linecap="round"/></svg>
+      DRIFT
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html">Boards</a>
+      <a href="forecast.html" aria-current="page">Forecast</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+    <div class="head-actions">
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open cart, 0 items">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="page-hero" aria-labelledby="fc-title">
+  <div class="wrap">
+    <p class="huge-word rv" aria-hidden="true">Swell</p>
+    <p class="eyebrow rv" data-d="80">Forecast · Kelp Point · updated 5:30 am</p>
+    <h1 id="fc-title" class="rv" data-d="140">Seven days.<br><span style="color:var(--magenta)">No hype.</span></h1>
+    <p class="rv" data-d="220">Swell height, period, wind and tide for every morning this week. Tap a day on the chart to read it, or drag the dials to test a wind shift.</p>
+  </div>
+</section>
+
+<!-- SWELL CHART -->
+<section class="section" data-theme="ocean" aria-labelledby="chart-h" style="padding-top:var(--s4)">
+  <div class="wrap">
+    <h2 id="chart-h" class="rv" style="font-size:clamp(1.6rem,3.6vw,2.6rem);color:var(--sun)">7-day swell, feet</h2>
+    <div class="chart-wrap rv" data-d="120" style="margin-top:var(--s3)">
+      <canvas id="fc-canvas" role="img" aria-label="Seven-day swell chart. Use the day buttons below to read each day."></canvas>
+      <div class="day-tabs" id="day-tabs" role="group" aria-label="Choose day"></div>
+    </div>
+
+    <div class="grid-2" style="margin-top:var(--s5);align-items:start">
+      <div class="rv">
+        <p class="verdict" id="verdict">Pumping. Be in by 7.</p>
+        <p id="verdict-note" style="color:#b9c9d8;max-width:46ch">Offshore NW at 8 kt. Glassy from 6 to 10 am.</p>
+        <p id="fc-status" role="status" aria-live="polite" class="nodisplay"></p>
+      </div>
+      <div class="day-detail rv" data-d="120">
+        <div><b id="d-height">--</b><span>Swell</span></div>
+        <div><b id="d-period">--</b><span>Period</span></div>
+        <div><b id="d-wind">--</b><span>Wind</span></div>
+        <div><b id="d-tide">--</b><span>High tide</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIALS -->
+<section class="section" data-theme="sun" aria-labelledby="dials-h">
+  <div class="wrap">
+    <div class="grid-2" style="margin-bottom:var(--s4)">
+      <div class="rv">
+        <p class="eyebrow">Wind and tide</p>
+        <h2 id="dials-h">Read the dials,<br>then paddle.</h2>
+      </div>
+      <p class="rv" data-d="120" style="justify-self:end">The beach faces south, so a north wind is offshore. Drag the arrow or the clock face to test a change. Keyboard users can use the sliders below each dial.</p>
+    </div>
+
+    <div class="dials">
+      <div class="dial rv">
+        <span class="eyebrow" style="color:#33506b">Wind direction, from where it blows</span>
+        <svg id="wind-svg" class="dial-drag" viewBox="0 0 260 260" role="img" aria-label="Wind dial. Drag to set wind direction.">
+          <circle cx="130" cy="130" r="118" fill="#fff6e6" stroke="#0b2a4a" stroke-width="4"/>
+          <circle cx="130" cy="130" r="104" fill="none" stroke="#0b2a4a" stroke-width="10" stroke-dasharray="2 16.3" opacity=".35"/>
+          <text x="130" y="36" text-anchor="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="20" fill="#0b2a4a">N</text>
+          <text x="226" y="138" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="20" fill="#0b2a4a">E</text>
+          <text x="130" y="236" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="20" fill="#0b2a4a">S</text>
+          <text x="34" y="138" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="20" fill="#0b2a4a">W</text>
+          <g id="wind-needle" class="needle">
+            <path d="M130 42 L148 132 L130 120 L112 132 Z" fill="#c64b8a" stroke="#0b2a4a" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M130 130 L130 214" stroke="#0b2a4a" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+          </g>
+          <circle cx="130" cy="130" r="9" fill="#ffcf6b" stroke="#0b2a4a" stroke-width="3"/>
+        </svg>
+        <p class="readout-line" id="wind-read">N · 8 kt</p>
+        <p class="dial-meta" id="wind-label">Offshore</p>
+        <div class="field" style="width:100%">
+          <label for="wind-range">Wind direction <span class="nodisplay"></span></label>
+          <input type="range" id="wind-range" min="0" max="359" step="1" value="340">
+        </div>
+      </div>
+
+      <div class="dial rv" data-d="120">
+        <span class="eyebrow" style="color:#33506b">Tide clock, 24 hours</span>
+        <svg id="tide-svg" class="dial-drag" viewBox="0 0 260 260" role="img" aria-label="Tide clock. Drag to set the time of day.">
+          <defs><clipPath id="tide-clip"><circle cx="130" cy="130" r="100"/></clipPath></defs>
+          <circle cx="130" cy="130" r="104" fill="#fff6e6" stroke="#0b2a4a" stroke-width="4"/>
+          <g clip-path="url(#tide-clip)">
+            <g id="tide-water" style="transition:transform 1.2s cubic-bezier(.2,.8,.2,1)">
+              <path d="M-10 80 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V270 H-10Z" fill="#0b2a4a"/>
+            </g>
+          </g>
+          <text x="130" y="20" text-anchor="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="14" fill="#0b2a4a">00</text>
+          <text x="248" y="134" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="14" fill="#0b2a4a">06</text>
+          <text x="130" y="252" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="14" fill="#0b2a4a">12</text>
+          <text x="12" y="134" text-anchor="middle" dominant-baseline="middle" font-family="Bowlby One, Arial Black, sans-serif" font-size="14" fill="#0b2a4a">18</text>
+          <g id="tide-hand">
+            <path d="M130 130 L130 38" stroke="#c64b8a" stroke-width="6" stroke-linecap="round"/>
+          </g>
+          <circle cx="130" cy="130" r="8" fill="#ffcf6b" stroke="#0b2a4a" stroke-width="3"/>
+        </svg>
+        <p class="readout-line" id="tide-read">4.6 ft</p>
+        <p class="dial-meta" id="tide-meta">Rising at 09:00</p>
+        <div class="field" style="width:100%">
+          <label for="tide-range">Time of day</label>
+          <input type="range" id="tide-range" min="0" max="23.5" step="0.5" value="9">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE READ IT -->
+<section class="section" data-theme="foam" aria-labelledby="read-h">
+  <div class="wrap grid-2">
+    <div class="rv">
+      <p class="eyebrow">Our method</p>
+      <h2 id="read-h">Two models.<br>One honest number.</h2>
+      <p>We pull the 1 am model run and the buoy at Gull Light, then take the lower of the two swell heights. If they disagree by more than two feet, the chart says so.</p>
+      <a class="btn" href="boards.html#finder">Match a board to this swell</a>
+    </div>
+    <ul class="feature-list rv" data-d="150">
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c64b8a"/><path d="M10 30c6-14 18-14 24 0" fill="none" stroke="#fff6e6" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Buoy at Gull Light</b><span>Real swell readings every 30 minutes, checked against the models.</span></div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffcf6b"/><circle cx="22" cy="22" r="8" fill="#0b2a4a"/><path d="M22 4v6M22 34v6M4 22h6M34 22h6" stroke="#0b2a4a" stroke-width="3" stroke-linecap="round"/></svg><div><b>Wind from the bay</b><span>Local stations at 6 and 9 am, because the cliffs bend the morning breeze.</span></div></li>
+      <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#0b2a4a"/><path d="M8 26c4-4 7-4 10 0s6 4 10 0 4-3 8-2" fill="none" stroke="#ff8a5c" stroke-width="3.5" stroke-linecap="round"/></svg><div><b>Tide, every 15 minutes</b><span>The dial uses the same harmonic tables the harbour office publishes.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html" style="color:var(--foam)">DRIFT SURF</a>
+      <p style="color:#c9d7e4;margin-top:var(--s2)">Hand-shaped boards and honest forecasts from Kelp Point.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Explore</h2>
+      <ul><li><a href="boards.html">Boards &amp; finder</a></li><li><a href="forecast.html">Forecast</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <div>
+      <h2>Visit</h2>
+      <p style="color:var(--foam);margin:0">14 Gull Row, Kelp Point<br>Open 6 am to 8 pm daily</p>
+    </div>
+    <div>
+      <h2>Say hi</h2>
+      <p style="margin:0"><a href="mailto:hello@drift.example">hello@drift.example</a></p>
+    </div>
+    <p class="fine">Drift Surf is a fictional concept created as a design demo. Not a real shop, and no orders are taken.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="drift.js"></script>
+</body>
+</html>

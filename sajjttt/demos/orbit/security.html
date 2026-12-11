@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit | Security (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="orbit.css">
+</head>
+<body data-page="security" data-theme="red">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional crypto dashboard</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html" aria-label="Orbit home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+      Orbit
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="markets.html">Markets</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="security.html" aria-current="page">Security</a>
+    </nav>
+    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="sec-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span>Security model · audited 2026</p>
+        <h1 id="sec-title"><span class="hl"><span style="--d:0ms">Assume the</span></span><span class="hl"><span style="--d:140ms">worst. Plan</span></span><span class="hl"><span style="--d:280ms">for it.</span></span></h1>
+        <p class="lead">Orbit never holds the keys to your funds. Read-only access, cold storage by default, and a log that anyone on your desk can replay line by line.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="#review">Request a review <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#audit">Replay the audit log</a>
+        </div>
+      </div>
+      <div class="vault" aria-hidden="true">
+        <svg viewBox="0 0 520 520">
+          <g class="ring"><circle cx="260" cy="260" r="236" fill="none" stroke="rgba(255,77,109,.35)" stroke-width="1.2" stroke-dasharray="2 10"/></g>
+          <g class="ring r2"><circle cx="260" cy="260" r="192" fill="none" stroke="rgba(229,236,255,.18)" stroke-width="1" stroke-dasharray="120 14 40 14"/><circle cx="260" cy="68" r="6" fill="#ff4d6d"/></g>
+          <g class="ring r3"><circle cx="260" cy="260" r="146" fill="none" stroke="rgba(53,224,255,.35)" stroke-width="1.6" stroke-dasharray="260 26"/><circle cx="406" cy="260" r="5" fill="#35e0ff"/></g>
+          <circle cx="260" cy="260" r="104" fill="rgba(18,24,38,.85)" stroke="rgba(255,77,109,.6)" stroke-width="1.5"/>
+          <circle cx="260" cy="260" r="62" fill="none" stroke="rgba(255,77,109,.5)" stroke-width="1" stroke-dasharray="3 6"/>
+        </svg>
+        <div class="vault-core">
+          <b id="vault-n">0</b>
+          <span>Keys held by Orbit</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="split-title" style="padding-top:var(--s12)">
+    <div class="wrap sec-grid">
+      <div class="card rv glow-card">
+        <p class="eyebrow" style="color:var(--cyan)">Custody split</p>
+        <h2 id="split-title" style="margin:var(--s4) 0 var(--s6);font-size:clamp(1.9rem,3.6vw,3rem)">Most of it sleeps offline.</h2>
+        <label for="cold" style="font:500 13px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em">Cold storage share</label>
+        <input class="range" type="range" id="cold" min="50" max="100" step="1" value="90" aria-describedby="cold-note">
+        <p id="cold-note" class="muted" style="margin-top:var(--s3)">Your setting moves 90% of balances into air-gapped vaults, with 10% kept hot for trading.</p>
+        <div class="bar-pair" style="margin-top:var(--s6)">
+          <div class="lbl"><span>Cold (offline)</span><b id="cold-pct">90%</b></div>
+          <div class="meter" role="presentation"><i id="cold-bar" style="--v:.9"></i></div>
+          <div class="lbl"><span>Hot (trading)</span><b id="hot-pct">10%</b></div>
+          <div class="meter warn" role="presentation"><i id="hot-bar" style="--v:.1"></i></div>
+        </div>
+      </div>
+
+      <div class="card rv glow-card" data-d="120">
+        <p class="eyebrow" style="color:var(--cyan)">Your checklist</p>
+        <h2 style="margin:var(--s4) 0 var(--s6);font-size:clamp(1.9rem,3.6vw,3rem)">Harden your desk.</h2>
+        <ul class="checks" style="margin-bottom:var(--s6)">
+          <li><label><input type="checkbox" data-check="25"><span>Hardware key on every account<small>Adds 25 points</small></span></label></li>
+          <li><label><input type="checkbox" data-check="20"><span>Daily loss cap set<small>Adds 20 points</small></span></label></li>
+          <li><label><input type="checkbox" data-check="20"><span>Withdrawal allow-list enabled<small>Adds 20 points</small></span></label></li>
+          <li><label><input type="checkbox" data-check="15"><span>Read-only keys only<small>Adds 15 points</small></span></label></li>
+          <li><label><input type="checkbox" data-check="20"><span>Cold split at 80% or higher<small>Adds 20 points</small></span></label></li>
+        </ul>
+        <div class="score">
+          <b id="score" aria-live="polite">0</b>
+          <div style="flex:1;min-width:0">
+            <p class="muted" id="score-txt" style="font:500 13px var(--f-mono)">Security score out of 100</p>
+            <div class="meter" style="margin-top:10px" role="presentation"><i id="score-bar" style="--v:0"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="audit-title" id="audit" style="padding-top:var(--s12)">
+    <div class="wrap sec-grid">
+      <div class="rv">
+        <p class="eyebrow" style="color:var(--cyan)">Audit log</p>
+        <h2 id="audit-title" style="margin:var(--s4) 0 var(--s6)">Every action leaves a line.</h2>
+        <p class="lead">Each entry is signed with the desk key and chained to the one before it. Anyone with the export can verify the order of events without trusting Orbit.</p>
+        <button class="btn btn-accent" type="button" id="replay" style="margin-top:var(--s6)">Replay the last 24 hours</button>
+      </div>
+      <div class="card rv glow-card" data-d="120" style="min-height:280px">
+        <ol class="log" id="log" style="list-style:none;margin:0;padding:0" aria-live="polite">
+          <li data-l><time>14:02:11</time><span class="ok">Hardware key verified for desk-02</span></li>
+          <li data-l><time>14:02:38</time><span>Limit order placed: 0.4 HLX at 214.00</span></li>
+          <li data-l><time>14:03:05</time><span>Withdrawal allow-list checked: 0 changes</span></li>
+          <li data-l><time>14:06:47</time><span class="warn">Loss cap at 80% of daily limit</span></li>
+          <li data-l><time>14:07:09</time><span class="ok">Confirmation sent to second approver</span></li>
+          <li data-l><time>14:11:52</time><span>Key rotation completed for Venue B</span></li>
+          <li data-l><time>14:19:30</time><span class="ok">Cold transfer signed offline: 40 CDR</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="faq-title" style="padding-top:var(--s12)">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="eyebrow" style="color:var(--cyan)">Proof of reserves</p>
+        <h2 id="faq-title">Check it yourself.</h2>
+      </div>
+      <div class="faq">
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="p1">How often do you publish reserves?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="p1" role="region"><div><p>Every Monday at 08:00 UTC. The Merkle root and asset totals are published as a single signed file that you can verify in your browser.</p></div></div>
+        </div>
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="p2">What happens if a venue halts withdrawals?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="p2" role="region"><div><p>Orbit flags the venue within 60 seconds, freezes new orders routed there, and shows your exposure in red until the venue resumes.</p></div></div>
+        </div>
+        <div class="acc-item rv" data-acc>
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="p3">Who can see my positions?<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg></span></button>
+          <div class="acc-panel" id="p3" role="region"><div><p>Only you and the people you invite to your desk. Orbit staff cannot read balances without a support ticket that you approve.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="review-title" id="review" data-theme="cyan" style="padding-top:var(--s12)">
+    <div class="wrap">
+      <div class="card rv glow-card" style="padding:var(--s12) var(--s6)">
+        <p class="eyebrow" style="color:var(--accent)">Security review</p>
+        <h2 id="review-title" style="margin-top:var(--s4);max-width:16ch">Bring us your hardest question.</h2>
+        <p class="lead" style="margin-top:var(--s4)">Our security team answers within one business day, usually with a diagram.</p>
+        <form data-demo data-sent="Demo only. Nothing was sent." class="form" novalidate>
+          <label for="rv-mail">Work email</label>
+          <input class="field" id="rv-mail" name="email" type="email" autocomplete="email" placeholder="you@desk.example" required>
+          <button class="btn btn-accent" type="submit">Request review</button>
+          <p class="form-note">Demo only. Nothing is sent.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--text);padding:0;min-height:0">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+          Orbit
+        </a>
+        <p style="margin-top:var(--s4);max-width:36ch">Orbit Labs, 14 Lattice Row, Nowhere Harbor. hello@orbit.example</p>
+      </div>
+      <nav aria-label="Product">
+        <h4>Product</h4>
+        <a href="markets.html">Markets</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="security.html">Security</a>
+      </nav>
+      <nav aria-label="Company">
+        <h4>Company</h4>
+        <a href="index.html#pricing-title">Pricing</a>
+        <a href="index.html#faq-title">Questions</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="security.html">Risk notice</a>
+        <a href="security.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="ftr-legal">Orbit is a fictional concept created as a design demo. It is not a real product, company or exchange, holds no funds, and shows no real market data. Prices are simulated.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="orbit.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironworks | Join (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="ironworks.css">
+</head>
+<body data-theme="yellow">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional gym</span> ← Portfolio</a>
+<header class="top" id="top">
+  <a class="brand" href="index.html" aria-label="Ironworks home"><i></i>IRONWORKS</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Main">
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="builder.html">Plate loader</a></li>
+      <li><a href="join.html" class="cta" aria-current="page">Join</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-head wrap" aria-labelledby="join-title">
+    <p class="kicker rv">Membership · no contract on Standard</p>
+    <h1 id="join-title" class="disp rv">JOIN THE<br><span class="outline">FLOOR.</span></h1>
+    <p class="lede rv">Three tiers, one rule: you show up. Pick a plan, then send the form. A coach calls within a working day to book your induction, which takes 45 minutes and is free.</p>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-labelledby="tiers-title">
+    <div class="wrap">
+      <h2 id="tiers-title" class="kicker">Choose a plan</h2>
+      <div class="billing" role="group" aria-label="Billing period">
+        <button type="button" data-bill="m" aria-pressed="true">Monthly</button>
+        <button type="button" data-bill="y" aria-pressed="false">Yearly, two months free</button>
+      </div>
+
+      <div class="tiers">
+        <label class="tier rv">
+          <input type="radio" name="tier" value="standard" data-label="Standard">
+          <h3>Standard</h3>
+          <p class="price"><span data-m="€29" data-y="€24">€29</span><small data-per>/mo, no contract</small></p>
+          <ul>
+            <li>Open access, 05:30 to 22:30</li>
+            <li>Three coached classes a week</li>
+            <li>Turf, sled lane and rower</li>
+          </ul>
+          <span class="pick">Pick Standard</span>
+        </label>
+        <label class="tier feat rv" data-d="120">
+          <input type="radio" name="tier" value="club" data-label="Iron Club">
+          <h3>Iron Club</h3>
+          <p class="price"><span data-m="€49" data-y="€41">€49</span><small data-per>/mo, no contract</small></p>
+          <ul>
+            <li>Everything in Standard</li>
+            <li>Two coached sessions a week</li>
+            <li>Cold-plunge bay and sauna</li>
+            <li>Guest pass, two a month</li>
+          </ul>
+          <span class="pick">Pick Iron Club</span>
+        </label>
+        <label class="tier rv" data-d="240">
+          <input type="radio" name="tier" value="coach" data-label="Coach Track">
+          <h3>Coach Track</h3>
+          <p class="price"><span data-m="€89" data-y="€74">€89</span><small data-per>/mo, no contract</small></p>
+          <ul>
+            <li>Everything in Iron Club</li>
+            <li>Personal programme, reviewed weekly</li>
+            <li>Video form check with the coach</li>
+            <li>Lift test every 6 weeks</li>
+          </ul>
+          <span class="pick">Pick Coach Track</span>
+        </label>
+      </div>
+      <p class="hint" id="tier-out" aria-live="polite" style="margin-top:16px">No plan selected yet. Standard is the default for most people.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:40px" aria-labelledby="form-title">
+    <div class="wrap split">
+      <div class="rv">
+        <p class="kicker">Start here</p>
+        <h2 id="form-title" class="h2">BOOK YOUR<br><span class="outline">INDUCTION.</span></h2>
+        <p class="lede">Your induction covers the rack setup, a movement screen and your first 30-minute session. Bring trainers and a water bottle. Nothing else.</p>
+        <ul class="sched" style="margin-top:30px" aria-label="What happens next">
+          <li><time>45</time><b>Induction, free</b><span>Minutes with a coach</span></li>
+          <li><time>06</time><b>Lockers and key fob</b><span>Ready at reception</span></li>
+        </ul>
+      </div>
+
+      <form class="join-form rv" data-demo data-sent="Demo only. Nothing was sent." novalidate>
+        <div class="two">
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-mail">Email</label>
+            <input id="f-mail" name="email" type="email" autocomplete="email" placeholder="you@brand.example" required>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-start">Preferred start</label>
+            <input id="f-start" name="start" type="date">
+          </div>
+          <div class="field">
+            <label for="f-goal">Main goal</label>
+            <select id="f-goal" name="goal">
+              <option>Get stronger</option>
+              <option>Lose body fat</option>
+              <option>Move better</option>
+              <option>Just show up</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-notes">Injuries or notes for the coach</label>
+          <textarea id="f-notes" name="notes" rows="4"></textarea>
+        </div>
+        <button class="btn" type="submit">Send my request</button>
+        <p class="hint">Demo form. Nothing is sent and no data is stored.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div class="hazard" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><b>IRONWORKS</b><p>14 Foundry Row, Harbor District. Open 05:30 to 22:30, 24/7 access for members.</p></div>
+    <ul><li>hello@ironworks.example</li><li>Fictional address and contact</li></ul>
+    <ul><li><a href="programs.html">Programs</a></li><li><a href="builder.html">Plate loader</a></li><li><a href="join.html">Join</a></li></ul>
+  </div>
+  <div class="wrap"><p class="fine">Ironworks is a fictional concept created as a design demo. No real gym, brand or person is depicted.</p></div>
+</footer>
+<script src="../shared.js"></script>
+<script src="ironworks.js"></script>
+</body>
+</html>

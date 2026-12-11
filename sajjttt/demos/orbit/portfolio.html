@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit | Portfolio (concept)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../concept.css">
+<link rel="stylesheet" href="orbit.css">
+</head>
+<body data-page="portfolio">
+<a class="concept-pill" href="../../index.html#web-work"><b>Concept project</b><span>Fictional crypto dashboard</span> ← Portfolio</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html" aria-label="Orbit home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+      Orbit
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="markets.html">Markets</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="security.html">Security</a>
+    </nav>
+    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="pf-head" aria-labelledby="pf-title">
+      <div>
+        <p class="eyebrow"><span class="live-dot"></span>Portfolio · 6 positions · 2 venues</p>
+        <h1 id="pf-title" style="margin-top:var(--s4)">Portfolio</h1>
+      </div>
+      <div>
+        <p class="muted" style="font:500 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase">Total value</p>
+        <p class="pf-total" id="pf-total" style="margin-top:var(--s3)">$0.00</p>
+        <p id="pf-pnl" class="num" style="margin-top:var(--s3);font-size:16px">+$0.00 (0.00%) all time</p>
+      </div>
+    </section>
+
+    <div class="pf-grid">
+      <section class="card donut-card" aria-labelledby="alloc-title">
+        <h2 id="alloc-title" class="sr">Allocation</h2>
+        <div class="donut" id="donut">
+          <svg viewBox="0 0 200 200" role="group" aria-label="Allocation donut. Hover or focus a slice to see its details." id="donut-svg"></svg>
+          <div class="donut-center" aria-live="polite">
+            <small id="dc-label">Total</small>
+            <b id="dc-value">$0</b>
+            <span id="dc-share">100% of portfolio</span>
+          </div>
+        </div>
+        <div class="alloc" id="alloc" aria-hidden="true"></div>
+      </section>
+
+      <div style="display:grid;gap:var(--s4);min-width:0">
+        <section class="card" aria-labelledby="legend-title">
+          <h2 id="legend-title" style="font:600 18px/1.2 var(--f-display);margin-bottom:var(--s3)">Positions</h2>
+          <ul class="legend" id="legend"></ul>
+          <div class="pf-stats">
+            <div><span>Cost basis</span><b id="st-cost">$0</b></div>
+            <div><span>Unrealized</span><b id="st-pnl">$0</b></div>
+            <div><span>24h change</span><b id="st-day">$0</b></div>
+            <div><span>Best position</span><b id="st-best">-</b></div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="hold-title">
+          <h2 id="hold-title" style="font:600 18px/1.2 var(--f-display);margin-bottom:var(--s3)">Holdings</h2>
+          <ul class="hold" id="hold"></ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="card" style="margin-top:var(--s4)" aria-labelledby="feed-title">
+      <h2 id="feed-title" style="font:600 18px/1.2 var(--f-display);margin-bottom:var(--s3)">Recent activity</h2>
+      <ul class="feed">
+        <li><time>09:41</time><span><span class="dot" aria-hidden="true"></span>Bought 0.25 NMB on Venue A at $4,098.10</span></li>
+        <li><time>08:12</time><span><span class="dot nt" aria-hidden="true"></span>Price alert: Volt crossed $14.50</span></li>
+        <li><time>Yesterday</time><span><span class="dot dn" aria-hidden="true"></span>Sold 1,200 SNW at $0.0481 to cap daily loss</span></li>
+        <li><time>Yesterday</time><span><span class="dot" aria-hidden="true"></span>Transferred 40 CDR from Venue B to cold storage</span></li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:var(--text);padding:0;min-height:0">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-24 16 16)" opacity=".8"/><circle cx="16" cy="16" r="6" fill="var(--accent)"/><circle cx="26.5" cy="9.5" r="2.6" fill="var(--cyan)"/></svg>
+          Orbit
+        </a>
+        <p style="margin-top:var(--s4);max-width:36ch">Orbit Labs, 14 Lattice Row, Nowhere Harbor. hello@orbit.example</p>
+      </div>
+      <nav aria-label="Product">
+        <h4>Product</h4>
+        <a href="markets.html">Markets</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="security.html">Security</a>
+      </nav>
+      <nav aria-label="Company">
+        <h4>Company</h4>
+        <a href="index.html#pricing-title">Pricing</a>
+        <a href="index.html#faq-title">Questions</a>
+      </nav>
+      <nav aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="security.html">Risk notice</a>
+        <a href="security.html">Privacy</a>
+      </nav>
+    </div>
+    <p class="ftr-legal">Orbit is a fictional concept created as a design demo. It is not a real product, company or exchange, holds no funds, and shows no real market data. Prices are simulated.</p>
+  </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="orbit.js"></script>
+</body>
+</html>

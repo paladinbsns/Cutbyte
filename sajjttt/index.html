@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cutbyte | Websites, AI bots, video editing and how to earn your first $</title>
+  <meta name="description" content="Custom websites, AI bots that answer clients and book appointments, short-form and long-form video editing, and 1 on 1 coaching on how to earn your first dollar as a freelancer.">
+  <meta name="theme-color" content="#05060a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="fonts/bricolagegrotesque/bricolagegrotesque-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dmsans/dmsans-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body data-theme="web">
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- Intro loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="ld-in">
+      <svg viewBox="0 0 40 40" width="76" height="76"><rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 13 7.500 20 14 27M26 13l6.500 7L26 27" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.500 14.500v11l6.500-5.500z" fill="var(--accent)"/></svg>
+      <span data-brand>Cutbyte</span>
+      <div class="ld-bar"><i id="ld-bar"></i></div>
+      <b class="ld-count"><i id="ld-n">0</i>%</b>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="top" id="top">
+    <a class="logo" href="#web" aria-label="Back to top">
+      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="currentColor" stroke-width="2.400"/><path d="M14 13 7.500 20 14 27" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 13 32.500 20 26 27" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.500 14.500v11l6.500-5.500z" fill="var(--accent)"/></svg>
+      <span data-brand>Cutbyte</span>
+    </a>
+    <div class="top-right">
+      <button class="btn btn-small" type="button" data-open="project">Start a project</button>
+      <div class="apps">
+        <button class="apps-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="apps-panel" aria-label="Jump to a section"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button>
+        <nav class="apps-panel" id="apps-panel" aria-label="Sections" hidden>
+          <a href="#web"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Websites</span></a>
+          <a href="#bots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8.500" width="16" height="11" rx="3.500"/><path d="M12 4.500v4M9.500 14v.1M14.500 14v.1M2.500 13v3M21.500 13v3"/></svg><span>AI bots</span></a>
+          <a href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.500 5 2.500-5 2.500z"/></svg><span>Video editing</span></a>
+          <a href="#coaching"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M14.800 9.200c-.5-1-1.500-1.500-2.800-1.500-1.600 0-2.700.8-2.700 2 0 1.300 1.100 1.700 2.700 2.100 1.700.4 2.800.9 2.800 2.200 0 1.200-1.200 2-2.800 2-1.400 0-2.500-.6-3-1.700M12 6v1.700M12 16.300V18"/></svg><span>First $</span></a>
+          <a href="#faq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M9.700 9.600a2.400 2.400 0 1 1 3.400 2.200c-.7.400-1.100.9-1.100 1.700M12 16.800v.1"/></svg><span>Questions</span></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ============ 1. WEB: the pillar ============ -->
+    <section class="hero" id="web" data-theme="web">
+      <canvas id="pillar" aria-hidden="true"></canvas>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="kicker"><i></i><span>Web development</span><em>23 concept sites</em></p>
+        <h1>Websites that turn visitors into customers.</h1>
+        <p class="lead">Fast, good-looking websites, front to back. Spin the pillar: every screen is a full multi-page demo you can click through.</p>
+        <div class="actions">
+          <button class="btn" type="button" data-open="project">Contact me</button>
+          <a class="btn ghost" href="#video">See the video work</a>
+        </div>
+      </div>
+
+      <div class="pv" id="pv" aria-live="polite">
+        <div class="pv-meta"><b class="pv-name"></b><span class="pv-type"></span><i class="pv-3d" hidden>3D</i></div>
+        <a class="pv-btn" id="pv-btn" href="#">Preview<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.500 4H12v6.500"/></svg></a>
+      </div>
+
+      <div class="hint" id="hint" aria-hidden="true"><span class="hint-ico"></span><span id="hint-text">Drag to spin · Hover to preview · Click to open</span></div>
+      <a class="cue" href="#build" aria-label="Scroll down"><span></span></a>
+
+      <!-- Every site as a plain link: keyboard access, and the whole grid when WebGL is not available -->
+      <ul class="work-list" id="work-list" aria-label="All 23 concept sites"></ul>
+    </section>
+
+    <!-- ============ How I work ============ -->
+    <section class="sec" id="build" data-theme="web">
+      <div class="wrap">
+        <p class="eyebrow rv">How I work</p>
+        <h2 class="big rv">From idea to launch.</h2>
+        <ol class="steps4">
+          <li class="rv"><span>01</span><h3>Brief</h3><p>We agree the goal, the pages and the timeline in writing.</p></li>
+          <li class="rv" data-d="1"><span>02</span><h3>Design</h3><p>You see the look and layout before any code is written.</p></li>
+          <li class="rv" data-d="2"><span>03</span><h3>Build</h3><p>Frontend, backend and database, checked on phones, tablets and desktop browsers before launch.</p></li>
+          <li class="rv" data-d="3"><span>04</span><h3>Launch</h3><p>Domain, hosting and analytics live, with support after.</p></li>
+        </ol>
+        <div class="trio">
+          <article class="glass rv"><h3>Frontend that feels right</h3><p>Responsive on every screen, with smooth animation that supports the message instead of getting in the way.</p></article>
+          <article class="glass rv" data-d="1"><h3>Backend and database</h3><p>Forms, user accounts, bookings, orders and admin panels. Whatever your business needs the site to remember.</p></article>
+          <article class="glass rv" data-d="2"><h3>Launch and support</h3><p>Domain, hosting and analytics set up for you, plus help after launch when something needs changing.</p></article>
+        </div>
+        <ul class="chips rv" aria-label="Technologies"><li>HTML &amp; CSS</li><li>JavaScript</li><li>Three.js</li><li>Node.js</li><li>Databases</li></ul>
+        <div class="tools rv" id="tools" hidden><span>Tools I work with</span><ul id="tools-list"></ul></div>
+      </div>
+    </section>
+
+    <!-- ============ AI BOTS: a front desk for your website ============ -->
+    <section class="sec" id="bots" data-theme="bots">
+      <div class="wrap">
+        <p class="eyebrow rv">AI bots for websites</p>
+        <h2 class="big rv">A front desk for your website.</h2>
+        <p class="tagline rv">Less routine work. Fewer missed enquiries.</p>
+        <p class="lead rv">A missed call or an unanswered message can be a client who books somewhere else. An AI bot on your website can answer questions at any hour, check your calendar and book the slot. It takes routine front desk work off your hands, and you decide what it is allowed to do.</p>
+        <div class="trio">
+          <article class="glass rv"><h3>Saves you time</h3><p>Less stopping work to pick up the phone or to repeat opening hours and prices. The bot handles the routine questions and passes on only what needs a person.</p></article>
+          <article class="glass rv" data-d="1"><h3>Always on</h3><p>It takes over front desk tasks such as answering, booking and reminding, at any hour of the day.</p></article>
+          <article class="glass rv" data-d="2"><h3>Fewer missed enquiries</h3><p>A missed call does not have to mean a lost enquiry. The bot can reply right away, offer the free slots and book the appointment while you are busy.</p></article>
+        </div>
+        <div class="bot-stage rv">
+          <div id="bot-demo" data-bot></div>
+        </div>
+        <p class="bot-note rv">This is a demo with invented businesses and scripted answers, not a real AI. Nothing you type is sent or stored, so please do not enter real personal data.</p>
+        <div class="actions rv">
+          <button class="btn" type="button" data-open="project" data-service="An AI bot for my website">Get a bot for my website</button>
+          <a class="btn ghost" href="bot.html">Open the demo full screen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. VIDEO: the cut ============ -->
+    <section class="pin" id="video" data-theme="video" data-scene="reel">
+      <div class="pin-in">
+        <canvas id="reel" aria-hidden="true"></canvas>
+        <div class="pin-shade" aria-hidden="true"></div>
+        <div class="reel-copy">
+          <p class="eyebrow">Video editing</p>
+          <div class="stages" id="reel-stages">
+            <div class="stage on" data-i="0"><span class="tag">01 · Raw footage</span><h2>Hours of footage. One story inside.</h2><p>Every project starts as a pile of takes, dead air and almost-good moments.</p></div>
+            <div class="stage" data-i="1"><span class="tag">02 · The cut</span><h2>Every second has to earn its place.</h2><p>Hooks in the first three seconds, tight pacing and sound design you feel but never notice.</p></div>
+            <div class="stage" data-i="2"><span class="tag">03 · Delivered</span><h2>Edits that keep people watching.</h2><p>Short-form for Reels, TikTok and Shorts. Long-form for YouTube, podcasts and ads. Colour, captions and sound, handled.</p>
+              <div class="actions"><button class="btn" type="button" data-open="project">Send me your footage</button></div></div>
+          </div>
+        </div>
+        <div class="tc" aria-hidden="true"><span id="tc">00:00:00:00</span><i><b id="tc-bar"></b></i></div>
+        <div class="scroll-note" id="reel-note" aria-hidden="true">Scroll to cut</div>
+      </div>
+    </section>
+
+    <section class="sec" id="edits" data-theme="video">
+      <div class="wrap">
+        <div class="work">
+          <h2 class="rv">Recent edits</h2>
+          <h3 class="subh rv">Short-form <span>vertical</span></h3>
+          <div class="shorts" id="shorts-grid"></div>
+          <h3 class="subh rv">Long-form <span>widescreen</span></h3>
+          <div class="grid3" id="longs-grid"></div>
+        </div>
+        <div class="reviews" id="reviews" hidden>
+          <h2 class="rv">What clients say</h2>
+          <div class="grid3" id="reviews-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. COACHING: how to earn your first $ ============ -->
+    <section class="pin" id="coaching" data-theme="coaching" data-scene="first">
+      <div class="pin-in">
+        <canvas id="first" aria-hidden="true"></canvas>
+        <div class="pin-shade" aria-hidden="true"></div>
+        <div class="first-copy">
+          <p class="eyebrow">1 on 1 coaching</p>
+          <h2>How to earn your first <span class="dollar">$</span></h2>
+          <p class="lead">I teach you, one on one, how to go from zero to your first paid client as a video editor or web developer. Five steps. No theory for its own sake.</p>
+          <div class="actions"><a class="btn" href="#apply">Apply for coaching</a></div>
+        </div>
+        <ol class="path" id="path" aria-label="The five steps"></ol>
+        <div class="step-card" id="step-card" aria-live="polite">
+          <span class="sc-n" id="sc-n">01</span>
+          <h3 id="sc-t"></h3>
+          <p id="sc-d"></p>
+          <ul id="sc-i"></ul>
+        </div>
+        <div class="scroll-note" id="first-note" aria-hidden="true">Scroll to climb</div>
+      </div>
+    </section>
+
+    <section class="sec" id="apply" data-theme="coaching">
+      <div class="wrap split">
+        <div class="apply-copy">
+          <p class="eyebrow rv">What you get</p>
+          <h2 class="big rv">A clear plan and honest feedback.</h2>
+          <ul class="learn" id="includes"></ul>
+          <p class="note rv" id="honest"></p>
+          <div class="actions rv" id="booking-actions" hidden><a class="btn" id="booking-link" href="#" target="_blank" rel="noopener">Book a call</a></div>
+        </div>
+        <form class="glass form rv" name="coaching" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <h3>Apply for coaching</h3>
+          <input type="hidden" name="form-name" value="coaching">
+          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label>Your name <input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+          <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>What do you want to learn first
+            <select name="track" id="f-track" required><option value="" disabled selected>Choose one</option></select>
+          </label>
+          <label>Where are you now
+            <select name="level" id="f-level" required><option value="" disabled selected>Choose one</option></select>
+          </label>
+          <label>What does your first $ look like? <textarea name="goal" rows="4" maxlength="2000" required placeholder="For example: my first paid editing job this month"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details are used to answer this application.</span></label>
+          <label class="check"><input type="checkbox" name="age18" value="yes" required><span>I am 18 or older.</span></label>
+          <button class="btn" type="submit">Send application</button>
+          <p class="fine">I only use what you write here to reply to you. No newsletters, no sharing.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="sec" id="faq" data-theme="faq">
+      <div class="wrap faq">
+        <p class="eyebrow rv">Q&amp;A</p>
+        <h2 class="big rv">Questions.</h2>
+        <div class="faq-list rv">
+          <details><summary>How long does a website or video take?</summary><p>It depends on the scope. I tell you the timeline before we start.</p></details>
+          <details><summary>Do you offer revisions?</summary><p>Yes. We agree the number of revision rounds before we start.</p></details>
+          <details><summary>What does an AI bot do?</summary><p>It answers questions about your services, prices and opening hours, and books, moves or cancels appointments in your calendar. When it is not sure, it hands the conversation to you with the full history.</p></details>
+          <details><summary>Where does the bot live?</summary><p>On your website, as a chat window. A text message to people who call and miss you, and messaging apps such as WhatsApp, Viber or Instagram, can be added where the platform and your phone provider allow it.</p></details>
+          <details><summary>Is the demo on this page real AI?</summary><p>No. It is a scripted demo with made-up businesses, so it behaves the same every time and shows the kind of work a bot can take off your hands. The bot I build for you uses an AI model connected to your own calendar, prices and opening hours.</p></details>
+          <details><summary>How does the "first $" coaching work?</summary><p>One on one calls built around your goal. We follow five steps: learn a skill that sells, build proof, find your first client, win and deliver the job, get paid and repeat. Send an application and I will reply with next steps.</p></details>
+          <details><summary>Who is the coaching for?</summary><p>Anyone who wants to earn money with video editing or web development, from complete beginners to people who already have a skill but no clients.</p></details>
+          <details><summary>Do you promise I will earn money?</summary><p>No. Nobody honestly can. What I give you is a clear plan, honest feedback and my time. The result depends on the work you put in and on your market.</p></details>
+          <details><summary>What do I need to start?</summary><p>A computer, an internet connection and time every week. The tools we use are free or have a free version.</p></details>
+          <details><summary>Are the sample websites real clients?</summary><p>No. They are concept projects for invented businesses, built to show what I can do. Real client work will be added as it happens.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div><a class="logo" href="#web"><span data-brand>Cutbyte</span></a><p>Websites, AI bots, video editing and coaching.</p></div>
+      <nav aria-label="Footer"><a href="#web">Websites</a><a href="#bots">AI bots</a><a href="#video">Video editing</a><a href="#coaching">First $</a><a href="#faq">Questions</a></nav>
+      <nav aria-label="Contact"><a id="mail" href="#">Email</a><a id="tel" href="#">Phone</a></nav>
+    </div>
+    <p class="copy wrap">© <span id="year"></span> <span data-brand>Cutbyte</span>. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ DIALOGS ============ -->
+  <dialog id="project-dialog">
+    <form method="POST" name="project" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+      <button class="x" type="button" data-close aria-label="Close">×</button>
+      <h3>Start a project</h3>
+      <input type="hidden" name="form-name" value="project">
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label>Your name <input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>What do you need?
+        <select name="service" required><option value="" disabled selected>Choose one</option><option>A website</option><option>An AI bot for my website</option><option>Short-form video editing</option><option>Long-form video editing</option><option>More than one</option></select>
+      </label>
+      <label>Tell me about it <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details are used to answer this message.</span></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="fine">I only use what you write here to reply to you. No newsletters, no sharing.</p>
+    </form>
+  </dialog>
+
+  <dialog id="video-dialog" class="video-dialog"><button class="x" type="button" data-close aria-label="Close">×</button><div class="player"></div></dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/bot.js" defer></script>
+</body>
+</html>
