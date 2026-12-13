@@ -346,10 +346,3 @@ html.motion-off *, html.motion-off *::before, html.motion-off *::after { animati
 /* text on top of the 3D scenes: a soft dark scrim behind the copy and brighter body text, so bright particles passing behind never wash it out */
 .first-copy::before, .reel-copy::before { content: ""; position: absolute; z-index: -1; inset: -34px -44px -34px -44px; background: radial-gradient(ellipse at 40% 50%, rgba(5,6,10,.74) 0%, rgba(5,6,10,.5) 55%, rgba(5,6,10,0) 100%); pointer-events: none; }
 .first-copy .lead { color: #cbd1e4; }
-
-/* Contact form feedback (js/forms.js) */
-.form-status { margin: 14px 0 0; font: 400 14px/1.5 var(--font-b); color: var(--mute); }
-.form-status:empty { display: none; }
-.form-status.err { color: #ff9f9f; }
-.form-status a { color: inherit; text-decoration: underline; }
-.form .btn[disabled] { opacity: .6; cursor: progress; transform: none; box-shadow: none; }
