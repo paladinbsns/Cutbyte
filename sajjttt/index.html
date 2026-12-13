@@ -184,10 +184,13 @@
           <p class="note rv" id="honest"></p>
           <div class="actions rv" id="booking-actions" hidden><a class="btn" id="booking-link" href="#" target="_blank" rel="noopener">Book a call</a></div>
         </div>
-        <form class="glass form rv" name="coaching" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <form class="glass form rv" name="coaching" method="POST" action="https://formsubmit.co/paladinbsns@gmail.com" data-mail>
           <h3>Apply for coaching</h3>
-          <input type="hidden" name="form-name" value="coaching">
-          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="_subject" value="Cutbyte: new coaching application">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://cutbyte.netlify.app/thanks.html">
+          <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
           <label>Your name <input name="name" type="text" autocomplete="name" maxlength="100" required></label>
           <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
           <label>What do you want to learn first
@@ -200,7 +203,7 @@
           <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details are used to answer this application.</span></label>
           <label class="check"><input type="checkbox" name="age18" value="yes" required><span>I am 18 or older.</span></label>
           <button class="btn" type="submit">Send application</button>
-          <p class="fine">I only use what you write here to reply to you. No newsletters, no sharing.</p>
+          <p class="fine">I only use what you write here to reply to you. It reaches my inbox through the FormSubmit form service. No newsletters, no sharing.</p>
         </form>
       </div>
     </section>
@@ -238,11 +241,14 @@
 
   <!-- ============ DIALOGS ============ -->
   <dialog id="project-dialog">
-    <form method="POST" name="project" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+    <form method="POST" name="project" action="https://formsubmit.co/paladinbsns@gmail.com" data-mail class="form">
       <button class="x" type="button" data-close aria-label="Close">×</button>
       <h3>Start a project</h3>
-      <input type="hidden" name="form-name" value="project">
-      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="_subject" value="Cutbyte: new project request">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://cutbyte.netlify.app/thanks.html">
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <label>Your name <input name="name" type="text" autocomplete="name" maxlength="100" required></label>
       <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
       <label>What do you need?
@@ -251,7 +257,7 @@
       <label>Tell me about it <textarea name="message" rows="4" maxlength="3000" required></textarea></label>
       <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that my details are used to answer this message.</span></label>
       <button class="btn" type="submit">Send message</button>
-      <p class="fine">I only use what you write here to reply to you. No newsletters, no sharing.</p>
+      <p class="fine">I only use what you write here to reply to you. It reaches my inbox through the FormSubmit form service. No newsletters, no sharing.</p>
     </form>
   </dialog>
 
@@ -260,5 +266,6 @@
   <script src="js/config.js"></script>
   <script src="js/app.js"></script>
   <script src="js/bot.js" defer></script>
+  <script src="js/forms.js" defer></script>
 </body>
 </html>

@@ -7,11 +7,12 @@
 #   - styles: this site and inline styles; fonts: this site only (fonts/ folder; nothing is loaded from Google)
 #   - images: this site and data: (small inline SVG textures). No YouTube thumbnails: nothing is requested from YouTube until a visitor presses Play
 #   - frames: only the privacy-friendly YouTube player (youtube-nocookie.com)
-#   - nobody can put this site inside a frame (clickjacking); forms can only post back to this site
+#   - nobody can put this site inside a frame (clickjacking); forms can only post to this site and to formsubmit.co
+#     (the free service that emails you the messages from the contact and coaching forms)
 # If you later add reCAPTCHA, an analytics script or a chat widget, its domain has to be added here, otherwise the browser blocks it.
 
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-xd5o1gV5uPySgEjF579vuyNyigBXhGp41rM4D1idLQY=' 'sha256-hZwiZ+UKhRaIQxgOnogXU6mhJtOkOMmubJgJ29oP60A='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-xd5o1gV5uPySgEjF579vuyNyigBXhGp41rM4D1idLQY=' 'sha256-hZwiZ+UKhRaIQxgOnogXU6mhJtOkOMmubJgJ29oP60A='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
